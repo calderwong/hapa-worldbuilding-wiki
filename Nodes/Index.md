@@ -1,0 +1,88 @@
+---
+title: Hapa Node Registry
+scanned_at: 2026-05-20T23:10:00-07:00
+---
+
+# Hapa Node Registry
+
+This section is generated from a Desktop-wide repository scan. It scaffolds existing repositories/proto-nodes, Cymatica subnodes, and proposed Hapa capability nodes into wiki pages.
+
+Overwatch update: [[Nodes/Existing/Overwatch-Knowledgebase|Overwatch Knowledgebase Node]] now captures the concrete `.Overwatch` operations workspace. See also [[Operations/Index|Operations Index]] and [[Names/The Blue Architect|The Blue Architect]].
+
+Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository Demo Coverage]] tracks the corrected non-git Desktop inventory and the remaining video pass.
+
+## Existing Desktop Repositories / Nodes
+
+| Node | Type | Status | Code files | Docs sampled | Page |
+|---|---|---|---:|---:|---|
+| Bard-node.rtfd | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/Bard-node-rtfd|page]] |
+| Consul Node Proto | consul / governance proto-node | implemented / actively scaffolded | 51 | 13 | [[Nodes/Existing/Consul-Node-Proto|page]] |
+| .Overwatch | operations / coordination node | implemented / actively scaffolded | n/a | n/a | [[Nodes/Existing/Overwatch-Knowledgebase|page]] |
+| Hapa Worldbuilding Wiki | knowledgebase / canon node | active corpus / documentation sweep updated | 1 | 8206 | [[Nodes/Existing/Hapa Worldbuilding Wiki|page]] |
+| gemy-hapa-project-dragon | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/gemy-hapa-project-dragon|page]] |
+| hapa-ac | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-ac|page]] |
+| hapa-agent-registry-node | registry / discovery node | working scaffold | 13 | 1 | [[Nodes/Existing/hapa-agent-registry-node|page]] |
+| hapa-anvil-node | card quality / forging node | working scaffold | 12 | 4 | [[Nodes/Existing/hapa-anvil-node|page]] |
+| hapa-avatar-node | avatar / phamiliar media node | working scaffold | 16 | 6 | [[Nodes/Existing/hapa-avatar-node|page]] |
+| hapa-chat-app | chat / Hermes room node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-chat-app|page]] |
+| hapa-crypto-node | cryptography / identity node | implemented / actively scaffolded | 4011 | 60 | [[Nodes/Existing/hapa-crypto-node|page]] |
+| hapa-cu | repository / proto-node | placeholder / artifact | 7 | 0 | [[Nodes/Existing/hapa-cu|page]] |
+| hapa-dev-campfire-me-starter.rtfd | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-dev-campfire-me-starter-rtfd|page]] |
+| hapa-dev-proto | main app / protocol workbench | implemented / actively scaffolded | 1556 | 60 | [[Nodes/Existing/hapa-dev-proto|page]] |
+| hapa-janus-world-node | desktop manifold / interface node | placeholder / artifact | 11 | 0 | [[Nodes/Existing/hapa-janus-world-node|page]] |
+| hapa-keys-node | key management node | working scaffold | 10 | 2 | [[Nodes/Existing/hapa-keys-node|page]] |
+| hapa-lance-node | lance / local projection node | working scaffold | 15 | 1 | [[Nodes/Existing/hapa-lance-node|page]] |
+| hapa-ltx-node | local video generation node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-ltx-node|page]] |
+| hapa-llada-node | local inference node | working scaffold | 28 | 4 | [[Nodes/Existing/hapa-llada-node|page]] |
+| hapa-lore-node | canon / memory node | working scaffold | 10 | 22 | [[Nodes/Existing/hapa-lore-node|page]] |
+| hapa-luminastem-station | audio/visual generation station | implemented / actively scaffolded | 91 | 8 | [[Nodes/Existing/hapa-luminastem-station|page]] |
+| hapa-mlx-station | local media generation node | working scaffold / docs refreshed | 26 | 10 | [[Nodes/Existing/hapa-mlx-station|page]] |
+| hapa-media-snapshot-12-25-2025 | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-media-snapshot-12-25-2025|page]] |
+| hapa-og | main app / earlier workbench | implemented / actively scaffolded | 1279 | 60 | [[Nodes/Existing/hapa-og|page]] |
+| hapa-open-tasks-node | task graph node | working scaffold | 13 | 3 | [[Nodes/Existing/hapa-open-tasks-node|page]] |
+| hapa-proto-dev-alpha-oh-hi-m | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/hapa-proto-dev-alpha-oh-hi-m|page]] |
+| hapa-song-registry | music / stem registry node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-song-registry|page]] |
+| hapa-spaceship-desktop-hijack | desktop manifold / interface node | working scaffold | 23 | 5 | [[Nodes/Existing/hapa-spaceship-desktop-hijack|page]] |
+| hapa-spec-scaffold | spec/test scaffold | working scaffold | 7 | 2 | [[Nodes/Existing/hapa-spec-scaffold|page]] |
+| hapa-telemetry-node | observability node | working scaffold | 20 | 1 | [[Nodes/Existing/hapa-telemetry-node|page]] |
+| hapa-wiki-viewer | wiki viewer / knowledgebase node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-wiki-viewer|page]] |
+| help-fun-d-hapa-plz | repository / proto-node | working scaffold | 17 | 6 | [[Nodes/Existing/help-fun-d-hapa-plz|page]] |
+| Hermes | agent platform / tooling | implemented / actively scaffolded | 446 | 11 | [[Nodes/Existing/Hermes|page]] |
+| notebook-llm-hapa-mod | NotebookLM integration/mod | implemented / actively scaffolded | 279 | 56 | [[Nodes/Existing/notebook-llm-hapa-mod|page]] |
+| Project Cymatica_Vision | workspace / spatial-compute vision | implemented / actively scaffolded | 7804 | 60 | [[Nodes/Existing/Project-Cymatica-Vision|page]] |
+| pulse-node-proto-dev | repository / proto-node | implemented / actively scaffolded | 74 | 7 | [[Nodes/Existing/pulse-node-proto-dev|page]] |
+| Red-Seed-Consul-Nodes-Merge-SilconGameEngine-Blue-Architect.rtfd | consul / governance proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/Red-Seed-Consul-Nodes-Merge-SilconGameEngine-Blue-Architect-rtfd|page]] |
+
+## Proposed / Cross-Cutting Nodes
+
+- [[Nodes/Proposed/Wormhole-Ingestion-Node|Wormhole Ingestion Node]]
+- [[Nodes/Proposed/Card-Library-Node|Card Library Node]]
+- [[Nodes/Proposed/Name-Card-Identity-Node|Name-Card Identity Node]]
+- [[Nodes/Proposed/Phamiliars-Companion-Node|Phamiliars Companion Node]]
+- [[Nodes/Proposed/Roll-The-Tapes-Node|Roll The Tapes Node]]
+- [[Nodes/Proposed/Overwatch-Node|Overwatch Node]]
+- [[Nodes/Proposed/Silicon-Nexus-Node|Silicon Nexus Node]]
+- [[Nodes/Proposed/Media-Generation-Node|Media Generation Node]]
+- [[Nodes/Proposed/Node-Registry-Mesh|Node Registry Mesh]]
+- [[Nodes/Proposed/Campfire-Ritual-Node|Campfire Ritual Node]]
+
+## Cymatica Cluster
+
+- [[Nodes/Cymatica/Project-Cymatica-Vision|Project Cymatica Vision]]
+
+## Related Wiki Areas
+
+- [[Systems/Taxonomy v2|Taxonomy v2]]
+- [[Canon/Living Canon Map|Living Canon Map]]
+- [[Cards/Index of Cards|Cards Index]]
+- [[Development/Repository State Matrix|Repository State Matrix]]
+- [[Development/Second Pass Executive Distillation|Second Pass Executive Distillation]]
+
+## Expanded Navigation
+
+- [[Nodes/Node Graph v2|Node Graph v2]] — layer-based node map with related card evidence and suggested reading order.
+
+## Capability Navigation
+
+- [[Capabilities/Index|Capabilities Index]] — capability-first navigation across Hapa nodes.
+- [[Capabilities/Capability Node Matrix v1|Capability Node Matrix v1]] — generated crosswalk from nodes to capabilities.

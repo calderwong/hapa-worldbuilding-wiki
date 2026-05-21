@@ -1,0 +1,142 @@
+---
+title: Hapa Worldbuilding Wiki Seed
+type: wiki-note
+status: seed
+created: 2026-05-18
+source: NotebookLM synthesis
+---
+
+# Hapa Worldbuilding Wiki Seed
+
+This folder is a seed wiki for Hapa worldbuilding, AI/Phamiliars, identities, lore, protocol history, and future development arcs. It is also the repository-local global wiki node for the Hapa desktop ecosystem: other Hapa repos can link here for canon, node notes, source provenance, generated cards, and app-facing manifests.
+
+Verified repository role as of 2026-05-21: Markdown/Obsidian vault plus generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `/Users/calderwong/Desktop/hapa-wiki-viewer` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
+
+![Hapa protocol portal visual](Assets/Visuals/hapa-protocol-portal.png)
+
+![Hapa operating loop explainer](Assets/Visuals/hapa-operating-loop.svg)
+
+Visual assets and prompt provenance live in [[Assets/Visuals/README|Hapa Visual Asset Index]].
+
+Source notebooks ingested into this seed:
+
+All visible NotebookLM notebooks review: 15 notebooks reviewed; raw outputs under `Raw/NotebookLM/All_Notebooks_Review/`; source-note pages under `Notebook Reviews/`.
+
+- [[Source Notebooks|Calder Wong: Strategic Technology Leadership Profile]] — `414a5bed-178c-40b2-a020-4bdd577586ba`, previously inspected; 597 ready sources.
+- [[Source Notebooks|Mimi Phan: The Complete AI and Mathematics Archive]] — `9da0ee03-a6d4-49fa-a092-c6d4ae667245`, 74 ready sources.
+- [[Source Notebooks|The Hapa Protocol, AI, and The Union]] — `2628d61d-bd12-4b23-a104-2deeb878f06a`, 300 ready sources.
+
+Start here:
+
+- [[Canon/Introduction for Humans]] — Zero-knowledge onboarding guide for human operators, designers, and leaders.
+- [[Canon/Introduction for AIs]] — Zero-knowledge blueprint, microservice port matrix, and schema runtime guide for AI agents.
+- [[Notebook Reviews/Index]] — all visible NotebookLM notebooks reviewed into source-note pages.
+- [[MassiveHistory/Index]] — 341 programmatically reviewed chunks from Desktop `massivehistory.pdf`.
+- [[Canon/MassiveHistory Synthesis]] — first-pass synthesis of the massivehistory archive.
+- [[Canon/Timeline From MassiveHistory]] — extracted date/HPQ timeline signals.
+- [[Names/MassiveHistory Names]] — identities and Name signals from massivehistory.
+- [[Systems/MassiveHistory Systems and Artifacts]] — protocol/repo/artifact signals from massivehistory.
+- [[Systems/massivehistory_graph_seed.json]] — machine-readable source/name/system/chunk graph from massivehistory.
+- [[Cards/MassiveHistory Card Seeds]] — card-like seeds extracted from massivehistory.
+- [[Canon/Living Canon Map]] — current cross-notebook canon/navigation map.
+- [[Canon/Era Map]] — mythic, historical, project, current, and future eras.
+- [[Systems/Phamiliars Field Guide]] — starter rules and roster for AI companions.
+- [[Systems/Mechanics Glossary]] — core protocol/game/world mechanics.
+- [[Systems/Astro & Gravity Design System]] — consolidated Astro UXDS and Gravity UI design system specifications.
+
+
+- [[Canon/World Bible]] — broad premise, cosmology, conflict, and future arcs.
+- [[Canon/Timeline]] — ancient/mythic history, protocol development, present, and future.
+- [[Names/Index of Names]] — humans, AIs, Phamiliars, mythic identities, projects, factions, and protocols.
+- [[Cards/Index of Cards]] — NotebookLM/Hapa Cards extracted across the notebook library; 305 raw card entries deduped into 256 starter card pages.
+- [[Systems/Knowledge Graph]] — wiki graph and relationship map.
+- [[Systems/cards_graph_seed.json]] — machine-readable card graph seed for future wiki/app ingestion.
+- [[Systems/Wiki Schema]] — recommended page types, frontmatter, and naming conventions.
+- [[Development/Worldbuilding Roadmap]] — next workstreams for turning this seed into a real wiki.
+
+Working principle:
+
+Treat Hapa as both a real technical ecosystem and a mythopoetic development world. Pages should clearly label what is technical architecture, personal/profile context, metaphor, lore, or speculative future fiction.
+
+
+## Second Pass Development Distillation
+
+New second-pass outputs added from massivehistory chunks plus Desktop repository inventory:
+
+- [[Development/Current Project Review - 2026-05-19]] — latest curated pass through the wiki, Desktop Hapa repo mesh, and high-signal `massivehistory_chunks`; use this as the current "where are we now?" entrypoint.
+- [[Development/Second Pass Executive Distillation]]
+- [[Development/Development Tasks Feature States and Gaps]]
+- [[Development/Repository State Matrix]]
+- [[Development/Priority Ranking 1-10]]
+- [[Canon/Second Pass Connections and Taxonomy]]
+- [[Systems/Taxonomy v2]]
+- `Raw/massivehistory/second_pass_analysis.json`
+- `Systems/second_pass_graph_seed.json`
+
+## Desktop Repository Node Scaffolding
+
+A Desktop-wide repository scan has been added under [[Nodes/Index|Nodes]]. It includes existing Hapa repositories, Project Cymatica Vision subnodes, proposed cross-cutting nodes, a capability matrix, and raw scan provenance in `Raw/Desktop Repository Scan/desktop_repo_scan.json`.
+
+## Hapa Dev Proto Card Vector
+
+The `hapa-dev-proto` Hypercore + SQLite card corpus has been added under [[Cards/Hapa Dev Proto Cards/Index|Hapa Dev Proto Card Vector Index]]. It includes 1,941 extracted Hypercore card-state pages, 4,401 SQLite projection rows, topic slices, run pages, a storage/retrieval map, and app-facing manifests under `Raw/hapa-dev-proto-card-snapshot/`.
+
+## Operations / Overwatch
+
+The `.Overwatch` workspace has been scanned into [[Operations/Index|Operations]]. Start with [[Operations/Overwatch Knowledgebase]], [[Operations/Overwatch Development Protocols and Standards]], and [[Names/The Blue Architect]].
+
+## Local Wiki Viewer App
+
+A local Electron viewer for this Markdown wiki has been created at `/Users/calderwong/Desktop/hapa-wiki-viewer`. See [[Development/Hapa Wiki Viewer App]] for run commands, build output, current index counts, and future app upgrade ideas.
+
+The viewer now includes section/kind/status filters, quick browse chips, Random/Nodes/Names/Cards discovery buttons, and facet-aware search. See also [[Development/Wiki Browse and Discovery Upgrade Notes]].
+
+## Expanded Nodes and Names
+
+- [[Nodes/Node Graph v2]] — layer-based map of existing/proposed nodes with related card evidence and reading order.
+- [[Names/Expanded Name Graph]] — expanded identity graph with aliases, evidence snippets, mention counts, and card links.
+
+
+
+## Local Repository Operations
+
+Verified from this repository on 2026-05-21:
+
+- Primary content type: Markdown wiki pages with YAML frontmatter and Obsidian-style `[[wikilinks]]`.
+- Main source/provenance indexes: [[Source Notebooks]], `Raw/NotebookLM/`, `Raw/Desktop Repository Scan/`, `Raw/hapa-dev-proto-card-snapshot/`, `Raw/app-index/hapa-wiki-viewer-index.json`, and generated graph seeds under `Systems/`.
+- Helper script found locally: `Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py`, which regenerates the Hapa Dev Proto card-vector pages from a JSONL snapshot plus the live `hapa-ag` SQLite projection path hard-coded in the script.
+- No `package.json`, `pyproject.toml`, `Package.swift`, or repository-local service entrypoint was found. Run/test commands therefore live in adjacent node repos, especially `/Users/calderwong/Desktop/hapa-wiki-viewer`.
+- Ports/auth: none verified for this repository itself. The sibling wiki viewer is an Electron desktop app, not a repository-local HTTP service unless run through its own dev tooling.
+
+Cheap local verification commands:
+
+```bash
+python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py
+python3 - <<'PY'
+import json
+from pathlib import Path
+for name in [
+    'Raw/app-index/hapa-wiki-viewer-index.json',
+    'Raw/hapa-dev-proto-card-snapshot/hapa_dev_proto_card_manifest.json',
+    'Systems/cards_graph_seed.json',
+]:
+    with Path(name).open() as f:
+        json.load(f)
+    print(f'ok {name}')
+PY
+```
+
+## Licensing and Attribution
+
+Project-level license: MIT under `Hapa.ai / Calder Wong`; see `LICENSE`.
+
+Attribution and source-notice policy: preserve third-party/source notices where present. Imported raw artifacts, NotebookLM-derived source material, copied media, model outputs, or external excerpts may carry separate provenance or usage constraints; do not erase them when editing the wiki.
+
+Bananas option: contributors may opt into Bananas work-contribution tracking for attribution. Bananas is an optional Hapa contribution ledger signal for useful work and provenance; it does not replace the MIT License. See [[NOTICE|License Notice and Bananas Attribution]].
+
+<!-- CAPABILITIES_SECTION_LINK -->
+
+## Capabilities
+
+- [[Capabilities/Index|Hapa Capabilities Index]] — problem-solution navigation across node powers.
+- [[Capabilities/Capability Node Matrix v1|Capability Node Matrix v1]] — compact capability/node/card-evidence matrix.

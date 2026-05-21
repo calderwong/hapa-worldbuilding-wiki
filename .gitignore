@@ -1,0 +1,44 @@
+# macOS local noise
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor and tool caches
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.vscode/
+.idea/
+*.tmp
+*.temp
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node caches/build outputs if helper tools are added here later
+node_modules/
+dist/
+build/
+.next/
+.cache/
+coverage/
+
+# SQLite runtime sidecars and local locks
+*.sqlite-shm
+*.sqlite-wal
+*.db-shm
+*.db-wal
+*.lock
+
+# Large local-only Hypercore/RocksDB snapshots copied for analysis.
+# Keep manifests and generated Markdown pages tracked; regenerate or recopy storage snapshots locally when needed.
+Raw/hapa-dev-proto-card-snapshot/storage_snapshot_*/
+Raw/hapa-dev-proto-card-snapshot/**/LOCK
+Raw/hapa-dev-proto-card-snapshot/**/*.sst
+Raw/hapa-dev-proto-card-snapshot/**/*.blob
+Raw/hapa-dev-proto-card-snapshot/**/*.log
