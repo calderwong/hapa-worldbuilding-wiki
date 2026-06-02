@@ -119,3 +119,39 @@ id_ed25519.*
 *credentials.json
 *secrets.json
 *.pyc
+
+# Hapa wiki companion/vault boundary.
+# The source package keeps entrypoints, policies, schemas, and pointer docs.
+# Raw exports, generated pages, media, notebooks, and large provenance payloads
+# stay local or move to HAPA_VAULT_ROOT with manifest pointers.
+Raw/
+Assets/
+Artifacts/
+Avatar Skill CMS/
+Avatars/
+Canon/
+Capabilities/
+Cards/
+Character Sheets/
+Development/
+Lore/
+MassiveHistory/
+Music/
+Names/
+Notebook Reviews/
+Operations/
+Opportunities/
+Protocols/
+Skills/
+Systems/
+YouTube/
+Source Notebooks.md
+NotebookLM Synthesis*.md
+Nodes/*.md
+Nodes/Cymatica/
+Nodes/Existing/*.md
+Nodes/Proposed/
+
+# Allow the existing tracked source-package anchors to keep updating.
+!Nodes/Index.md
+!Nodes/Existing/Hapa Worldbuilding Wiki.md
