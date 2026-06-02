@@ -2,8 +2,8 @@
 title: Hapa Worldbuilding Wiki Campfire
 type: campfire
 status: active
-updated: 2026-05-21
-source_path: /Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki
+updated: 2026-06-02
+source_path: $HAPA_WIKI_ROOT
 related:
   - "[[README]]"
   - "[[Nodes/Existing/Hapa Worldbuilding Wiki]]"
@@ -15,22 +15,22 @@ related:
 
 ## Take
 
-This repository is the Hapa canon and provenance vault. It holds Markdown/Obsidian pages, generated node notes, NotebookLM source reviews, Hapa Dev Proto card-vector pages, raw manifests, media assets, and graph seeds that other nodes can consume.
+This repository is the Hapa canon and provenance source map. It holds curated Markdown/Obsidian pages, generated node notes, top-level indexes, pointer manifests, small source diagrams, and graph seeds that other nodes can consume. Heavy raw exports, generated written corpora, media assets, and relation DBs belong in the companion vault.
 
-Verified local shape on 2026-05-21:
+Verified local shape on 2026-06-02:
 
-- Path: `/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki`
-- Content/runtime: static Markdown wiki plus generated JSON/SQLite/media artifacts; no repository-local package runtime found.
+- Path: `$HAPA_WIKI_ROOT`
+- Content/runtime: static Markdown wiki plus vault pointer manifests; no repository-local package runtime found.
 - Local helper code: `Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py`
 - Primary entrypoints: `README.md`, [[Source Notebooks]], [[Nodes/Index]], [[Canon/Living Canon Map]], [[Development/Repository State Matrix]], [[Cards/Hapa Dev Proto Cards/Index]]
-- Viewer/runtime link: `/Users/calderwong/Desktop/hapa-wiki-viewer`, documented at [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]]
+- Viewer/runtime link: `$HAPA_WIKI_VIEWER_ROOT`, documented at [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]]
 
 ## Reject
 
 - Do not treat every page as verified runtime status. Much of this vault is canon, generated synthesis, lore, source review, or future-facing design.
 - Do not erase raw provenance when compressing pages.
 - Do not claim this repo itself exposes a port, API, or service unless a future smoke test proves one.
-- Do not commit transient SQLite sidecars, macOS noise, local locks, or huge Hypercore/RocksDB storage snapshots unless there is an explicit archival reason.
+- Do not commit transient SQLite sidecars, raw exports, generated app indexes, macOS noise, local locks, rendered media, or huge Hypercore/RocksDB storage snapshots unless there is an explicit archival reason.
 
 ## Add
 
@@ -45,9 +45,10 @@ When adding material, include enough residue for the next agent:
 
 - Canon/worldbuilding questions -> [[Canon/Living Canon Map]], [[Canon/World Bible]], [[Canon/Timeline]]
 - Node/repo questions -> [[Nodes/Index]], [[Development/Repository State Matrix]], [[Capabilities/Index]]
-- Source/provenance questions -> [[Source Notebooks]], `Raw/NotebookLM/`, `Raw/Desktop Repository Scan/`
-- Card/vector retrieval questions -> [[Cards/Hapa Dev Proto Cards/Index]], `Raw/hapa-dev-proto-card-snapshot/hapa_dev_proto_card_manifest.json`
-- App browsing questions -> [[Development/Hapa Wiki Viewer App]] and `/Users/calderwong/Desktop/hapa-wiki-viewer`
+- Source/provenance questions -> [[Source Notebooks]], `docs/VAULT_COLLECTIONS.md`, `$HAPA_VAULT_ROOT/wiki/raw/notebooklm/`
+- Card/vector retrieval questions -> [[Cards/Hapa Dev Proto Cards/Index]], `manifests/wiki-vault-collections.json`
+- App browsing questions -> [[Development/Hapa Wiki Viewer App]] and `$HAPA_WIKI_VIEWER_ROOT`
+- Production/video/storytelling runs -> [[Operations/Hapa Production Run Protocol]] and a run page under `Development/`
 
 ## Run / test / smoke
 
@@ -72,7 +73,7 @@ PY
 Run the interactive viewer from the sibling app repo, not this vault:
 
 ```bash
-cd /Users/calderwong/Desktop/hapa-wiki-viewer
+cd "$HAPA_WIKI_VIEWER_ROOT"
 npm start
 npm test
 npm run index
@@ -82,18 +83,18 @@ npm run index
 
 Inputs:
 
-- NotebookLM synthesis and source-review exports.
+- NotebookLM synthesis and source-review exports via vault pointers.
 - Desktop repository scans and Overwatch scans.
-- Hapa Dev Proto Hypercore/SQLite card snapshots and manifests.
+- Hapa Dev Proto Hypercore/SQLite card snapshots and manifests via vault pointers.
 - MassiveHistory chunk reviews and generated graph seeds.
-- Local visuals, videos, YouTube/library indexes, and media imports.
+- Local visuals, videos, YouTube/library indexes, and media imports via vault pointers.
 
 Outputs:
 
 - Human-readable Markdown canon, node, system, development, card, and name pages.
 - Obsidian-style wikilink graph.
-- App-facing JSON manifests and graph seeds.
-- Local media assets used by the wiki viewer.
+- App-facing JSON manifests, pointer manifests, and graph seeds.
+- Vault collection references used by the wiki viewer and retrieval nodes.
 
 ## License / attribution
 

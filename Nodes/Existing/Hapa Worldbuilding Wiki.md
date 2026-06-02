@@ -1,9 +1,9 @@
 ---
 title: Hapa Worldbuilding Wiki
 type: repository / knowledgebase-node
-status: active corpus / documentation sweep updated
-source_path: "/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki"
-updated: 2026-05-21
+status: active source map / vault boundary documented
+source_path: "$HAPA_WIKI_ROOT"
+updated: 2026-06-02
 tags:
   - node
   - wiki
@@ -18,18 +18,18 @@ bananas_attribution: optional
 
 # Hapa Worldbuilding Wiki
 
-`Hapa_Worldbuilding_Wiki` is the Hapa ecosystem's global canon and provenance vault. It is not a service node by itself; it is a Markdown/Obsidian knowledgebase that other nodes read from, generate into, or render through the sibling [[hapa-wiki-viewer]] app.
+`Hapa_Worldbuilding_Wiki` is the Hapa ecosystem's global canon and provenance source map. It is not a service node by itself; it is a Markdown/Obsidian knowledgebase that other nodes read from, generate into, or render through the sibling [[hapa-wiki-viewer]] app. Heavy source exports, generated corpora, media, and DB relations are companion vault payloads represented by pointer manifests.
 
 ## Verified facts from 2026-05-21 sweep
 
-- Repository path: `/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki`
-- Git state before sweep: not a git repository.
+- Repository path: `$HAPA_WIKI_ROOT`
+- Git state before sweep: source package with companion/vault boundary in progress.
 - Package/runtime files searched: no root `package.json`, `pyproject.toml`, or `Package.swift` found.
 - Local helper code found: `Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py`.
 - Primary content: Markdown pages with YAML frontmatter and Obsidian-style wikilinks.
-- Major data inputs: [[Source Notebooks]], raw NotebookLM exports, Desktop repository scans, Hapa Dev Proto card snapshots, MassiveHistory chunk reviews, media imports, and app-index manifests.
-- Major outputs: canon pages, node pages, name pages, card-vector pages, graph seeds, app-facing JSON manifests, and local media assets.
-- Ports/auth: none verified in this repository. The viewer runtime belongs to `/Users/calderwong/Desktop/hapa-wiki-viewer`.
+- Major data inputs: [[Source Notebooks]], raw NotebookLM exports, Desktop repository scans, Hapa Dev Proto card snapshots, MassiveHistory chunk reviews, media imports, and app-index manifests via `$HAPA_VAULT_ROOT/wiki/` pointer collections.
+- Major outputs: canon pages, node pages, name pages, card-vector indexes, graph seeds, pointer manifests, and app-facing source manifests.
+- Ports/auth: none verified in this repository. The viewer runtime belongs to `$HAPA_WIKI_VIEWER_ROOT`.
 
 ## Node role
 
@@ -49,7 +49,8 @@ This node is the map, not the engine. It gives Hapa agents and apps a stable pla
 - `CAMPFIRE.md` now gives future agents a Take/Reject/Add/Route/Residue entrypoint.
 - `LICENSE` sets project-level MIT under `Hapa.ai / Calder Wong`.
 - `NOTICE.md` preserves third-party/source notices and documents optional Bananas attribution.
-- `.gitignore` excludes macOS/editor/cache noise, SQLite sidecars, local locks, and large local-only Hypercore/RocksDB snapshots while keeping manifests and Markdown pages available for tracking.
+- `.gitignore` excludes macOS/editor/cache noise, SQLite sidecars, local locks, raw/vault payloads, generated media, large JSON/JSONL exports, and large local-only Hypercore/RocksDB snapshots while keeping source docs, pointer manifests, and small diagrams available for tracking.
+- `docs/PUBLICATION_BOUNDARY.md`, `docs/PATH_TOKENS.md`, `docs/VAULT_COLLECTIONS.md`, and `manifests/wiki-vault-collections.json` define the publication-safe source/vault split.
 
 ## Verification commands
 
@@ -83,3 +84,13 @@ PY
 - [[Nodes/Index]]
 - [[Development/Repository State Matrix]]
 - [[Development/Hapa Wiki Viewer App]]
+
+<!-- HAPA-NODE-ICON:START -->
+## Node Icon
+
+![Hapa Worldbuilding Wiki node icon](../../Cards/Node Icon Cards/Media/hapa-worldbuilding-wiki/card.svg)
+
+Icon card: [Hapa Worldbuilding Wiki Icon Card](../../Cards/Node Icon Cards/Cards/hapa-worldbuilding-wiki.md)
+
+Icon slug: `hapa-worldbuilding-wiki`
+<!-- HAPA-NODE-ICON:END -->

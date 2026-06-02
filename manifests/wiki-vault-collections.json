@@ -1,0 +1,117 @@
+{
+  "schema": "hapa.vault.collections.v1",
+  "node_id": "hapa-worldbuilding-wiki",
+  "generated_at": "2026-06-02T00:00:00-07:00",
+  "source_root_token": "$HAPA_WIKI_ROOT",
+  "vault_root_token": "$HAPA_VAULT_ROOT/wiki",
+  "publication_policy": "publish_source_with_vault_pointers",
+  "collections": [
+    {
+      "id": "wiki-raw",
+      "source_path": "$HAPA_WIKI_ROOT/Raw",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/raw",
+      "git_policy": "pointer_only",
+      "observed_size": "8.5G",
+      "contains": [
+        "NotebookLM exports",
+        "ChatGPT exports",
+        "YouTube transcripts",
+        "Hypercore card snapshots",
+        "SQLite projections",
+        "generated app indexes"
+      ],
+      "source_pointer": "$HAPA_WIKI_ROOT/Raw/README.md"
+    },
+    {
+      "id": "wiki-assets",
+      "source_path": "$HAPA_WIKI_ROOT/Assets",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/assets",
+      "git_policy": "pointer_only_except_small_svg_and_indexes",
+      "observed_size": "2.8G",
+      "contains": [
+        "artifact thumbnails",
+        "generated images",
+        "visual prompt outputs",
+        "rendered media",
+        "wiki visual assets"
+      ],
+      "source_pointer": "$HAPA_WIKI_ROOT/Assets/README.md"
+    },
+    {
+      "id": "wiki-artifacts",
+      "source_path": "$HAPA_WIKI_ROOT/Artifacts",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/artifacts",
+      "git_policy": "index_pages_only",
+      "observed_size": "274M",
+      "contains": [
+        "NotebookLM artifact notes",
+        "ChatGPT export notes",
+        "media-library projections",
+        "artifact provenance pages"
+      ]
+    },
+    {
+      "id": "wiki-youtube",
+      "source_path": "$HAPA_WIKI_ROOT/YouTube",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/youtube",
+      "git_policy": "index_and_knowledge_atlas_only",
+      "observed_size": "217M",
+      "contains": [
+        "video pages",
+        "creator pages",
+        "transcript reviews",
+        "topic atlas slices"
+      ]
+    },
+    {
+      "id": "wiki-massivehistory",
+      "source_path": "$HAPA_WIKI_ROOT/MassiveHistory",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/massivehistory",
+      "git_policy": "index_pages_only",
+      "observed_size": "92M",
+      "contains": [
+        "reviewed chunks",
+        "chunk review pages",
+        "derived synthesis source material"
+      ]
+    },
+    {
+      "id": "wiki-generated-cards",
+      "source_path": "$HAPA_WIKI_ROOT/Cards",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/cards-generated",
+      "git_policy": "curated_root_cards_and_protocol_cards_only",
+      "observed_size": "66M",
+      "contains": [
+        "Hapa Dev Proto generated card pages",
+        "skill-card pages",
+        "embedded/base64 legacy card pages",
+        "node icon media"
+      ]
+    },
+    {
+      "id": "wiki-avatar-skill-cms-data",
+      "source_path": "$HAPA_WIKI_ROOT/Avatar Skill CMS/_data",
+      "vault_path": "$HAPA_VAULT_ROOT/wiki/avatar-skill-cms/data",
+      "git_policy": "pointer_only",
+      "observed_size": "25M",
+      "contains": [
+        "generated avatar skill CMS JSON export"
+      ]
+    }
+  ],
+  "required_pointer_fields": [
+    "collection_id",
+    "source_path_token",
+    "vault_path_token",
+    "content_hash",
+    "created_at",
+    "source_system",
+    "rebuild_command"
+  ],
+  "consumers": [
+    "$HAPA_WIKI_VIEWER_ROOT",
+    "$HAPA_LANCE_NODE_ROOT",
+    "$HAPA_SECOND_BRAIN_ROOT",
+    "$HAPA_FRONT_DOOR_ROOT"
+  ]
+}

@@ -10,9 +10,13 @@ source: NotebookLM synthesis
 
 This folder is a seed wiki for Hapa worldbuilding, AI/Phamiliars, identities, lore, protocol history, and future development arcs. It is also the repository-local global wiki node for the Hapa desktop ecosystem: other Hapa repos can link here for canon, node notes, source provenance, generated cards, and app-facing manifests.
 
-Verified repository role as of 2026-05-21: Markdown/Obsidian vault plus generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `/Users/calderwong/Desktop/hapa-wiki-viewer` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
+Verified repository role as of 2026-06-02: Markdown/Obsidian source map plus pointer manifests for generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `$HAPA_WIKI_VIEWER_ROOT` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
 
-![Hapa protocol portal visual](Assets/Visuals/hapa-protocol-portal.png)
+Publication boundary: this Git source package keeps curated Markdown, node/protocol/canon indexes, small graph/schema manifests, tiny source diagrams, helper scripts, policy docs, and pointer layers. Raw notebook exports, generated corpora, DBs, relation snapshots, thumbnails, rendered media, videos, audio, large JSON/JSONL, and asset payloads belong in `$HAPA_VAULT_ROOT/wiki/` or a Hypercore transfer batch.
+
+See `docs/PUBLICATION_BOUNDARY.md`, `docs/PATH_TOKENS.md`, `docs/VAULT_COLLECTIONS.md`, and `manifests/wiki-vault-collections.json`.
+
+The binary portal visual belongs in the companion vault; the source package keeps lightweight visual indexes and SVG diagrams.
 
 ![Hapa operating loop explainer](Assets/Visuals/hapa-operating-loop.svg)
 
@@ -28,6 +32,7 @@ All visible NotebookLM notebooks review: 15 notebooks reviewed; raw outputs unde
 
 Start here:
 
+- [[Protocols/Index]] — first-class protocol hub for operating methods, Protocol Cards, sequential passes, validation gates, and flow explainers.
 - [[Canon/Introduction for Humans]] — Zero-knowledge onboarding guide for human operators, designers, and leaders.
 - [[Canon/Introduction for AIs]] — Zero-knowledge blueprint, microservice port matrix, and schema runtime guide for AI agents.
 - [[Notebook Reviews/Index]] — all visible NotebookLM notebooks reviewed into source-note pages.
@@ -81,13 +86,22 @@ A Desktop-wide repository scan has been added under [[Nodes/Index|Nodes]]. It in
 
 The `hapa-dev-proto` Hypercore + SQLite card corpus has been added under [[Cards/Hapa Dev Proto Cards/Index|Hapa Dev Proto Card Vector Index]]. It includes 1,941 extracted Hypercore card-state pages, 4,401 SQLite projection rows, topic slices, run pages, a storage/retrieval map, and app-facing manifests under `Raw/hapa-dev-proto-card-snapshot/`.
 
+## Hapa Dev Proto Docs and Overwatch Source Mirror
+
+Imported on 2026-05-22: the `hapa-dev-proto` docs, `.mind`, reference folders, node-level docs, and the full `.Overwatch` source mirror are now searchable in the wiki.
+
+- [[Development/Hapa Dev Proto Documentation Index]]
+- [[Operations/Overwatch Source Mirror Index]]
+- [[Systems/Hapa Documentation Connection Map]]
+- [[Systems/Hapa Node Data and Decision Flow]] — global architecture/maintenance map for node data flows, decision flows, source-of-truth boundaries, and feedback loops.
+- `Raw/hapa-dev-proto-docs-import-manifest.json`
 ## Operations / Overwatch
 
 The `.Overwatch` workspace has been scanned into [[Operations/Index|Operations]]. Start with [[Operations/Overwatch Knowledgebase]], [[Operations/Overwatch Development Protocols and Standards]], and [[Names/The Blue Architect]].
 
 ## Local Wiki Viewer App
 
-A local Electron viewer for this Markdown wiki has been created at `/Users/calderwong/Desktop/hapa-wiki-viewer`. See [[Development/Hapa Wiki Viewer App]] for run commands, build output, current index counts, and future app upgrade ideas.
+A local Electron viewer for this Markdown wiki has been created at `$HAPA_WIKI_VIEWER_ROOT`. See [[Development/Hapa Wiki Viewer App]] for run commands, build output, current index counts, and future app upgrade ideas.
 
 The viewer now includes section/kind/status filters, quick browse chips, Random/Nodes/Names/Cards discovery buttons, and facet-aware search. See also [[Development/Wiki Browse and Discovery Upgrade Notes]].
 
@@ -102,10 +116,10 @@ The viewer now includes section/kind/status filters, quick browse chips, Random/
 
 Verified from this repository on 2026-05-21:
 
-- Primary content type: Markdown wiki pages with YAML frontmatter and Obsidian-style `[[wikilinks]]`.
+- Primary content type: Markdown wiki pages with YAML frontmatter and Obsidian-style `wikilinks`.
 - Main source/provenance indexes: [[Source Notebooks]], `Raw/NotebookLM/`, `Raw/Desktop Repository Scan/`, `Raw/hapa-dev-proto-card-snapshot/`, `Raw/app-index/hapa-wiki-viewer-index.json`, and generated graph seeds under `Systems/`.
 - Helper script found locally: `Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py`, which regenerates the Hapa Dev Proto card-vector pages from a JSONL snapshot plus the live `hapa-ag` SQLite projection path hard-coded in the script.
-- No `package.json`, `pyproject.toml`, `Package.swift`, or repository-local service entrypoint was found. Run/test commands therefore live in adjacent node repos, especially `/Users/calderwong/Desktop/hapa-wiki-viewer`.
+- No `package.json`, `pyproject.toml`, `Package.swift`, or repository-local service entrypoint was found. Run/test commands therefore live in adjacent node repos, especially `$HAPA_WIKI_VIEWER_ROOT`.
 - Ports/auth: none verified for this repository itself. The sibling wiki viewer is an Electron desktop app, not a repository-local HTTP service unless run through its own dev tooling.
 
 Cheap local verification commands:
@@ -153,7 +167,7 @@ Canonical Markdown knowledge graph for Hapa lore, nodes, names, cards, systems, 
 ### Current status
 
 - Status: **active canon/wiki vault**.
-- Local source root: `/Users/calderwong/Desktop/Hapa_Worldbuilding_Wiki`.
+- Local source root: `$HAPA_WIKI_ROOT`.
 - This README is intended to be useful to both human operators and future agents: it should explain what the node is for, what it consumes, what it emits, how it connects to other Hapa nodes, and what should stay out of git.
 
 ### Inputs
@@ -172,15 +186,15 @@ Canonical Markdown knowledge graph for Hapa lore, nodes, names, cards, systems, 
 
 ### Related Hapa nodes
 
-- [Hapa AG / Dev Proto](file:///Users/calderwong/Desktop/hapa-dev-proto) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
-- [Overwatch](file:///Users/calderwong/Desktop/.Overwatch) — Operations map: inventory, source index, task inbox, protocols, and runbooks.
-- [Hapa Telemetry Node](file:///Users/calderwong/Desktop/hapa-telemetry-node) — Discovery/monitoring hub for node health, capabilities, launchers, and relationships.
-- [Hapa Keys Node](file:///Users/calderwong/Desktop/hapa-keys-node) — Local key vault used by authenticated nodes and tools.
-- [Hapa Lore Node](file:///Users/calderwong/Desktop/hapa-lore-node) — Chronicle/canon service for daily progress, lore, and searchable wisdom.
-- [Hapa Anvil Node](file:///Users/calderwong/Desktop/hapa-anvil-node) — Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.
-- [Hapa Janus World Node](file:///Users/calderwong/Desktop/hapa-janus-world-node) — World-state truth kernel and event tape for Janus/desktop simulation work.
-- [Hapa MLX Station](file:///Users/calderwong/hapa-mlx-station) — Apple Silicon media-generation station that produces visual/audio assets for cards, wiki, and production runs.
-- [Hapa Lance Node](file:///Users/calderwong/Desktop/hapa-lance-node) — Local indexing/projection layer for cards, wiki chunks, embeddings, and multimodal records.
+- `hapa-dev-proto` (`$HAPA_DEV_PROTO_ROOT`) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
+- `.Overwatch` (`$HAPA_OVERWATCH_ROOT`) — Operations map: inventory, source index, task inbox, protocols, and runbooks.
+- `hapa-telemetry-node` (`$HAPA_TELEMETRY_NODE_ROOT`) — Discovery/monitoring hub for node health, capabilities, launchers, and relationships.
+- `hapa-keys-node` (`$HAPA_KEYS_NODE_ROOT`) — Local key vault used by authenticated nodes and tools.
+- `hapa-lore-node` (`$HAPA_LORE_NODE_ROOT`) — Chronicle/canon service for daily progress, lore, and searchable wisdom.
+- `hapa-anvil-node` (`$HAPA_ANVIL_NODE_ROOT`) — Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.
+- `hapa-janus-world-node` (`$HAPA_JANUS_WORLD_NODE_ROOT`) — World-state truth kernel and event tape for Janus/desktop simulation work.
+- `hapa-mlx-station` (`$HAPA_MLX_STATION_ROOT`) — Apple Silicon media-generation station that produces visual/audio assets for cards, wiki, and production runs.
+- `hapa-lance-node` (`$HAPA_LANCE_NODE_ROOT`) — Local indexing/projection layer for cards, wiki chunks, embeddings, and multimodal records.
 
 ### Operating contract
 

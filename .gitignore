@@ -35,6 +35,62 @@ coverage/
 *.db-wal
 *.lock
 
+# Companion/vault payloads
+#
+# The wiki source package should carry navigable Markdown, small source-facing
+# manifests, schemas, and tiny diagrams. Heavy raw exports, generated app
+# indexes, thumbnails, DBs, media, and relation snapshots belong in the
+# companion vault and are represented in Git by pointer docs/manifests.
+Assets/**
+!Assets/
+!Assets/README.md
+!Assets/Visuals/
+!Assets/Visuals/README.md
+!Assets/Visuals/*.svg
+
+Raw/**
+!Raw/
+!Raw/README.md
+!Raw/hapa-dev-proto-card-snapshot/
+!Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py
+
+Avatar Skill CMS/_data/**
+Artifacts/**
+!Artifacts/
+!Artifacts/*.md
+MassiveHistory/**
+!MassiveHistory/
+!MassiveHistory/*.md
+YouTube/Creators/**
+YouTube/Transcript Reviews/**
+YouTube/Videos/**
+Cards/Hapa Dev Proto Cards/Cards/**
+Cards/Hapa Dev Proto Cards/Media/**
+Cards/Skill Cards/**
+Cards/Hapa OG Cards/Cards/image-*
+Cards/Node Icon Cards/**/*.png
+
+# Generated media and document binaries
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.heic
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.pdf
+
+# Runtime databases, relation exports, and append-only payload logs
+*.sqlite
+*.db
+*.jsonl
+
 # Large local-only Hypercore/RocksDB snapshots copied for analysis.
 # Keep manifests and generated Markdown pages tracked; regenerate or recopy storage snapshots locally when needed.
 Raw/hapa-dev-proto-card-snapshot/storage_snapshot_*/
@@ -42,3 +98,59 @@ Raw/hapa-dev-proto-card-snapshot/**/LOCK
 Raw/hapa-dev-proto-card-snapshot/**/*.sst
 Raw/hapa-dev-proto-card-snapshot/**/*.blob
 Raw/hapa-dev-proto-card-snapshot/**/*.log
+# Hapa GitHub safety: local secrets, credentials, dependencies, generated sidecars
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.node_token
+.auth_token
+.api_token
+*.pem
+*.key
+*.p8
+*.p12
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+*credentials.json
+*secrets.json
+*.pyc
+
+# Hapa wiki companion/vault boundary.
+# The source package keeps entrypoints, policies, schemas, and pointer docs.
+# Raw exports, generated pages, media, notebooks, and large provenance payloads
+# stay local or move to HAPA_VAULT_ROOT with manifest pointers.
+Raw/
+Assets/
+Artifacts/
+Avatar Skill CMS/
+Avatars/
+Canon/
+Capabilities/
+Cards/
+Character Sheets/
+Development/
+Lore/
+MassiveHistory/
+Music/
+Names/
+Notebook Reviews/
+Operations/
+Opportunities/
+Protocols/
+Skills/
+Systems/
+YouTube/
+Source Notebooks.md
+NotebookLM Synthesis*.md
+Nodes/*.md
+Nodes/Cymatica/
+Nodes/Existing/*.md
+Nodes/Proposed/
+
+# Allow the existing tracked source-package anchors to keep updating.
+!Nodes/Index.md
+!Nodes/Existing/Hapa Worldbuilding Wiki.md

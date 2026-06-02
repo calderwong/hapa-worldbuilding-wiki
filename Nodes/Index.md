@@ -19,6 +19,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | Consul Node Proto | consul / governance proto-node | implemented / actively scaffolded | 51 | 13 | [[Nodes/Existing/Consul-Node-Proto|page]] |
 | .Overwatch | operations / coordination node | implemented / actively scaffolded | n/a | n/a | [[Nodes/Existing/Overwatch-Knowledgebase|page]] |
 | Hapa Worldbuilding Wiki | knowledgebase / canon node | active corpus / documentation sweep updated | 1 | 8206 | [[Nodes/Existing/Hapa Worldbuilding Wiki|page]] |
+| hapa-node-space | operator graph / desktop bridge | working desktop bridge / smoke verified | n/a | n/a | [[Nodes/Existing/hapa-node-space|page]] |
 | gemy-hapa-project-dragon | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/gemy-hapa-project-dragon|page]] |
 | hapa-ac | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-ac|page]] |
 | hapa-agent-registry-node | registry / discovery node | working scaffold | 13 | 1 | [[Nodes/Existing/hapa-agent-registry-node|page]] |
@@ -41,7 +42,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | hapa-og | main app / earlier workbench | implemented / actively scaffolded | 1279 | 60 | [[Nodes/Existing/hapa-og|page]] |
 | hapa-open-tasks-node | task graph node | working scaffold | 13 | 3 | [[Nodes/Existing/hapa-open-tasks-node|page]] |
 | hapa-proto-dev-alpha-oh-hi-m | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/hapa-proto-dev-alpha-oh-hi-m|page]] |
-| hapa-song-registry | music / stem registry node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-song-registry|page]] |
+| hapa-song-registry | music / stem registry node | working scaffold / five-song stem export verified | n/a | n/a | [[Nodes/Existing/hapa-song-registry|page]] |
 | hapa-spaceship-desktop-hijack | desktop manifold / interface node | working scaffold | 23 | 5 | [[Nodes/Existing/hapa-spaceship-desktop-hijack|page]] |
 | hapa-spec-scaffold | spec/test scaffold | working scaffold | 7 | 2 | [[Nodes/Existing/hapa-spec-scaffold|page]] |
 | hapa-telemetry-node | observability node | working scaffold | 20 | 1 | [[Nodes/Existing/hapa-telemetry-node|page]] |
@@ -72,17 +73,36 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 
 ## Related Wiki Areas
 
+- [[Systems/Hapa Node Data and Decision Flow|Hapa Node Data and Decision Flow]]
+- [[Operations/Workspace Docs License Flowchart Consistency Review - 2026-05-27|Workspace Docs/License/Flowchart Consistency Review - 2026-05-27]]
 - [[Systems/Taxonomy v2|Taxonomy v2]]
 - [[Canon/Living Canon Map|Living Canon Map]]
 - [[Cards/Index of Cards|Cards Index]]
 - [[Development/Repository State Matrix|Repository State Matrix]]
 - [[Development/Second Pass Executive Distillation|Second Pass Executive Distillation]]
+- [[Development/Recent Node Update Pass - 2026-05-24|Recent Node Update Pass - 2026-05-24]]
+- [[Development/Environment Update Pass - 2026-05-25|Environment Update Pass - 2026-05-25]]
+- [[Systems/Generated Derivative Intake Schema|Generated Derivative Intake Schema]]
 
 ## Expanded Navigation
 
 - [[Nodes/Node Graph v2|Node Graph v2]] — layer-based node map with related card evidence and suggested reading order.
+- [[Nodes/MassiveHistory chunks|MassiveHistory chunks]] — static source-data node from the docs/licensing sweep.
+- [[Nodes/Existing/ComfyUI Local Install|ComfyUI Local Install]] — current `$HAPA_HOME/comfy-ui` Hapa media-forge note; related historical scaffold: [[Nodes/Existing/hapa-cu|hapa-cu]].
+- [[Development/Nodes/Hapa Keys Node|Hapa Keys Node docs-sweep note]] — current docs/license detail for [[Nodes/Existing/hapa-keys-node|hapa-keys-node]].
+- [[Development/Hermes Desktop Node|Hermes Desktop Node docs-sweep note]] — current docs/license detail for [[Nodes/Existing/Hermes|Hermes]].
 
 ## Capability Navigation
 
 - [[Capabilities/Index|Capabilities Index]] — capability-first navigation across Hapa nodes.
 - [[Capabilities/Capability Node Matrix v1|Capability Node Matrix v1]] — generated crosswalk from nodes to capabilities.
+
+<!-- HAPA-NODE-ICON:START -->
+## Node Icon
+
+![Hapa Node Registry node icon](../Cards/Node Icon Cards/Media/hapa-node-registry/card.svg)
+
+Icon card: [Hapa Node Registry Icon Card](../Cards/Node Icon Cards/Cards/hapa-node-registry.md)
+
+Icon slug: `hapa-node-registry`
+<!-- HAPA-NODE-ICON:END -->

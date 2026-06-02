@@ -1,0 +1,52 @@
+# Hapa Worldbuilding Wiki Agent Guide
+
+## Node Role
+
+`Hapa_Worldbuilding_Wiki` is the canonical Markdown/Obsidian source map for Hapa lore, nodes, names, cards, protocols, source provenance, operational notes, and app-facing manifests. It is content infrastructure, not an app runtime, and it should publish with vault pointers rather than heavy payloads.
+
+## Source Of Truth
+
+- `README.md` is the current wiki entrypoint and explains the vault role.
+- `Canon/`, `Systems/`, `Protocols/`, `Operations/`, `Nodes/`, `Cards/`, `Names/`, and `Development/` hold authored or curated knowledge.
+- `Raw/` contains imported/exported source material and generated manifests; keep bulky/raw copies in `$HAPA_VAULT_ROOT/wiki/`.
+- `Assets/` and related media folders contain visual/source assets that should be vault payloads with pointer references in Git.
+- `SECURITY.md` defines pre-publication secret checks and private data boundaries.
+- `docs/PUBLICATION_BOUNDARY.md`, `docs/VAULT_COLLECTIONS.md`, and `manifests/wiki-vault-collections.json` define what is safe Git source versus companion/vault material.
+- `docs/PATH_TOKENS.md` defines portable root tokens used instead of private checkout paths.
+- The sibling app `$HAPA_WIKI_VIEWER_ROOT` owns local UI/runtime behavior.
+
+## Safe Edit Boundaries
+
+- Preserve Obsidian wikilinks, frontmatter, source paths, provenance notes, and generated manifest relationships when editing pages.
+- Clearly label technical fact, lore, metaphor, speculation, generated synthesis, and source-derived claims.
+- Do not commit private raw exports, credentials, local DB sidecars, large storage snapshots, generated media, model artifacts, or personal source material unless a review task marks them safe.
+- Keep companion material represented through pointer manifests, vault collection ids, source citations, content hashes, or rebuild instructions.
+- Prefer adding new notes or indexes over rewriting history-heavy pages without a reason.
+- Keep node notes linked back to the relevant repo, Quest board, wiki index, and vault collection when available.
+
+## Hapa Connectivity
+
+- Reads NotebookLM/source exports, repo audits, cards, generated graph seeds, operations notes, and human-authored canon.
+- Produces linked Markdown pages, node indexes, canon summaries, graph seeds, asset indexes, and retrieval inputs for `hapa-wiki-viewer`, `hapa-lance-node`, and `hapa_second_brain`.
+- Related nodes: `hapa`, `.Overwatch`, `hapa-wiki-viewer`, `hapa-lance-node`, `hapa-lore-node`, `hapa-anvil-node`, `hapa-quest-keeper`, and `hapa-overwatch-kanban`.
+- Heavy raw sources, generated written corpora, relation DBs, and generated media should move to `$HAPA_VAULT_ROOT/wiki/` with stable manifest pointers left in wiki pages.
+
+## Verification
+
+```bash
+python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py
+python3 - <<'PY'
+import json
+from pathlib import Path
+for name in [
+    'Raw/app-index/hapa-wiki-viewer-index.json',
+    'Raw/hapa-dev-proto-card-snapshot/hapa_dev_proto_card_manifest.json',
+    'Systems/cards_graph_seed.json',
+]:
+    with Path(name).open() as f:
+        json.load(f)
+    print(f'ok {name}')
+PY
+```
+
+Before public release, run the publication preflight, inspect source candidates after `.gitignore`, and prove that ignored vault material is represented by pointer manifests rather than Git payloads.
