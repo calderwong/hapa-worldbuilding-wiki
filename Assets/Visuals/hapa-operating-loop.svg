@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Hapa operating loop explainer</title>
+  <desc id="desc">A flowchart showing raw inputs becoming cards, sovereign memory, agent review, and local-first outputs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0a1020" offset="0"/>
+      <stop stop-color="#11182b" offset="1"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop stop-color="#f4c35c" offset="0"/>
+      <stop stop-color="#78a6ff" offset="1"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="620" rx="28" fill="url(#bg)"/>
+  <g opacity=".22" stroke="#78a6ff" stroke-width="1">
+    <path d="M64 106 C280 32 406 236 590 138 S924 76 1132 156"/>
+    <path d="M90 508 C296 422 392 530 582 454 S954 372 1138 486"/>
+  </g>
+  <text x="60" y="70" fill="#f5f7ff" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">Hapa Operating Loop</text>
+  <text x="60" y="102" fill="#9aa7bd" font-family="Inter, Arial, sans-serif" font-size="15">Local inputs become append-only memory, reviewable cards, and reusable node outputs.</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="18" text-anchor="middle">
+    <g transform="translate(140 270)">
+      <rect x="-92" y="-56" width="184" height="112" rx="18" fill="#111b31" stroke="#78a6ff"/>
+      <text y="-12" fill="#ffffff" font-weight="700">Raw Inputs</text>
+      <text y="18" fill="#9aa7bd" font-size="13">text audio images</text>
+    </g>
+    <g transform="translate(360 270)">
+      <rect x="-92" y="-56" width="184" height="112" rx="18" fill="#111b31" stroke="#8ef0c4"/>
+      <text y="-12" fill="#ffffff" font-weight="700">Wormhole</text>
+      <text y="18" fill="#9aa7bd" font-size="13">chunk extract normalize</text>
+    </g>
+    <g transform="translate(600 270)">
+      <rect x="-104" y="-66" width="208" height="132" rx="22" fill="#151b2d" stroke="#f4c35c" stroke-width="2" filter="url(#glow)"/>
+      <text y="-18" fill="#ffffff" font-weight="800">Cards</text>
+      <text y="12" fill="#9aa7bd" font-size="13">atomic memory objects</text>
+      <text y="34" fill="#9aa7bd" font-size="13">with prompts and media</text>
+    </g>
+    <g transform="translate(840 270)">
+      <rect x="-100" y="-56" width="200" height="112" rx="18" fill="#111b31" stroke="#c06fff"/>
+      <text y="-12" fill="#ffffff" font-weight="700">Phamiliar Review</text>
+      <text y="18" fill="#9aa7bd" font-size="13">summarize validate route</text>
+    </g>
+    <g transform="translate(1060 270)">
+      <rect x="-92" y="-56" width="184" height="112" rx="18" fill="#111b31" stroke="#ffaa54"/>
+      <text y="-12" fill="#ffffff" font-weight="700">Node Output</text>
+      <text y="18" fill="#9aa7bd" font-size="13">wiki app video loops</text>
+    </g>
+  </g>
+
+  <g stroke="url(#gold)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 270 H268"/>
+    <path d="M452 270 H496"/>
+    <path d="M704 270 H740"/>
+    <path d="M940 270 H968"/>
+    <path d="M1060 335 C984 462 742 504 606 382"/>
+    <path d="M606 382 l-2 -34"/>
+  </g>
+  <g fill="#f4c35c">
+    <path d="M268 270 l-13 -8 v16z"/>
+    <path d="M496 270 l-13 -8 v16z"/>
+    <path d="M740 270 l-13 -8 v16z"/>
+    <path d="M968 270 l-13 -8 v16z"/>
+    <path d="M604 348 l-8 14 h16z"/>
+  </g>
+
+  <g transform="translate(156 448)" font-family="Inter, Arial, sans-serif">
+    <rect x="0" y="0" width="888" height="74" rx="16" fill="#0d1324" stroke="#273047"/>
+    <text x="24" y="30" fill="#8ef0c4" font-size="15" font-weight="700">Design rule</text>
+    <text x="24" y="54" fill="#c9d3e6" font-size="14">Every generated surface should point back to the source card, prompt, model, operator intent, and append-only record.</text>
+  </g>
+</svg>

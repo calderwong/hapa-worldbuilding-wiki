@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Hapa card generation flow</title>
+  <desc id="desc">A horizontal explainer for card generation, image generation, loop generation, review, and storage.</desc>
+  <rect width="1200" height="560" rx="28" fill="#090d18"/>
+  <text x="58" y="70" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">Card + Visual Generation Flow</text>
+  <text x="58" y="104" fill="#9aa7bd" font-family="Inter, Arial, sans-serif" font-size="15">The media path is not decoration: it is saved prompt, source, output, and rerunnable workflow state.</text>
+
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(150 270)">
+      <rect x="-86" y="-64" width="172" height="128" rx="16" fill="#10192d" stroke="#78a6ff"/>
+      <text y="-20" fill="#fff" font-size="17" font-weight="700">Source</text>
+      <text y="8" fill="#9aa7bd" font-size="13">artifact or prompt</text>
+      <text y="30" fill="#9aa7bd" font-size="13">operator intent</text>
+    </g>
+    <g transform="translate(360 270)">
+      <rect x="-86" y="-64" width="172" height="128" rx="16" fill="#10192d" stroke="#8ef0c4"/>
+      <text y="-20" fill="#fff" font-size="17" font-weight="700">Card Forge</text>
+      <text y="8" fill="#9aa7bd" font-size="13">summary + lore</text>
+      <text y="30" fill="#9aa7bd" font-size="13">settings captured</text>
+    </g>
+    <g transform="translate(590 270)">
+      <rect x="-92" y="-64" width="184" height="128" rx="16" fill="#151b2d" stroke="#f4c35c" stroke-width="2"/>
+      <text y="-20" fill="#fff" font-size="17" font-weight="800">Image</text>
+      <text y="8" fill="#9aa7bd" font-size="13">generated or added</text>
+      <text y="30" fill="#9aa7bd" font-size="13">thumbnail tracked</text>
+    </g>
+    <g transform="translate(820 270)">
+      <rect x="-86" y="-64" width="172" height="128" rx="16" fill="#10192d" stroke="#c06fff"/>
+      <text y="-20" fill="#fff" font-size="17" font-weight="700">Loop</text>
+      <text y="8" fill="#9aa7bd" font-size="13">image to video</text>
+      <text y="30" fill="#9aa7bd" font-size="13">first/last frame</text>
+    </g>
+    <g transform="translate(1040 270)">
+      <rect x="-86" y="-64" width="172" height="128" rx="16" fill="#10192d" stroke="#ffaa54"/>
+      <text y="-20" fill="#fff" font-size="17" font-weight="700">Library</text>
+      <text y="8" fill="#9aa7bd" font-size="13">queue telemetry</text>
+      <text y="30" fill="#9aa7bd" font-size="13">rerun workflow</text>
+    </g>
+  </g>
+
+  <g stroke="#f4c35c" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M236 270 H274"/>
+    <path d="M446 270 H498"/>
+    <path d="M682 270 H734"/>
+    <path d="M906 270 H954"/>
+  </g>
+  <g fill="#f4c35c">
+    <path d="M274 270 l-14 -8 v16z"/>
+    <path d="M498 270 l-14 -8 v16z"/>
+    <path d="M734 270 l-14 -8 v16z"/>
+    <path d="M954 270 l-14 -8 v16z"/>
+  </g>
+  <g transform="translate(140 426)" font-family="Inter, Arial, sans-serif">
+    <rect width="920" height="56" rx="14" fill="#0f1526" stroke="#273047"/>
+    <text x="26" y="35" fill="#c9d3e6" font-size="14">If a visual is used, the wiki should keep the prompt, model path, source page, and generated asset path beside the entry.</text>
+  </g>
+</svg>

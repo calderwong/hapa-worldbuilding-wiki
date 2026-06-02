@@ -1,0 +1,643 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 4752" width="1360" height="4752" role="img">
+<title>Hapa node icon contact sheet</title>
+<rect width="100%" height="100%" fill="#020617"/>
+<text x="24" y="38" fill="#e5edf7" font-family="Arial, sans-serif" font-size="24" font-weight="700">Hapa Node Icon Sets</text>
+<text x="24" y="62" fill="#93a4b8" font-family="Arial, sans-serif" font-size="13">106 nodes · glyph, badge, card variants · generated 2026-05-27</text>
+
+<g transform="translate(20,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="project-cymatica-vision/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Project Cymatica Vision</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(240,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="docs/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">docs</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(460,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-game-generation-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-game-generation-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(680,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-trellis-mac-3d-generation/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-trellis-mac-3d-generati</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(900,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-video-generation-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-video-generation-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(1120,86)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="mtplx/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">mtplx</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(20,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="resources/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">resources</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(240,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="scripts/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">scripts</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(460,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="src/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">src</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(680,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="tests/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">tests</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">cymatica_node</text>
+</g>
+<g transform="translate(900,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="bard-node-rtfd/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Bard-node.rtfd</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,346)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="comfyui-local-install/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">ComfyUI Local Install</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="consul-node-proto/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Consul Node Proto</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-worldbuilding-wiki/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Worldbuilding Wiki</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hermes/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hermes</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="overwatch-knowledgebase-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Overwatch Knowledgebase Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="project-cymatica-vision-eb7498/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Project Cymatica_Vision</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,606)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="red-seed-consul-nodes-merge-silcongameengine-blue-architect-rtfd/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Red-Seed-Consul-Nodes-Merge-</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="gemy-hapa-project-dragon/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">gemy-hapa-project-dragon</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-ac/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-ac</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-agent-registry-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-agent-registry-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-anvil-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-anvil-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-avatar-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-avatar-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,866)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-chat-app/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-chat-app</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-crypto-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-crypto-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-cu/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-cu</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-dev-campfire-me-starter-rtfd/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-dev-campfire-me-starter</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-dev-proto/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-dev-proto</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-janus-world-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-janus-world-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,1126)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-keys-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-keys-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-lance-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-lance-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-llada-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-llada-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-lore-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-lore-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-ltx-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-ltx-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-luminastem-station/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-luminastem-station</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,1386)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-media-snapshot-12-25-2025/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-media-snapshot-12-25-20</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-mlx-station/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-mlx-station</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-node-space/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-node-space</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-og/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-og</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-open-tasks-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-open-tasks-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-proto-dev-alpha-oh-hi-m/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-proto-dev-alpha-oh-hi-m</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,1646)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-song-registry/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-song-registry</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-spaceship-desktop-hijack/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-spaceship-desktop-hijac</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-spec-scaffold/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-spec-scaffold</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(460,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-telemetry-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-telemetry-node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(680,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-wiki-viewer/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">hapa-wiki-viewer</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(900,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="help-fun-d-hapa-plz/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">help-fun-d-hapa-plz</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(1120,1906)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="notebook-llm-hapa-mod/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">notebook-llm-hapa-mod</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(20,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="pulse-node-proto-dev/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">pulse-node-proto-dev</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">existing_node</text>
+</g>
+<g transform="translate(240,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapalito/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">.hapaLiTo</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="consul-node-source-spec-from-chatgpt-export/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Consul Node Source Spec from</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="desktop-repository-demo-coverage/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Desktop Repository Demo Cove</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="gemy-hapa-project-dragon-d49398/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Gemy Hapa Project Dragon</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,2166)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-ac-20b922/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Ac</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-ag/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Ag</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-ag-b6dc42/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Ag</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-agent-registry-node-e3a3b0/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Agent Registry Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-anvil-node-46bddd/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Anvil Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-avatar-dashboard/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Avatar Dashboard</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,2426)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-avatar-node-6e5850/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Avatar Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-chat-app-19b5d3/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Chat App</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-crypto-node-c34e1a/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Crypto Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-cu-cc9cc0/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Cu</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-cultivation-suite/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Cultivation Suite</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-drama-desktop/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Drama Desktop</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,2686)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-forge-studio-source-digest/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Forge Studio Source Dig</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-game-generation-node-01d309/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Game Generation Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-game-generation-node-69f394/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Game Generation Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-janus-world-node-e05f71/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Janus World Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-keys-node-d1f7e7/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Keys Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-llada-node-c19bd8/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa LLaDA Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,2946)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-lance-node-3ded75/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Lance Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-living-comic-book/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Living Comic Book</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-lore-node-4567ab/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Lore Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-luminastem-station-cd8903/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa LuminaStem Station</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-node-space-a67877/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Node Space</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-open-tasks-node-7fb153/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Open Tasks Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,3206)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-proto-dev-alpha-oh-hi-m-428fdc/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Proto Dev Alpha Oh Hi M</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-skills-app/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Skills App</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-song-registry-54928d/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Song Registry</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-spaceship-desktop-hijack-7099ef/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Spaceship Desktop Hijac</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-spec-scaffold-bf2a0f/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Spec Scaffold</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-telemetry-node-44f6db/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Telemetry Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,3466)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-trellis-desktop/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Trellis Desktop</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-video-desktop/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Video Desktop</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-video-generation-node-phase-1-scaffold/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Video Generation Node (</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-wiki-growth-agent/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Wiki Growth Agent</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-wiki-viewer-9dcf40/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Wiki Viewer</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(900,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapagemy-node-source-digest/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">HapaGemy Node Source Digest</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(1120,3726)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="help-fun-d-hapa-plz-c4b767/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Help Fun D Hapa Plz</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(20,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="live-context-surfacing-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Live Context Surfacing Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(240,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="massivehistory-chunks/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">MassiveHistory chunks</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(460,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="notebook-llm-hapa-mod-554fe8/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Notebook Llm Hapa Mod</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">hapa_node</text>
+</g>
+<g transform="translate(680,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="hapa-node-registry/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Hapa Node Registry</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">node_map</text>
+</g>
+<g transform="translate(900,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="node-capability-matrix/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Node Capability Matrix</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">node_map</text>
+</g>
+<g transform="translate(1120,3986)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="node-graph-v2/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Node Graph v2</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">node_map</text>
+</g>
+<g transform="translate(20,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="node-registry-mesh/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Node Registry Mesh</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">node_map</text>
+</g>
+<g transform="translate(240,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="campfire-ritual-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Campfire Ritual Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(460,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="card-library-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Card Library Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(680,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="media-generation-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Media Generation Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(900,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="name-card-identity-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Name-Card Identity Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(1120,4246)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="overwatch-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Overwatch Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(20,4506)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="phamiliars-companion-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Phamiliars Companion Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(240,4506)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="roll-the-tapes-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Roll The Tapes Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(460,4506)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="silicon-nexus-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Silicon Nexus Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+<g transform="translate(680,4506)">
+  <rect x="0" y="0" width="200" height="238" rx="14" fill="#07111f" stroke="#1e3a5f" stroke-width="1"/>
+  <image href="wormhole-ingestion-node/badge.svg" x="32" y="16" width="136" height="136" preserveAspectRatio="xMidYMid meet"/>
+  <text x="100" y="178" text-anchor="middle" fill="#e5edf7" font-family="Arial, sans-serif" font-size="13" font-weight="700">Wormhole Ingestion Node</text>
+  <text x="100" y="198" text-anchor="middle" fill="#93a4b8" font-family="Arial, sans-serif" font-size="11">proposed_node</text>
+</g>
+</svg>

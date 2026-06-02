@@ -1,0 +1,39 @@
+# Hapa Lance Node Media Asset
+
+![Hapa Lance Node](hero-4e1acf0e98f8f239.png)
+
+## Queue
+
+- Job: `media_job:4e1acf0e98f8f239`
+- Visual asset: `visual_asset:51a55c5c3b349418`
+- Target: `hapa_node` / `hapa_node:ae90098e5fac1ce6`
+- Role: `hero`
+- Media type: `image`
+- Public URL: `/generated/media-queue/hapa-node/hapa-lance-node/hero-4e1acf0e98f8f239.png`
+- Second Brain local path: `$HAPA_CODEX_ROOT/2026-05-25/can-you-grab-my-1-amazon/hapa_second_brain/public/generated/media-queue/hapa-node/hapa-lance-node/hero-4e1acf0e98f8f239.png`
+- Wiki image path: `$HAPA_WIKI_ROOT/Operations/Generated Media/hapa-node/hapa-lance-node/hero-4e1acf0e98f8f239.png`
+
+## Prompt
+
+```text
+Use case: productivity-visual
+Asset type: Hapa Second Brain node hero image
+Primary request: Create a unique hero image for the Hapa node "Hapa Lance Node".
+Node type: hapa_node
+Node context: # Hapa Lance Node Local, loopback-by-default Lance projection node for the Hapa ecosystem. Hapa Lance Node wraps the Lance dataset format (`pylance`) with a small Python/FastAPI service, CLI, and browser UI. Its verified role is to turn local Hapa artifacts -- Cards, wiki markdown, JSONL records, multimodal rows,...
+Scene/backdrop: deep local-first operator console, luminous knowledge graph, subtle grid, cyan/fuchsia/orange/green telemetry accents.
+Subject: an abstract 3D node core representing "Hapa Lance Node", with connected cards, code/data trails, capability ports, and retrieval beams.
+Composition: 16:9 hero image, central node object with clear empty edge space for dashboard overlays, crisp thumbnail readability.
+Style: premium sci-fi product visualization, polished 3D render mixed with restrained holographic UI, dense but legible.
+Avoid: readable text, logos, watermarks, cartoon style, stock-photo people, decorative blobs, cluttered typography.
+```
+
+## Video Direction
+
+```text
+
+```
+
+## Bruce Lee Compression
+
+Use the generated asset as a compressed visual example. Absorb the useful move, discard decorative noise, and add the current Hapa node/provenance on reuse.

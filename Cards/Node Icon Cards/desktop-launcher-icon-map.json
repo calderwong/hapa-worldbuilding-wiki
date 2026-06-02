@@ -1,0 +1,121 @@
+{
+  "id": "hapa-desktop-launcher-icons",
+  "name": "Hapa Desktop Launcher Icon Map",
+  "generatedAt": "2026-05-27T22:39:34.234Z",
+  "source": "$HAPA_FRONT_DOOR_ROOT/site/generated/node-icons/index.json",
+  "applied": [
+    {
+      "name": "Launch Hapa Dev Proto.app",
+      "slug": "hapa-dev-proto",
+      "reason": "main Hapa AG app launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch Hapa Dev Proto.app",
+      "icon": "hapa-dev-proto",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Launch Hapa Node Space.app",
+      "slug": "hapa-node-space",
+      "reason": "3D Node Space desktop launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch Hapa Node Space.app",
+      "icon": "hapa-node-space",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Wiki Viewer.app",
+      "slug": "hapa-wiki-viewer",
+      "reason": "wiki viewer desktop app",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Wiki Viewer.app",
+      "icon": "hapa-wiki-viewer",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Launch Hapa LiTo.app",
+      "slug": "hapalito",
+      "reason": ".hapaLiTo launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch Hapa LiTo.app",
+      "icon": "hapalito",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Launch MTPLX.app",
+      "slug": "mtplx",
+      "reason": "MTPLX Cymatica launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch MTPLX.app",
+      "icon": "mtplx",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Launch Hapa Game Node Desktop.app",
+      "slug": "hapa-game-generation-node",
+      "reason": "game generation desktop launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch Hapa Game Node Desktop.app",
+      "icon": "hapa-game-generation-node",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Cymatica Launcher.app",
+      "slug": "project-cymatica-vision",
+      "reason": "Project Cymatica launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Cymatica Launcher.app",
+      "icon": "project-cymatica-vision",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Drama.app",
+      "slug": "hapa-drama-desktop",
+      "reason": "Hapa Drama desktop node",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Drama.app",
+      "icon": "hapa-drama-desktop",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Music.app",
+      "slug": "hapa-song-registry",
+      "reason": "music launcher backed by song registry",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Music.app",
+      "icon": "hapa-song-registry",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "HapaAudio.app",
+      "slug": "hapa-song-registry",
+      "reason": "audio launcher backed by song registry",
+      "path": "$HAPA_DESKTOP_ROOT/HapaAudio.app",
+      "icon": "hapa-song-registry",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Brochure Node.app",
+      "slug": "hapa-node-space",
+      "reason": "front-door brochure launcher uses Node Space identity",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Brochure Node.app",
+      "icon": "hapa-node-space",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Asset Viewer.app",
+      "slug": "hapa-anvil-node",
+      "reason": "asset viewer supports forged artifacts and card outputs",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Asset Viewer.app",
+      "icon": "hapa-anvil-node",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Hapa Marlin.app",
+      "slug": "wormhole-ingestion-node",
+      "reason": "Marlin artifact flow uses ingestion-node identity",
+      "path": "$HAPA_DESKTOP_ROOT/Hapa Marlin.app",
+      "icon": "wormhole-ingestion-node",
+      "kind": "app-bundle"
+    },
+    {
+      "name": "Launch Hapa Avatar Dashboard.command",
+      "slug": "hapa-avatar-dashboard",
+      "reason": "avatar dashboard command launcher",
+      "path": "$HAPA_DESKTOP_ROOT/Launch Hapa Avatar Dashboard.command",
+      "icon": "hapa-avatar-dashboard",
+      "kind": "command-file"
+    }
+  ],
+  "failed": []
+}

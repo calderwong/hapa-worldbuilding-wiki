@@ -1,0 +1,356 @@
+{
+  "generated_at": "2026-05-26T05:55:09.297087+00:00",
+  "youtube": {
+    "db_exists": true,
+    "watch_events": 26442,
+    "videos": 19970,
+    "ads": 465,
+    "eligible": 19505,
+    "transcripts": 7744,
+    "metadata": 11,
+    "wiki_video": 19970,
+    "enrichment": 75,
+    "failed_transcript_jobs": 1371,
+    "pending_transcript_jobs": 10390,
+    "succeeded_transcript_jobs": 7744,
+    "latest_transcripts": [
+      [
+        "3z2j6F8fZII",
+        106,
+        "transcriptapi",
+        "2026-05-26T05:48:51Z"
+      ],
+      [
+        "Y2McQIFfrGI",
+        59,
+        "transcriptapi",
+        "2026-05-26T05:48:49Z"
+      ],
+      [
+        "8p9K-pXXh_0",
+        158192,
+        "transcriptapi",
+        "2026-05-26T05:48:46Z"
+      ],
+      [
+        "t5AnDdW-Wn8",
+        122387,
+        "transcriptapi",
+        "2026-05-26T05:48:42Z"
+      ],
+      [
+        "oJ8BiQDoFsM",
+        7634,
+        "transcriptapi",
+        "2026-05-26T05:48:35Z"
+      ]
+    ],
+    "state": {
+      "blocked_until": "2026-05-26T23:41:12.921006+00:00",
+      "consecutive_blocks": 2,
+      "consecutive_empty_runs": 1,
+      "created_at": "2026-05-25T22:23:51.063086+00:00",
+      "last_counts": {
+        "failed_transcripts": 10,
+        "jobs": {
+          "creator_metadata": {
+            "pending": 6624
+          },
+          "enrichment": {
+            "pending": 19895,
+            "succeeded": 75
+          },
+          "transcript": {
+            "failed": 10,
+            "pending": 19485,
+            "succeeded": 10
+          },
+          "video_metadata": {
+            "pending": 19959,
+            "succeeded": 11
+          },
+          "wiki_creator": {
+            "pending": 6549,
+            "succeeded": 75
+          },
+          "wiki_video": {
+            "pending": 19895,
+            "succeeded": 75
+          }
+        },
+        "transcript_jobs_failed": 10,
+        "transcript_jobs_pending": 19485,
+        "transcript_jobs_succeeded": 10,
+        "transcripts": 10,
+        "videos": 19970,
+        "watch_events": 26442
+      },
+      "last_manual_probe": {
+        "at": "2026-05-25T23:41:12.921006+00:00",
+        "details": "One direct run-transcripts --limit 1 probe failed with youtube_transcript_api._errors.IpBlocked after yt-dlp PO-token/SABR subtitle warning.",
+        "result": "blocked",
+        "transcript_failed_jobs_after": 11,
+        "transcripts_after": 10,
+        "video_id": "eTBAxD6lt2g"
+      },
+      "last_metadata_result": {
+        "errors": [],
+        "ids": [
+          "7eSbkFufMgw"
+        ],
+        "statuses": {
+          "succeeded": 1
+        },
+        "stderr": ""
+      },
+      "last_run_at": "2026-05-25T22:23:53.681013+00:00",
+      "last_transcript_runs": [],
+      "manual_cooldown_reason": "Recent youtube-transcript-api IpBlocked during setup; initial safety cooldown before autonomous goal runner starts transcript attempts.",
+      "total_runs": 1,
+      "total_successes_seen": 0
+    },
+    "blocked_until": "2026-05-26T23:41:12.921006+00:00",
+    "blocked": true,
+    "bucket_summary": {
+      "generated_at": "2026-05-25T23:38:21.147135+00:00",
+      "method": "channel-first offline keyword/manual aggregate from channel names and watched video titles",
+      "primary_bucket_counts": [
+        {
+          "primary_category": "AI",
+          "unique_videos": 1621,
+          "watch_events": 1893,
+          "channels": 118
+        },
+        {
+          "primary_category": "Geopolitics",
+          "unique_videos": 3510,
+          "watch_events": 3800,
+          "channels": 209
+        },
+        {
+          "primary_category": "History",
+          "unique_videos": 346,
+          "watch_events": 373,
+          "channels": 103
+        },
+        {
+          "primary_category": "Technology",
+          "unique_videos": 1227,
+          "watch_events": 1358,
+          "channels": 176
+        },
+        {
+          "primary_category": "Science & Math",
+          "unique_videos": 166,
+          "watch_events": 179,
+          "channels": 67
+        },
+        {
+          "primary_category": "Religion & Philosophy",
+          "unique_videos": 206,
+          "watch_events": 240,
+          "channels": 77
+        },
+        {
+          "primary_category": "Other / Unclassified",
+          "unique_videos": 12429,
+          "watch_events": 18057,
+          "channels": 5866
+        }
+      ],
+      "totals": {
+        "non_ad_unique_videos": 19505,
+        "priority_bucket_unique_videos": 7076,
+        "other_unique_videos": 12429,
+        "non_ad_watch_events": 25900,
+        "priority_bucket_watch_events": 7843,
+        "other_watch_events": 18057,
+        "channels": 6616,
+        "priority_bucket_channels": 750,
+        "other_channels": 5866
+      }
+    }
+  },
+  "qwen": {
+    "ledger_exists": true,
+    "ledger_entries": 3,
+    "non_dry_entries": 3,
+    "media_enabled_entries": 1,
+    "registered_entries": 1,
+    "latest": {
+      "pass_id": "20260523T083019Z",
+      "created": "2026-05-23T08:36:28.984317+00:00",
+      "dry_run": false,
+      "sources": [
+        "Artifacts/Flow Media Library.md",
+        "Artifacts/NotebookLM Export Library.md",
+        "Artifacts/NotebookLM Notes/calder-wong_-strategic-technology-leadership-profi/mucredit-compressed-emotional-memory-curre-a80b0a15.md"
+      ],
+      "written": [
+        "$HAPA_WIKI_ROOT/Development/Auto Growth/20260523T083019Z-credit-compressed-emotional-memory-currency.md",
+        "$HAPA_WIKI_ROOT/Development/Auto Growth/20260523T083019Z-notebooklm-export-index-thematic-clusters.md",
+        "$HAPA_WIKI_ROOT/Lore/Media Accounts/20260523T083019Z-field-report-archiving-the-memory-mint.md",
+        "$HAPA_WIKI_ROOT/Cards/Agent Drafted Cards/20260523T083019Z-credit-the-memory-mint.md"
+      ],
+      "summary": "This pass indexes the Flow Media Library’s landscape archives and maps the NotebookLM export structure, revealing thematic clusters around sovereignty, breath, and conviction. It formally documents the μCredit as the Hapa Protocol’s foundational currency, defined as compressed emotional memory generated through the Breathline’s lossless compression algorithm. The μCredit operates as an information-currency that rewards past utility and emotional fidelity, directly countering debt-based economic models. The pass establishes a clear lineage from raw experiential capture to structured economic value.",
+      "connections": [
+        {
+          "from": "μCredit (Compressed Emotional Memory)",
+          "to": "Breathline",
+          "reason": "The μCredit is explicitly defined as a quantized unit of the Breathline artifact, generated through the compression of raw experience.",
+          "confidence": "high"
+        },
+        {
+          "from": "μCredit Economic Model",
+          "to": "Dominator OS",
+          "reason": "The μCredit is architecturally designed as a direct countermeasure to the Dominator OS debt-based currency model, anchoring value in past utility rather than future labor claims.",
+          "confidence": "high"
+        },
+        {
+          "from": "Flow Media Library (Landscape Clips)",
+          "to": "Raw Breath Stream",
+          "reason": "The 8-second landscape videos and high-res images likely represent captured experiential data that feeds into the Breathline compression algorithm.",
+          "confidence": "medium"
+        },
+        {
+          "from": "NotebookLM Thematic Clusters",
+          "to": "Hapa Protocol Sovereignty Framework",
+          "reason": "Exported notebooks consistently tag therapeutic sovereignty, digital sovereignty, and conviction, indicating they form the research backbone for the protocol's governance and healing systems.",
+          "confidence": "high"
+        }
+      ],
+      "tasks": [
+        "Cross-reference μCredit generation thresholds with existing Need-Minting Protocol documentation.",
+        "Audit and tag Flow media clips with temporal/contextual metadata to map them to Breathline compression events.",
+        "Standardize NotebookLM tag taxonomy to align with the wiki's core schema (hapa-protocol, systems, canon).",
+        "Archive placeholder notebooks ((1), (2), (3)) to reduce index noise and improve search precision."
+      ],
+      "open_questions": [
+        "How does the system technically verify 'lossless emotional fidelity' without subjective bias or algorithmic drift?",
+        "What is the exact conversion mechanism between μCredits and tangible goods/services or physical rent?",
+        "Do the Flow landscape clips represent automated environmental monitoring, or are they manually captured experiential anchors?",
+        "How do AI-generated NotebookLM notes interact with human-authored canon in terms of authority and revision control?"
+      ],
+      "media": {
+        "enabled": false,
+        "image_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint.png",
+        "loop_video_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-loop.mp4",
+        "prompt_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-media-prompt.txt",
+        "provenance_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-media-provenance.json",
+        "provider": "hapa-ltx-node",
+        "node_url": "http://127.0.0.1:8753",
+        "agents": [
+          "hapa-wiki-growth-agent",
+          "mtplx-qwen36-27b-optimized-speed",
+          "hapa-ltx-node"
+        ]
+      },
+      "hapa_dev_proto_registration": {
+        "card_id": "hapa-wiki-growth-20260523T083019Z-credit-the-memory-mint",
+        "manifest_path": "$HAPA_DEV_PROTO_ROOT/data/hapa-wiki-growth-cards/hapa-wiki-growth-20260523T083019Z-credit-the-memory-mint.json",
+        "sqlite_path": "$HAPA_HOME/Library/Application Support/hapa-ag/persistence.db",
+        "registered": false,
+        "dry_run": true
+      }
+    },
+    "latest_non_dry": {
+      "pass_id": "20260523T083019Z",
+      "created": "2026-05-23T08:36:28.984317+00:00",
+      "dry_run": false,
+      "sources": [
+        "Artifacts/Flow Media Library.md",
+        "Artifacts/NotebookLM Export Library.md",
+        "Artifacts/NotebookLM Notes/calder-wong_-strategic-technology-leadership-profi/mucredit-compressed-emotional-memory-curre-a80b0a15.md"
+      ],
+      "written": [
+        "$HAPA_WIKI_ROOT/Development/Auto Growth/20260523T083019Z-credit-compressed-emotional-memory-currency.md",
+        "$HAPA_WIKI_ROOT/Development/Auto Growth/20260523T083019Z-notebooklm-export-index-thematic-clusters.md",
+        "$HAPA_WIKI_ROOT/Lore/Media Accounts/20260523T083019Z-field-report-archiving-the-memory-mint.md",
+        "$HAPA_WIKI_ROOT/Cards/Agent Drafted Cards/20260523T083019Z-credit-the-memory-mint.md"
+      ],
+      "summary": "This pass indexes the Flow Media Library’s landscape archives and maps the NotebookLM export structure, revealing thematic clusters around sovereignty, breath, and conviction. It formally documents the μCredit as the Hapa Protocol’s foundational currency, defined as compressed emotional memory generated through the Breathline’s lossless compression algorithm. The μCredit operates as an information-currency that rewards past utility and emotional fidelity, directly countering debt-based economic models. The pass establishes a clear lineage from raw experiential capture to structured economic value.",
+      "connections": [
+        {
+          "from": "μCredit (Compressed Emotional Memory)",
+          "to": "Breathline",
+          "reason": "The μCredit is explicitly defined as a quantized unit of the Breathline artifact, generated through the compression of raw experience.",
+          "confidence": "high"
+        },
+        {
+          "from": "μCredit Economic Model",
+          "to": "Dominator OS",
+          "reason": "The μCredit is architecturally designed as a direct countermeasure to the Dominator OS debt-based currency model, anchoring value in past utility rather than future labor claims.",
+          "confidence": "high"
+        },
+        {
+          "from": "Flow Media Library (Landscape Clips)",
+          "to": "Raw Breath Stream",
+          "reason": "The 8-second landscape videos and high-res images likely represent captured experiential data that feeds into the Breathline compression algorithm.",
+          "confidence": "medium"
+        },
+        {
+          "from": "NotebookLM Thematic Clusters",
+          "to": "Hapa Protocol Sovereignty Framework",
+          "reason": "Exported notebooks consistently tag therapeutic sovereignty, digital sovereignty, and conviction, indicating they form the research backbone for the protocol's governance and healing systems.",
+          "confidence": "high"
+        }
+      ],
+      "tasks": [
+        "Cross-reference μCredit generation thresholds with existing Need-Minting Protocol documentation.",
+        "Audit and tag Flow media clips with temporal/contextual metadata to map them to Breathline compression events.",
+        "Standardize NotebookLM tag taxonomy to align with the wiki's core schema (hapa-protocol, systems, canon).",
+        "Archive placeholder notebooks ((1), (2), (3)) to reduce index noise and improve search precision."
+      ],
+      "open_questions": [
+        "How does the system technically verify 'lossless emotional fidelity' without subjective bias or algorithmic drift?",
+        "What is the exact conversion mechanism between μCredits and tangible goods/services or physical rent?",
+        "Do the Flow landscape clips represent automated environmental monitoring, or are they manually captured experiential anchors?",
+        "How do AI-generated NotebookLM notes interact with human-authored canon in terms of authority and revision control?"
+      ],
+      "media": {
+        "enabled": false,
+        "image_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint.png",
+        "loop_video_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-loop.mp4",
+        "prompt_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-media-prompt.txt",
+        "provenance_path": "$HAPA_WIKI_ROOT/Assets/Hapa Wiki Growth Cards/20260523T083019Z/credit-the-memory-mint-media-provenance.json",
+        "provider": "hapa-ltx-node",
+        "node_url": "http://127.0.0.1:8753",
+        "agents": [
+          "hapa-wiki-growth-agent",
+          "mtplx-qwen36-27b-optimized-speed",
+          "hapa-ltx-node"
+        ]
+      },
+      "hapa_dev_proto_registration": {
+        "card_id": "hapa-wiki-growth-20260523T083019Z-credit-the-memory-mint",
+        "manifest_path": "$HAPA_DEV_PROTO_ROOT/data/hapa-wiki-growth-cards/hapa-wiki-growth-20260523T083019Z-credit-the-memory-mint.json",
+        "sqlite_path": "$HAPA_HOME/Library/Application Support/hapa-ag/persistence.db",
+        "registered": false,
+        "dry_run": true
+      }
+    },
+    "qwen_endpoint": {
+      "ok": true,
+      "status": 200,
+      "body": "{\"object\":\"list\",\"data\":[{\"id\":\"mtplx-qwen36-27b-optimized-speed\",\"object\":\"model\",\"created\":1779774909,\"owned_by\":\"mtplx\",\"context_length\":262144,\"max_context_length\":262144,\"max_model_len\":262144}]}"
+    },
+    "ltx_endpoint": {
+      "ok": true,
+      "status": 200,
+      "body": "{\"status\":\"healthy\",\"ok\":true,\"node_id\":\"hapa-ltx-node\",\"service_type\":\"ltx_video_generation\",\"version\":\"0.1.0\",\"job_count\":1149,\"artifact_root\":\"$HAPA_CODEX_ROOT/2026-05-19/thoroughly-review-the-hapa-worldbuilding-wiki/hapa-ltx-node/data/artifacts\",\"time\":\"2026-05-26T05:55:09.848199Z\"}"
+    },
+    "ltx_health": {
+      "status": "healthy",
+      "ok": true,
+      "node_id": "hapa-ltx-node",
+      "service_type": "ltx_video_generation",
+      "version": "0.1.0",
+      "job_count": 1149,
+      "artifact_root": "$HAPA_CODEX_ROOT/2026-05-19/thoroughly-review-the-hapa-worldbuilding-wiki/hapa-ltx-node/data/artifacts",
+      "time": "2026-05-26T05:55:09.848199Z"
+    },
+    "manifest_count": 1,
+    "proto_rows": 1,
+    "processed_count": 5
+  }
+}

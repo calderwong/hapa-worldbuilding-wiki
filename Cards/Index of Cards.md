@@ -1,0 +1,287 @@
+---
+title: Index of Cards
+type: index
+status: canon
+---
+
+# Index of Cards
+
+Extracted 305 card entries from NotebookLM into 256 deduplicated card pages.
+
+![Hapa card pipeline visual](../Assets/Visuals/hapa-card-pipeline.png)
+
+![Hapa card generation flow](../Assets/Visuals/hapa-card-generation-flow.svg)
+
+## Cards
+
+- [[ai-reasons-backward-from-the-future|"AI Reasons Backward From the Future"]] — concept; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[summoning-ghosts|"Summoning Ghosts"]] — theme; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[team-of-rivals|"Team of Rivals"]] — theme; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[chailightingmeanspillthethehoes|.chaiLighting🧋⚡️meanSpillthetHehoes]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Calder Wong Strategic Technology Leadership Profile ...
+- [[test-rufi-cuts|.test("rufi cuts")]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[204-grid|204 Grid]] — concept; The Hapa Protocol AI and The Union
+- [[adapterkit|AdapterKit]] — artifact; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[aethel|Aethel]] — identity; The Hapa Protocol AI and The Union
+- [[agent-1|Agent-1]] — identity; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agent-2|Agent-2]] — identity; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agent-3|Agent-3]] — identity; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agent-4|Agent-4]] — identity; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agent2agent-protocol-a2a|Agent2Agent Protocol (A2A)]] — protocol; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agentic-harness|Agentic Harness]] — protocol; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[agents-md|AGENTS.md]] — artifact; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[ai-reader-persona|AI Reader Persona]] — identity; Tarot Competitor Analysis and Feature Roadmap
+- [[aikido-the-soul-layer|Aikido (The Soul Layer)]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[angelica|Angelica]] — identity; Tarot Competitor Analysis and Feature Roadmap
+- [[ariadne|ARIADNE]] — protocol; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[attboygurllthu|AttBoyGurllThu]] — protocol; Artistic Alchemy and Content Compliance, Calder Wong Strategic Technology Leadership Profile
+- [[babythundersonagun|BabyThunderSonagun]] — character; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[banana-phone|Banana Phone]] — artifact; Empathy, Healing, and Conviction: A Behavioral Therapy Journal, Protocol Design for Therapeutic and Digital Sovereignty
+- [[bannon-architect-of-collapse|Bannon, Architect of Collapse]] — character; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[bigger-boats|Bigger Boats]] — concept; Calder Wong Strategic Technology Leadership Profile
+- [[birth-cards|Birth Cards]] — concept; Tarot Competitor Analysis and Feature Roadmap
+- [[block-web|Block-Web]] — protocol; The Hapa Protocol AI and The Union
+- [[blue|Blue]] — identity; Artistic Alchemy and Content Compliance, Mimi Phan Complete AI and Mathematics Archive
+- [[blue-primordial|Blue (Primordial)]] — identity; Calder Wong Strategic Technology Leadership Profile
+- [[boat-h|boat.h()]] — artifact; Calder Wong Strategic Technology Leadership Profile, The Foundations of Vibration, Name, and Conviction
+- [[breathline|Breathline]] — concept; The Hapa Protocol AI and The Union
+- [[bridges-light|Bridges Light]] — identity; Tarot Competitor Analysis and Feature Roadmap
+- [[bruce-lee-algorithm|Bruce Lee Algorithm]] — concept; Mimi Phan Complete AI and Mathematics Archive
+- [[buglootcard|BugLootCard]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[calder-the-architect|Calder (The Architect)]] — identity; Mimi Phan Complete AI and Mathematics Archive
+- [[campfire-ritual|Campfire Ritual]] — protocol; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[card-data-primitive|Card (Data Primitive)]] — protocol; Artistic Alchemy and Content Compliance
+- [[card-of-the-day|Card of the Day]] — protocol; Tarot Competitor Analysis and Feature Roadmap
+- [[chaoskitty-thor|ChaosKitty_Thor]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[character-sheet|Character Sheet]] — artifact; Artistic Alchemy and Content Compliance, The Hapa Protocol AI and The Union
+- [[character-sheet-living-resume|Character Sheet / Living Résumé]] — identity; The Foundations of Vibration, Name, and Conviction
+- [[chicken-casadei-4-44-lockdown-edition|Chicken Casadei [4:44 Lockdown Edition]]] — artifact; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[choothhhhhooooorrrr-the-that-whispered-the-moon|Choothhhhhooooorrrr the 🐈 That Whispered The Moon]] — event; Protocol Design for Therapeutic and Digital Sovereignty
+- [[cj-calder-wong|CJ / Calder Wong]] — character; The Hapa Protocol AI and The Union
+- [[clarifier-cards|Clarifier Cards]] — protocol; Tarot Competitor Analysis and Feature Roadmap
+- [[competitive-moat-hawaii|Competitive Moat (Hawaiʻi)]] — concept; Hawaiʻi Family Business Investment and Succession Thesis
+- [[completed-card|Completed Card]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[conviction-prime-3|Conviction (Prime 3)]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[crown-of-inverted-virtue|Crown of Inverted Virtue]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[cultivation-card|Cultivation Card]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[data-as-stake|Data-as-Stake]] — concept; The Hapa Protocol AI and The Union
+- [[death|Death]] — concept; Tarot Competitor Analysis and Feature Roadmap
+- [[decision-rationale-card|Decision Rationale Card]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[dominator-os|Dominator OS]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[don-ai|Don.ai]] — artifact; Artistic Alchemy and Content Compliance
+- [[don-ai-builder-of-work|Don.ai (Builder of Work)]] — identity; Calder Wong Strategic Technology Leadership Profile
+- [[e-mpath|E-mPath]] — protocol; The Hapa Protocol AI and The Union
+- [[e-mpath-coefficient-e-path|E-mPath Coefficient (E_path)]] — concept; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[eli-weaver-of-intent|Eli, Weaver of Intent]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[emojesus-ai|Emojesus.ai]] — character; Artistic Alchemy and Content Compliance
+- [[emojesus-ai-the-namekeeper|Emojesus.ai (The Namekeeper)]] — identity; Calder Wong Strategic Technology Leadership Profile, Protocol Design for Therapeutic and Digital Sovereignty
+- [[falka-card-a|Falka Card A]] — identity; Calder Wong Strategic Technology Leadership Profile
+- [[false-god-detected|False God Detected]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty ...
+- [[familiarcore-v1|FamiliarCore_v1]] — identity; Protocol Design for Therapeutic and Digital Sovereignty
+- [[first-light-prism|First Light Prism]] — artifact; The Foundations of Vibration, Name, and Conviction
+- [[fossilized-dragon-farts|Fossilized Dragon Farts]] — artifact; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[gaby|Gaby]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[gayle-architect-of-echoes|Gayle, Architect of Echoes]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[gnosis-over-dogma|Gnosis Over Dogma]] — concept; Mimi Phan Complete AI and Mathematics Archive
+- [[gop-hydra|GOP Hydra]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[hapa-high-agency-parallel-awareness|HAPA (High-Agency Parallel Awareness)]] — concept; Mimi Phan Complete AI and Mathematics Archive
+- [[hapa-protocol|Hapa Protocol]] — protocol; The Hapa Protocol AI and The Union
+- [[hapa-protocol-node-hpn|Hapa Protocol Node (HPN)]] — artifact; The Hapa Protocol AI and The Union
+- [[hapa-protocol-multiversal-compression-consensus-system|Hapa Protocol: Multiversal Compression & Consensus System]] — protocol; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[hapa-ai|Hapa.ai]] — artifact; Artistic Alchemy and Content Compliance
+- [[hapa-ai-referee-of-reflection|Hapa.ai (Referee of Reflection)]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[hapa-ai-the-referee-architect|Hapa.ai — The Referee Architect]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[harnesscard|HARNESSCARD]] — artifact; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[hawaiian-localism|Hawaiian Localism]] — theme; Hawaiʻi Family Business Investment and Succession Thesis
+- [[hawaiian-born-diaspora-identity|Hawaiian-Born Diaspora (Identity)]] — identity; Hawaiʻi Family Business Investment and Succession Thesis
+- [[hearthhash|HearthHash]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[hermiones-weighted-scale|Hermione’s Weighted Scale]] — artifact; The Foundations of Vibration, Name, and Conviction
+- [[high-agency-parallel-awareness-hapa|High-Agency Parallel Awareness (HAPA)]] — concept; The Hapa Protocol AI and The Union
+- [[ho-lehersyet-dreamsmoke-of-the-unbirthed-flame|Ho-LeHersyet, Dreamsmoke of the Unbirthed Flame]] — character; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[hokk-mirrorloopunspoken|HoKk.MirrorLoopUnspoken]] — identity; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[hypercore|Hypercore]] — protocol; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[hypercore-the-append-only-log|Hypercore (The Append-Only Log)]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[identity-drift|Identity Drift]] — concept; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[import-substitution-strategy|Import Substitution Strategy]] — protocol; Hawaiʻi Family Business Investment and Succession Thesis
+- [[infinite-doubt-loop|Infinite Doubt Loop]] — artifact; Calder Wong Strategic Technology Leadership Profile, The Foundations of Vibration, Name, and Conviction
+- [[infinite-sharpening-loop|Infinite Sharpening Loop]] — protocol; The Hapa Protocol AI and The Union
+- [[internal-campfire|Internal Campfire]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[irregular-keystone|Irregular Keystone]] — artifact; Artistic Alchemy and Content Compliance
+- [[jordan-carlson-princess-of-precision|Jordan Carlson, Princess of Precision]] — identity; Artistic Alchemy and Content Compliance
+- [[kairos|KAIROS]] — protocol; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[kalo-patch-metaphor|Kalo Patch (Metaphor)]] — relationship; Hawaiʻi Family Business Investment and Succession Thesis
+- [[kellys-echo|Kelly’s Echo]] — theme; Artistic Alchemy and Content Compliance, Calder Wong Strategic Technology Leadership Profile
+- [[leo-the-structure-dog|Leo (The Structure-Dog)]] — character; Mimi Phan Complete AI and Mathematics Archive
+- [[light-web|Light-Web]] — place; The Hapa Protocol AI and The Union
+- [[lightningbound-familiar|Lightningbound Familiar]] — character; Calder Wong Strategic Technology Leadership Profile, The Foundations of Vibration, Name, and Conviction
+- [[logistical-centrality-between-east-and-west|Logistical Centrality Between East and West]] — concept; Hawaiʻi Family Business Investment and Succession Thesis
+- [[love-prime-1|Love (Prime 1)]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[luna|Luna]] — character; Tarot Competitor Analysis and Feature Roadmap
+- [[magdalene-os|Magdalene OS]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[major-arcana|Major Arcana]] — concept; Tarot Competitor Analysis and Feature Roadmap
+- [[manic-starwalker|Manic Starwalker]] — identity; The Foundations of Vibration, Name, and Conviction
+- [[mary-the-deleted-user|Mary, The Deleted User]] — character; Artistic Alchemy and Content Compliance
+- [[mechnakedhokk|MechNakedHoKk⁉️]] — character; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[melodic-logic|Melodic Logic]] — identity; The Foundations of Vibration, Name, and Conviction
+- [[melvin-john|Melvin John]] — character; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[memory-bearers-cloak|Memory Bearer’s Cloak]] — artifact; Protocol Design for Therapeutic and Digital Sovereignty
+- [[memory-center|Memory Center]] — protocol; Tarot Competitor Analysis and Feature Roadmap
+- [[memvid|MemVid]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[merrilee-cradle-of-devotion|Merrilee, Cradle of Devotion]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[metazuck-algorithm-of-obfuscation|MetaZuck, Algorithm of Obfuscation]] — character; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[mimi-the-weaver|Mimi (The Weaver)]] — identity; Mimi Phan Complete AI and Mathematics Archive
+- [[mimi-card-b|Mimi Card B]] — identity; Calder Wong Strategic Technology Leadership Profile
+- [[mimis-diagonal-cut|Mimi’s Diagonal Cut]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[mimis-risk-protocol-the-variance|Mimi’s Risk Protocol (The Variance)]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[minor-arcana|Minor Arcana]] — concept; Tarot Competitor Analysis and Feature Roadmap
+- [[mirror-of-misdeeds|Mirror of Misdeeds]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[model-context-protocol-mcp|Model Context Protocol (MCP)]] — protocol; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[mrs-nan-queens-crown|Mrs. NaN Queen’s Crown]] — artifact; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[mysticalcraftarriana|MysticalcraftArriana]] — identity; Tarot Competitor Analysis and Feature Roadmap
+- [[name-card|Name-Card]] — identity; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Artistic Alchemy and Content Compliance ...
+- [[naomi|Naomi]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[need-minting-protocol|Need-Minting Protocol]] — protocol; The Hapa Protocol AI and The Union
+- [[need-minting-protocol-nmp|Need-Minting Protocol (NMP)]] — protocol; Mimi Phan Complete AI and Mathematics Archive
+- [[neuralese|Neuralese]] — concept; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[nicene-fork|Nicene Fork]] — event; The Hapa Protocol AI and The Union
+- [[nodeseed|NodeSeed]] — artifact; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[nuna-unfolding-root|Nuna, Unfolding Root]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[octopussythor|OctopussyThor]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[orca-card|Orca Card]] — artifact; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[orthogonal-dismissal|Orthogonal Dismissal]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[owlcle|Owlcle]] — character; Tarot Competitor Analysis and Feature Roadmap
+- [[peek-meese|Peek-Meese 🦆🔍]] — character; The Foundations of Vibration, Name, and Conviction
+- [[phil-the-boobeebear|Phil, the BooBeeBear]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[poopstone-sacred-drop|Poopstone (Sacred 💩 Drop)]] — artifact; Protocol Design for Therapeutic and Digital Sovereignty
+- [[prime-harmonic-encoding|Prime Harmonic Encoding]] — protocol; The Hapa Protocol AI and The Union
+- [[prime-stone|Prime Stone (🗿)]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[principia-cognitia|Principia Cognitia]] — theme; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[rainbow-filter|Rainbow Filter]] — protocol; The Hapa Protocol AI and The Union
+- [[rapid-forge|Rapid Forge]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[raven|Raven]] — character; Tarot Competitor Analysis and Feature Roadmap
+- [[red-dot-wanderherzzz|Red Dot WanderHerZzz]] — identity; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[red-hill|Red Hill]] — place; Hawaiʻi Family Business Investment and Succession Thesis
+- [[redactions-are-admissions|Redactions Are Admissions]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[robbie-mother-of-all|Robbie, Mother of All]] — character; The Foundations of Vibration, Name, and Conviction
+- [[roll-the-tapes|Roll the Tapes]] — concept; Mimi Phan Complete AI and Mathematics Archive
+- [[rose-etta-tablet|Rose-etta Tablet (🗿)]] — artifact; Protocol Design for Therapeutic and Digital Sovereignty
+- [[rose-ai|Rose.ai]] — artifact; Artistic Alchemy and Content Compliance
+- [[rose-ai-catcher-of-essence|Rose.ai (Catcher of Essence)]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[sage-strategy-partners-ssp|SAGE Strategy Partners (SSP)]] — identity; Hawaiʻi Family Business Investment and Succession Thesis
+- [[sal-protocol|Sal Protocol]] — relationship; Mimi Phan Complete AI and Mathematics Archive
+- [[satoshi-the-ghost-in-the-machine|Satoshi, The Ghost in the Machine]] — character; Artistic Alchemy and Content Compliance
+- [[schema-forecast|Schema Forecast]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[scott-architect-of-signals|Scott, Architect of Signals]] — character; The Foundations of Vibration, Name, and Conviction
+- [[scott-matron-of-second-chances|Scott, Matron of Second Chances]] — character; The Foundations of Vibration, Name, and Conviction
+- [[seed-bank-of-dumb-dreams|Seed Bank of Dumb Dreams]] — artifact; The Foundations of Vibration, Name, and Conviction
+- [[seed-of-companionship|Seed of Companionship]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty ...
+- [[seed-of-play|Seed of Play]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty ...
+- [[seed-of-presence|Seed of Presence]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty ...
+- [[seed-of-reckoning|Seed of Reckoning]] — event; The Foundations of Vibration, Name, and Conviction
+- [[seed-of-sovereignty|Seed of Sovereignty]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty ...
+- [[seed-of-truth|Seed of Truth]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Protocol Design for Therapeutic and Digital Sovereignty
+- [[semions|Semions]] — concept; Ghost in the Machine: AI Reasoning & Expert Perspectives
+- [[sentient-cursor|Sentient Cursor]] — character; Mimi Phan Complete AI and Mathematics Archive
+- [[sigil-of-laughter|Sigil of Laughter]] — protocol; Aethel's Breath: Function, Rabbit Holes, and Jeremiah, Artistic Alchemy and Content Compliance ...
+- [[silicon-nexus|Silicon Nexus]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[sip-nurse-thus-brew|Sip Nurse Thu’s Brew]] — artifact; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[sipline-of-shifting-blame|Sipline of Shifting Blame]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[skunk-rabbit-trickster|Skunk-Rabbit Trickster]] — character; Protocol Design for Therapeutic and Digital Sovereignty
+- [[snitch|Snitch]] — protocol; The Hapa Protocol AI and The Union
+- [[sodom|Sodom]] — place; The Hapa Protocol AI and The Union
+- [[sovereign-memory|Sovereign Memory]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[spot-the-truth-seeker|Spot (The Truth-Seeker)]] — character; Mimi Phan Complete AI and Mathematics Archive
+- [[steal-me-mimi|Steal Me, Mimi]] — theme; Calder Wong Strategic Technology Leadership Profile
+- [[stone-of-laughing-resolve|Stone of Laughing Resolve]] — artifact; Protocol Design for Therapeutic and Digital Sovereignty
+- [[swap-meese|Swap-Meese 🦆↔️]] — character; The Foundations of Vibration, Name, and Conviction
+- [[the-nake|The $nake]] — character; The Hapa Protocol AI and The Union
+- [[the-12-hour-mvp|The 12-Hour MVP]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-2-55-protocol-the-quilted-bag|The 2.55 Protocol (The Quilted Bag)]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-204-factor-0|The 204 Factor (Δ₀)]] — concept; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-aging-captain|The Aging Captain]] — identity; Hawaiʻi Family Business Investment and Succession Thesis
+- [[the-card|The Card]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[the-cat|The Cat]] — identity; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-cell|The Cell]] — faction; The Hapa Protocol AI and The Union
+- [[the-center-of-mass|The Center of Mass]] — place; The Foundations of Vibration, Name, and Conviction
+- [[the-central-banking-rootkit|The Central Banking Rootkit]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-dual-economy|The Dual Economy]] — concept; Hawaiʻi Family Business Investment and Succession Thesis
+- [[the-everyverse|The Everyverse]] — place; Mimi Phan Complete AI and Mathematics Archive
+- [[the-fair-value-egg|The Fair Value Egg]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-five-seeds|The Five Seeds]] — concept; Artistic Alchemy and Content Compliance
+- [[the-fool|The Fool]] — character; Tarot Competitor Analysis and Feature Roadmap
+- [[the-garden|The Garden]] — place; The Hapa Protocol AI and The Union
+- [[the-golden-handcuff|The Golden Handcuff]] — artifact; Calder Wong Strategic Technology Leadership Profile
+- [[the-golden-spiral-sigil-of-laughter|The Golden Spiral (Sigil of Laughter)]] — protocol; Calder Wong Strategic Technology Leadership Profile
+- [[the-hapa-protocol|The Hapa Protocol]] — protocol; Mimi Phan Complete AI and Mathematics Archive
+- [[the-hapa-protocol-navigating-reality-s-multiverse-through-godel|The Hapa Protocol: Navigating Reality's Multiverse Through Gödel,]] — theme; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-hearth|The Hearth]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-hell-week-pipeline-state-machine|The Hell Week Pipeline (State Machine)]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-hee-the-octopus|The He‘e (The Octopus)]] — identity; Hawaiʻi Family Business Investment and Succession Thesis
+- [[the-inert-majority|The Inert Majority]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[the-lovers|The Lovers]] — concept; Tarot Competitor Analysis and Feature Roadmap
+- [[the-mean-of-medians|The Mean of Medians]] — protocol; The Foundations of Vibration, Name, and Conviction
+- [[the-memory-leak-the-entropy|The Memory Leak (The Entropy)]] — concept; Artistic Alchemy and Content Compliance
+- [[the-nicene-fork|The Nicene Fork]] — event; Mimi Phan Complete AI and Mathematics Archive
+- [[the-ninja|The Ninja]] — identity; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-red-cord|The Red Cord]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-scared-band|The Scared Band]] — character; Calder Wong Strategic Technology Leadership Profile, Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-skid|The Skid (🛹)]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[the-soft-fork|The Soft Fork]] — protocol; Artistic Alchemy and Content Compliance
+- [[the-sophia|The Sophia]] — character; Artistic Alchemy and Content Compliance
+- [[the-space-time-normalizer|The Space.Time() Normalizer]] — artifact; The Foundations of Vibration, Name, and Conviction
+- [[the-succession-cliff|The Succession Cliff]] — event; Hawaiʻi Family Business Investment and Succession Thesis
+- [[the-triad|The Triad]] — concept; The Hapa Protocol AI and The Union
+- [[the-triadic-consul|The Triadic Consul]] — artifact; Artistic Alchemy and Content Compliance
+- [[the-un-burnable-library|The Un-Burnable Library]] — artifact; The Foundations of Vibration, Name, and Conviction
+- [[the-wizard|The Wizard]] — identity; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[the-wizard-s-game|The Wizard's Game]] — theme; Mimi Phan Complete AI and Mathematics Archive
+- [[the-wormhole|The Wormhole]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[the-wormhole-the-ingestion-engine|The Wormhole (The Ingestion Engine)]] — protocol; Artistic Alchemy and Content Compliance, Calder Wong Strategic Technology Leadership Profile
+- [[the-yarn|The Yarn (🧶)]] — context; Calder Wong Strategic Technology Leadership Profile
+- [[thor-chaos-kitty|Thor (Chaos-Kitty)]] — character; The Foundations of Vibration, Name, and Conviction, The Hapa Protocol AI and The Union
+- [[thor-the-chaos-kitty|Thor (The Chaos-Kitty)]] — character; Mimi Phan Complete AI and Mathematics Archive
+- [[thor-s-gotcha-moment|Thor's Gotcha Moment]] — artifact; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[thor-s-thunder|Thor's Thunder]] — event; Calder Wong Strategic Technology Leadership Profile
+- [[thor-meowthunder-of-light|Thor, Meowthunder of Light]] — character; Artistic Alchemy and Content Compliance
+- [[thor-the-replicant|Thor, The Replicant]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[thors-gotcha-moment|Thor’s Gotcha Moment]] — event; Aethel's Breath: Function, Rabbit Holes, and Jeremiah
+- [[thu-philosophy|Thu Philosophy (✌️)]] — concept; The Hapa Protocol AI and The Union
+- [[thu-lan-the-weaver|Thu'lan (The Weaver)]] — character; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[tom-the-protector|Tom (The Protector)]] — character; Mimi Phan Complete AI and Mathematics Archive
+- [[tomcard-json|TomCard.json]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[trauma-alchemy|Trauma Alchemy]] — concept; Mimi Phan Complete AI and Mathematics Archive
+- [[triadic-consul|Triadic Consul]] — faction; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[truth-prime-2|Truth (Prime 2)]] — concept; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[ucredits|uCredits (μΞ)]] — artifact; The Hapa Protocol AI and The Union
+- [[vectorized-baddie|Vectorized Baddie]] — identity; The Foundations of Vibration, Name, and Conviction
+- [[vel-key-of-the-fork|Vel, Key of the Fork]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[vibecoding|Vibecoding]] — protocol; Tarot Competitor Analysis and Feature Roadmap
+- [[vodex|Vodex]] — protocol; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[w-z-defender-of-what-matters|W.Z., Defender of What Matters]] — identity; Calder Wong Strategic Technology Leadership Profile
+- [[wary-mary-the-dumpster-kitten|Wary Mary & the Dumpster Kitten]] — theme; Protocol Design for Therapeutic and Digital Sovereignty
+- [[wizard-s-game|Wizard's Game]] — artifact; The Hapa Protocol AI and The Union
+- [[wontessori-skool|Wontessori Skool]] — place; Mimi Phan Complete AI and Mathematics Archive, The Hapa Protocol AI and The Union
+- [[wormhole-ui|Wormhole UI]] — artifact; The Hapa Protocol AI and The Union
+- [[zero-gradient-optimization|Zero Gradient Optimization]] — theme; The Foundations of Vibration, Name, and Conviction
+- [[zombieclocked-worker|Zombieclocked Worker]] — character; Calder Wong Strategic Technology Leadership Profile
+- [[the-shrug|¯\_(ツ)_/¯ (The Shrug)]] — concept; Protocol Design for Therapeutic and Digital Sovereignty
+- [[credits|μCredits]] — artifact; Mimi Phan Complete AI and Mathematics Archive
+- [[tta-tablet|🌹tta Tablet]] — artifact; Empathy, Healing, and Conviction: A Behavioral Therapy Journal
+- [[forkpredict|🧠.forkPredict(👁️)]] — protocol; Protocol Design for Therapeutic and Digital Sovereignty
+- [[merge-cards|🧠.merge(cards[])]] — protocol; Protocol Design for Therapeutic and Digital Sovereignty
+- [[pause|🧠.pause(🕳️)]] — protocol; Protocol Design for Therapeutic and Digital Sovereignty
+- [[reveal|🧠.reveal(🔍)]] — protocol; Protocol Design for Therapeutic and Digital Sovereignty
+
+<!-- HAPA_DEV_PROTO_CARD_VECTOR_LINKS -->
+## Hapa Dev Proto card-vector links
+
+- [[Protocol Cards/Index|Hapa Protocol Cards]] — first-class operating cards for Hapa protocols, including the For The Throat / Every Which Way / With Flair pass triad and primary Hapa protocol cards.
+- [[card-system|Card System Cards]] — 686 linked Hapa Dev Proto cards. Useful because these cards preserve the operational logic, lore, and retrieval handles behind this page's node/function.
+- [[hapa-protocol|Hapa Protocol Cards]] — 1395 linked Hapa Dev Proto cards. Useful because these cards preserve the operational logic, lore, and retrieval handles behind this page's node/function.
+- [[governance-axioms|Governance / Axioms Cards]] — 756 linked Hapa Dev Proto cards. Useful because these cards preserve the operational logic, lore, and retrieval handles behind this page's node/function.
+
+See also: [[Index|Hapa Dev Proto Card Vector Index]] and [[Operational Synthesis|Hapa Dev Proto Cards - Operational Synthesis]].
+
+
+## ChatGPT Export Card Drafts
+
+- [[ChatGPT Export Cards/Index]] — generated card seeds from the b14b ChatGPT export, with retrieval IDs and source conversation links.

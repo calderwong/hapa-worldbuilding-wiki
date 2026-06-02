@@ -1,0 +1,145 @@
+# MassiveHistory Systems and Artifacts
+
+First-pass systems/artifacts detected across massivehistory. Use this as a routing table for future wiki expansion.
+
+- [[Hapa Protocol]] — 36081 hits
+- [[Hypercore]] — 18184 hits
+- [[Wormhole]] — 8865 hits
+- [[Wontessori]] — 7880 hits
+- [[Cards]] — 5487 hits
+- [[Overwatch]] — 2935 hits
+- [[Roll the Tapes]] — 2007 hits
+- [[.Overwatch]] — 1251 hits
+- [[Hapa Node]] — 1183 hits
+- [[Silicon Nexus]] — 235 hits
+- [[Seed of Presence]] — 150 hits
+- [[Hermes]] — 28 hits
+- [[AdapterKit]] — 14 hits
+- [[Seed of Companionship]] — 13 hits
+- [[Name-Card]] — 10 hits
+- [[Lightmare]] — 7 hits
+- [[Seed of Play]] — 2 hits
+- [[NotebookLM]] — 1 hits
+- [[Seed of Truth]] — 1 hits
+
+## Repository/path signals
+- `CJ/Calder` — 544
+- `.space` — 285
+- `.wav` — 283
+- `.md` — 281
+- `.txt` — 279
+- `audio/video` — 278
+- `.mp4` — 277
+- `text/markdown` — 275
+- `compute/storage` — 275
+- `.mp3` — 274
+- `Export/Import` — 273
+- `animations/transitions` — 273
+- `upvote/downvote` — 273
+- `Lightning/USDT` — 273
+- `Pattern/Memory` — 272
+- `text/string` — 272
+- `reddish/orange` — 272
+- `.mov` — 272
+- `description/synopsis` — 272
+- `node/Truth` — 272
+- `Boltage/Emotional` — 272
+- `add/edit/accept` — 272
+- `created/added` — 272
+- `UI/UX` — 162
+- `I/O` — 161
+- `.merge` — 143
+- `share/day` — 141
+- `compression/capture` — 141
+- `.pause` — 141
+- `.move` — 141
+- `.choice` — 139
+- `Role/Identity` — 139
+- `creative/insightful` — 139
+- `.spawn` — 138
+- `trust/karma-based` — 137
+- `CJ/Thu` — 137
+- `Calder/Thor` — 136
+- `Love/Thu` — 136
+- `warrior/protector` — 136
+- `Anchor/Connection` — 136
+- `Force/Unwavering` — 136
+- `protocol/soul` — 136
+- `2D/1D` — 136
+- `high-tech/math` — 136
+- `Protocol/Partnership` — 136
+- `CJ/Calder/Thu` — 136
+- `Phamiliars/Humans` — 136
+- `Hapa/Thu` — 136
+- `Player/Seeker` — 136
+- `Commander/EDH` — 136
+- `equation-dreamer/formalizer` — 136
+- `path/function` — 136
+- `Wontessori/Wizard` — 136
+- `nothing/debt` — 136
+- `speech/emotion` — 135
+- `.Overwatch` — 117
+- `.venv/bin/activate` — 94
+- `.init` — 93
+- `7/1/202588` — 79
+- `HTTP/1.1` — 78
+- `$HAPA_DESKTOP_ROOT/Project` — 74
+- `2/3` — 73
+- `electron/main.ts` — 61
+- `.icns` — 61
+- `.node_token` — 56
+- `$HAPA_FRONT_DOOR_ROOT-llada-node/.venv/bin/python` — 55
+- `modified/created` — 52
+- `C/S/T` — 51
+- `.hapa_node_registry` — 49
+- `.ok` — 41
+- `.shortAndLong` — 37
+- `eslint/no-explicit-any` — 36
+- `.message-content` — 32
+- `Lyrics/Text` — 31
+- `Cymatica_Vision/cymatica/src/Tools` — 30
+- `.venv/bin` — 29
+- `$HAPA_DEV_PROTO_ROOT` — 27
+- `$HAPA_FRONT_DOOR_ROOT-llada-node/.venv/lib/python3.9/site-packages/urllib3` — 27
+- `issues/3020` — 27
+- `$HAPA_FRONT_DOOR_ROOT-crypto-node/Sources/hapa-crypto-node/main.swift` — 26
+- `$HAPA_FRONT_DOOR_ROOT-llada-node` — 26
+- `.git` — 24
+- `CI/CD` — 24
+- `n/a` — 23
+- `and/or` — 22
+- `GB/s` — 21
+- `copy/paste` — 21
+- `UIKit/AppKit` — 21
+- `ports/auth` — 21
+- `.namaSama` — 20
+- `Audio/BPM` — 20
+- `AR/VR` — 20
+- `$HAPA_OVERWATCH_ROOT` — 19
+- `Cymatica_Vision/cymatica` — 19
+- `/v1/tasks/node1` — 19
+- `google-cloud/aiplatform` — 19
+- `electron/p2p.ts` — 18
+- `/v1/telemetry` — 18
+- `.hapaGemy` — 18
+- `Cymatica_Vision/cymatica/src/App` — 17
+- `/v1/capabilities` — 17
+- `$HAPA_TELEMETRY_NODE_ROOT/.venv/bin/python` — 17
+- `application/json` — 17
+- `/v1/tasks/623b6907-72bc-4ca2-8b0e-91cd70331afe` — 17
+- `Audio/BPM/Style` — 17
+- `.png` — 16
+- `src/pages/CardLibrary.tsx` — 16
+- `wormhole/pro` — 16
+- `tasks/assets` — 15
+- `.utf8` — 15
+- `.hapa_nodes` — 15
+- `/v1/system` — 15
+- `Cymatica_Vision/cymatica/src/Tools/TestAutoPlay.swift` — 15
+- `UI/CLI/API` — 15
+- `ecosystem/TEST_CARD_DECK.md` — 15
+- `24/7` — 14
+- `ARKit/ARCore` — 14
+- `L/T/C` — 14
+- `export/import` — 13
+- `port/auth` — 13

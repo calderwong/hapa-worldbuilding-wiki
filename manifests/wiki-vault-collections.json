@@ -95,7 +95,8 @@
       "git_policy": "pointer_only",
       "observed_size": "25M",
       "contains": [
-        "generated avatar skill CMS JSON export"
+        "generated avatar skill CMS JSON export",
+        "generated avatar skill assignment maps"
       ]
     }
   ],

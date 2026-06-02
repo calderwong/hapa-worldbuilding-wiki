@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Hapa node topology explainer</title>
+  <desc id="desc">A layered topology diagram for Hapa workbench, memory, media, inference, and operations nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#080a12" offset="0"/>
+      <stop stop-color="#131b2f" offset="1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="680" rx="30" fill="url(#bg)"/>
+  <text x="60" y="70" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800">Hapa Node Topology</text>
+  <text x="60" y="104" fill="#9aa7bd" font-family="Inter, Arial, sans-serif" font-size="15">A local-first mesh: one operator surface, many specialized services, shared provenance.</text>
+
+  <g stroke="#273047" stroke-width="2">
+    <line x1="600" y1="178" x2="600" y2="530"/>
+    <line x1="600" y1="300" x2="245" y2="300"/>
+    <line x1="600" y1="300" x2="955" y2="300"/>
+    <line x1="600" y1="410" x2="245" y2="410"/>
+    <line x1="600" y1="410" x2="955" y2="410"/>
+  </g>
+
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(600 178)">
+      <circle r="66" fill="#151b2d" stroke="#f4c35c" stroke-width="3"/>
+      <text y="-8" fill="#ffffff" font-size="20" font-weight="800">Workbench</text>
+      <text y="20" fill="#9aa7bd" font-size="13">hapa-dev-proto</text>
+    </g>
+    <g transform="translate(245 300)">
+      <rect x="-120" y="-48" width="240" height="96" rx="18" fill="#10192d" stroke="#78a6ff"/>
+      <text y="-6" fill="#ffffff" font-size="18" font-weight="700">Memory Nodes</text>
+      <text y="22" fill="#9aa7bd" font-size="13">Hypercore, Cards, Wiki</text>
+    </g>
+    <g transform="translate(955 300)">
+      <rect x="-120" y="-48" width="240" height="96" rx="18" fill="#10192d" stroke="#8ef0c4"/>
+      <text y="-6" fill="#ffffff" font-size="18" font-weight="700">Inference Nodes</text>
+      <text y="22" fill="#9aa7bd" font-size="13">OpenAI, local MLX, LTX</text>
+    </g>
+    <g transform="translate(245 410)">
+      <rect x="-120" y="-48" width="240" height="96" rx="18" fill="#10192d" stroke="#c06fff"/>
+      <text y="-6" fill="#ffffff" font-size="18" font-weight="700">Media Nodes</text>
+      <text y="22" fill="#9aa7bd" font-size="13">image, video, audio loops</text>
+    </g>
+    <g transform="translate(955 410)">
+      <rect x="-120" y="-48" width="240" height="96" rx="18" fill="#10192d" stroke="#ffaa54"/>
+      <text y="-6" fill="#ffffff" font-size="18" font-weight="700">Ops Nodes</text>
+      <text y="22" fill="#9aa7bd" font-size="13">Overwatch, telemetry, keys</text>
+    </g>
+    <g transform="translate(600 530)">
+      <rect x="-145" y="-50" width="290" height="100" rx="20" fill="#0d1324" stroke="#f4c35c"/>
+      <text y="-8" fill="#ffffff" font-size="18" font-weight="700">Provenance Layer</text>
+      <text y="20" fill="#9aa7bd" font-size="13">prompts, outputs, resources, receipts</text>
+    </g>
+  </g>
+
+  <g fill="#78a6ff" opacity=".8">
+    <circle cx="600" cy="300" r="5"/>
+    <circle cx="600" cy="410" r="5"/>
+  </g>
+</svg>
