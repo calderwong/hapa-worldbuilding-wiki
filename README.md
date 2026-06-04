@@ -63,7 +63,6 @@ Working principle:
 
 Treat Hapa as both a real technical ecosystem and a mythopoetic development world. Pages should clearly label what is technical architecture, personal/profile context, metaphor, lore, or speculative future fiction.
 
-
 ## Second Pass Development Distillation
 
 New second-pass outputs added from massivehistory chunks plus Desktop repository inventory:
@@ -159,6 +158,17 @@ Bananas option: contributors may opt into Bananas work-contribution tracking for
 <!-- HAPA-README-QUALITY-PASS-2026-05-22 -->
 
 ## Hapa ecosystem context
+
+
+### Shared ecosystem pattern
+
+Hapa is built as a constellation of modular nodes. Each node owns a focused capability, but participates in a shared protocol for provenance, handoff, cards, memory, and operations.
+
+Every node is designed for both human operators and AI agents. The target contract is three surfaces: a UI for direct human review/control, an API for node-to-node and agent calls, and a CLI for scripted runs, audits, and handoffs. Individual repos may be at different maturity levels, but the public contract is that humans and agents can inspect, operate, and verify the node.
+
+Hapa nodes power AI agents and avatar-agents that build new nodes and enhance existing ones. As work moves through the ecosystem, it is mined for utility, wisdom, and repeatable logic, then distilled into Hapa Cards: portable packets of skills, context, memories, and operational patterns.
+
+Humans and AIs use Hapa Cards to discuss, ideate, prototype, and deploy increasingly complex workflows through a playable, card-collecting mechanic. Collaboration history, skills, work artifacts, and canonical decisions are stored in [hapa-second-brain](https://github.com/calderwong/hapa-second-brain), enriched into [Hapa Worldbuilding Wiki](https://github.com/calderwong/hapa-worldbuilding-wiki) entries, and converted back into cards. Avatar-agents can also be combined or specialized into purpose-built identities with their own storage, lore, canon, card decks, skills, and protocols.
 
 ### Purpose
 
