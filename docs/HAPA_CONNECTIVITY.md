@@ -1,7 +1,7 @@
 <!-- HAPA-CONNECTIVITY-DOC:BEGIN -->
 # Hapa Connectivity
 
-Generated: 2026-06-01T01:03:18.082Z
+Generated: 2026-06-03T23:17:21.541Z
 
 This file is a publication-safe cross-link for humans and AIs. It describes how this repo fits into the Hapa system without embedding private local paths, secrets, heavy assets, DB payloads, or generated media.
 
@@ -15,17 +15,17 @@ This file is a publication-safe cross-link for humans and AIs. It describes how 
 
 ## Role
 
-This repo is the canonical wiki/source-map plane for Hapa worldbuilding, operations notes, node pages, and human-readable source truth. Heavy raw exports, generated written corpora, media, and relation DBs are companion vault collections described by `manifests/wiki-vault-collections.json`.
+This repo is the canonical wiki/content plane for Hapa worldbuilding, operations notes, node pages, and human-readable source truth.
 
 ## Reads From
 
 - Hapa ecosystem docs and node manifests.
 - Second Brain relation exports or memory summaries when this node needs durable recall.
-- Private assets, generated corpora, raw exports, and relation DBs through `$HAPA_VAULT_ROOT`, not checked-in binaries or DB payloads.
+- Private assets and generated media through `$HAPA_VAULT_ROOT`, not checked-in binaries.
 
 ## Writes To
 
-- Source-safe docs, schemas, pointer manifests, small fixtures, and graph/index files that can pass publication preflight.
+- Source-safe docs, schemas, manifests, or small fixtures that can pass publication preflight.
 
 ## Related Hapa Nodes
 
@@ -51,18 +51,17 @@ This repo is the canonical wiki/source-map plane for Hapa worldbuilding, operati
 - Publication wave: `wave_3_large_dirty_or_archive`
 - Current assembly gate: `local_pointer_after_review`
 
-Source code, docs, schemas, small diagrams, and tiny fixtures are Git candidates after preflight. Runtime DBs, WAL/SHM files, local tokens, generated media, large JSON/JSONL exports, model weights, logs, app bundles, and vault exports stay out of public Git and should be represented by pointer manifests or rebuild instructions.
+Source code, docs, schemas, and tiny fixtures are Git candidates after preflight. Runtime DBs, WAL/SHM files, local tokens, generated media, model weights, logs, app bundles, and vault exports stay out of public Git and should be represented by pointer manifests or rebuild instructions.
 
 ## Open Gates
 
-- Review source candidates after `.gitignore` excludes vault payloads before pinning.
+- Review 79 dirty working-tree entries before pinning.
 - Choose GitHub owner, repo name, and private/public visibility before remote creation.
 
 ## Safe Next Commands
 
 - `git status --short`
 - `Apply vault pointer manifests only after vault copy and hash verification.`
-- `Validate manifests/wiki-vault-collections.json before packaging.`
 - `Commit only intentional docs/source changes after reviewing the dirty worktree.`
 - `Choose GitHub owner, repo name, and private/public visibility before remote creation.`
 - `Run gitleaks/history scan before public release.`
