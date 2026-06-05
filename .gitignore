@@ -155,3 +155,4 @@ Nodes/Proposed/
 # Allow the existing tracked source-package anchors to keep updating.
 !Nodes/Index.md
 !Nodes/Existing/Hapa Worldbuilding Wiki.md
+!Nodes/Existing/hapa-character-sheet.md

@@ -25,6 +25,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | hapa-agent-registry-node | registry / discovery node | working scaffold | 13 | 1 | [[Nodes/Existing/hapa-agent-registry-node|page]] |
 | hapa-anvil-node | card quality / forging node | working scaffold | 12 | 4 | [[Nodes/Existing/hapa-anvil-node|page]] |
 | hapa-avatar-node | avatar / phamiliar media node | working scaffold | 16 | 6 | [[Nodes/Existing/hapa-avatar-node|page]] |
+| hapa-character-sheet | character sheet / portfolio surface | runtime-ready private app | n/a | n/a | [[Nodes/Existing/hapa-character-sheet|page]] |
 | hapa-chat-app | chat / Hermes room node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-chat-app|page]] |
 | hapa-crypto-node | cryptography / identity node | implemented / actively scaffolded | 4011 | 60 | [[Nodes/Existing/hapa-crypto-node|page]] |
 | hapa-cu | repository / proto-node | placeholder / artifact | 7 | 0 | [[Nodes/Existing/hapa-cu|page]] |
