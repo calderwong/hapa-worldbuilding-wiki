@@ -8,6 +8,8 @@ related:
   - "[[README]]"
   - "[[Nodes/Existing/Hapa Worldbuilding Wiki]]"
   - "[[Source Notebooks]]"
+
+**For full context when using the wiki:** Combine with the **Hapa front door** for the live services, quickstart, architecture, glossary, and operator tools: `$HAPA_DESKTOP_ROOT/hapa/README.md` + new `docs/NEW_AGENT_QUICKSTART.md`, `ECOSYSTEM_ARCHITECTURE.md`, `GLOSSARY.md`.
   - "[[Development/Hapa Wiki Viewer App]]"
 ---
 

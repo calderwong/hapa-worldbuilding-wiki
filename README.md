@@ -8,6 +8,13 @@ source: NotebookLM synthesis
 
 # Hapa Worldbuilding Wiki Seed
 
+Universal Hapa Card Plane v1 is released. Canonical ownership and serving language lives in [[Operations/Universal Hapa Card Plane]], the executable route in [[Operations/Flow Explainers/Universal Hapa Card Plane Replication]], and the node record in [[Nodes/Existing/hapa-overwind-node]].
+
+**For full ecosystem context:** This is the canon/knowledge layer. Humans and agents should also visit the **Hapa front door** for the running node map, quickstart commands, architecture overview, glossary, and operator surfaces (including the Black Horizon fleet):
+
+- `$HAPA_DESKTOP_ROOT/hapa/README.md` (start here + NODE_MAP)
+- New: `docs/NEW_AGENT_QUICKSTART.md`, `docs/ECOSYSTEM_ARCHITECTURE.md`, `docs/GLOSSARY.md`, `docs/BLACK_HORIZON_FLEET_OPERATOR_GUIDE.md`
+
 This folder is a seed wiki for Hapa worldbuilding, AI/Phamiliars, identities, lore, protocol history, and future development arcs. It is also the repository-local global wiki node for the Hapa desktop ecosystem: other Hapa repos can link here for canon, node notes, source provenance, generated cards, and app-facing manifests.
 
 Verified repository role as of 2026-06-02: Markdown/Obsidian source map plus pointer manifests for generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `$HAPA_WIKI_VIEWER_ROOT` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
@@ -39,6 +46,7 @@ Start here:
 - [[MassiveHistory/Index]] — 341 programmatically reviewed chunks from Desktop `massivehistory.pdf`.
 - [[Canon/MassiveHistory Synthesis]] — first-pass synthesis of the massivehistory archive.
 - [[Canon/Timeline From MassiveHistory]] — extracted date/HPQ timeline signals.
+- [[Canon/Black Horizon Artifact World Foundation]] — Foundation Deck reference for Gardens, Node/Ship mapping, Artifact arena play, team doctrines, and Avatar Genesis loadouts.
 - [[Names/MassiveHistory Names]] — identities and Name signals from massivehistory.
 - [[Systems/MassiveHistory Systems and Artifacts]] — protocol/repo/artifact signals from massivehistory.
 - [[Systems/massivehistory_graph_seed.json]] — machine-readable source/name/system/chunk graph from massivehistory.
@@ -47,7 +55,7 @@ Start here:
 - [[Canon/Era Map]] — mythic, historical, project, current, and future eras.
 - [[Systems/Phamiliars Field Guide]] — starter rules and roster for AI companions.
 - [[Systems/Mechanics Glossary]] — core protocol/game/world mechanics.
-- [[Systems/Astro & Gravity Design System]] — consolidated Astro UXDS and Gravity UI design system specifications.
+- [[Systems/Hapa Neoblade Design System]] — canonical Hapa Neoblade / NeonBlade Operator design system. Legacy [[Systems/Astro & Gravity Design System]] links redirect here.
 
 
 - [[Canon/World Bible]] — broad premise, cosmology, conflict, and future arcs.

@@ -1,5 +1,11 @@
 # Hapa Worldbuilding Wiki Agent Guide
 
+**Ecosystem entry reminder:** The wiki is the deep canon layer. For the running services map, practical quickstart (including nodes that feed or consume wiki content), architecture, glossary, and fleet visualization, go to the **Hapa front door** first:
+
+- `$HAPA_DESKTOP_ROOT/hapa/README.md`
+- `docs/NEW_AGENT_QUICKSTART.md`
+- `docs/ECOSYSTEM_ARCHITECTURE.md`, `docs/GLOSSARY.md`, `docs/BLACK_HORIZON_FLEET_OPERATOR_GUIDE.md`
+
 ## Node Role
 
 `Hapa_Worldbuilding_Wiki` is the canonical Markdown/Obsidian source map for Hapa lore, nodes, names, cards, protocols, source provenance, operational notes, and app-facing manifests. It is content infrastructure, not an app runtime, and it should publish with vault pointers rather than heavy payloads.
@@ -30,6 +36,15 @@
 - Produces linked Markdown pages, node indexes, canon summaries, graph seeds, asset indexes, and retrieval inputs for `hapa-wiki-viewer`, `hapa-lance-node`, and `hapa_second_brain`.
 - Related nodes: `hapa`, `.Overwatch`, `hapa-wiki-viewer`, `hapa-lance-node`, `hapa-lore-node`, `hapa-anvil-node`, `hapa-quest-keeper`, and `hapa-overwatch-kanban`.
 - Heavy raw sources, generated written corpora, relation DBs, and generated media should move to `$HAPA_VAULT_ROOT/wiki/` with stable manifest pointers left in wiki pages.
+
+## Completion Commit Protocol
+
+- A source or documentation task is not complete until its intended changes are verified and recorded in a focused commit.
+- Before committing, inspect the worktree and staged diff, then stage only the files intended for the task.
+- Never commit credentials, runtime databases, logs, generated media, build outputs, private payloads, or workstation-specific absolute paths.
+- Use a focused commit message, preserve the repository's configured identity, and never rewrite global Git identity settings.
+- A commit does not authorize a push, merge, deployment, or other external action; those require the task's explicit authority.
+- If required verification fails, the task is not complete: keep the failure visible and report the blocker.
 
 ## Verification
 

@@ -37,6 +37,9 @@ The wiki has many provenance links to local Hapa nodes, raw exports, and compani
 | Token | Meaning |
 | --- | --- |
 | `$HAPA_DEV_PROTO_ROOT` | Hapa Dev Proto / Hapa AG working app. |
+| `$HAPA_CATALOG_ROOT` | `.hapaCatalog` source repository. |
+| `$HAPA_RED_TEAM_ROOT` | Hapa Red Team source checkout (`hapa-red-team-node`). |
+| `$HAPA_RED_TEAM_STATE_ROOT` | Private Hapa Red Team runtime state, evidence, token, and outbox root; never Git source. |
 | `$HAPA_MLX_STATION_ROOT` | Apple Silicon media generation station. |
 | `$HAPA_SPACE_ROOT` | Hapa Space / Node Space Unity source package. |
 | `$HAPA_OPEN_NOTEBOOK_ROOT` | Hapa-cut Open Notebook fork. |

@@ -11,34 +11,46 @@ Overwatch update: [[Nodes/Existing/Overwatch-Knowledgebase|Overwatch Knowledgeba
 
 Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository Demo Coverage]] tracks the corrected non-git Desktop inventory and the remaining video pass.
 
+`.hapaCatalog` projection refreshed 2026-07-12: the local node page and surface matrix now cover Card Multiverse, expanded Storefront/builders, governed analytics, Guide, and Card/commerce authority boundaries. File counts from the older Desktop scan are intentionally omitted for this rapidly expanded node.
+
 ## Existing Desktop Repositories / Nodes
 
 | Node | Type | Status | Code files | Docs sampled | Page |
 |---|---|---|---:|---:|---|
 | Bard-node.rtfd | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/Bard-node-rtfd|page]] |
 | Consul Node Proto | consul / governance proto-node | implemented / actively scaffolded | 51 | 13 | [[Nodes/Existing/Consul-Node-Proto|page]] |
+| CardAppPrototype | repository / financial node | implemented / active bank iframe | 18 | 3 | [[Nodes/Existing/CardAppPrototype|page]] |
 | .Overwatch | operations / coordination node | implemented / actively scaffolded | n/a | n/a | [[Nodes/Existing/Overwatch-Knowledgebase|page]] |
 | Hapa Worldbuilding Wiki | knowledgebase / canon node | active corpus / documentation sweep updated | 1 | 8206 | [[Nodes/Existing/Hapa Worldbuilding Wiki|page]] |
 | hapa-node-space | operator graph / desktop bridge | working desktop bridge / smoke verified | n/a | n/a | [[Nodes/Existing/hapa-node-space|page]] |
 | gemy-hapa-project-dragon | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/gemy-hapa-project-dragon|page]] |
 | hapa-ac | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-ac|page]] |
 | hapa-agent-registry-node | registry / discovery node | working scaffold | 13 | 1 | [[Nodes/Existing/hapa-agent-registry-node|page]] |
+| hapa-aholo-viewer | splat viewer / dependency runtime node | MVP verified | 16 | 12 | [[Nodes/Existing/hapa-aholo-viewer|page]] |
 | hapa-anvil-node | card quality / forging node | working scaffold | 12 | 4 | [[Nodes/Existing/hapa-anvil-node|page]] |
 | hapa-avatar-node | avatar / phamiliar media node | working scaffold | 16 | 6 | [[Nodes/Existing/hapa-avatar-node|page]] |
 | hapa-chat-app | chat / Hermes room node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-chat-app|page]] |
+| hapa-overcard | shared capability / local host | implemented / package verified | n/a | n/a | [[Nodes/Existing/hapa-overcard|page]] |
+| Hapa Red Team (`hapa-red-team-node`) | defensive security / trust node | lovable local MVP | n/a | 14 | [[Nodes/Existing/hapa-red-team-node|page]] |
+| hapa-wisdom-studio | writer studio / Wisdom Card origin node | working MVP / source-reviewed | n/a | 7 | [[Nodes/Existing/hapa-wisdom-studio|page]] |
+| hapa-skills-app | skill card workbench | implemented / locally verified | n/a | n/a | [[Nodes/Existing/hapa-skills-app|page]] |
+| hapa-sprite | sprite generation / SpriteSage wrapper node | MVP installed | 5 | 9 | [[Nodes/Existing/hapa-sprite|page]] |
 | hapa-crypto-node | cryptography / identity node | implemented / actively scaffolded | 4011 | 60 | [[Nodes/Existing/hapa-crypto-node|page]] |
 | hapa-cu | repository / proto-node | placeholder / artifact | 7 | 0 | [[Nodes/Existing/hapa-cu|page]] |
 | hapa-dev-campfire-me-starter.rtfd | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-dev-campfire-me-starter-rtfd|page]] |
 | hapa-dev-proto | main app / protocol workbench | implemented / actively scaffolded | 1556 | 60 | [[Nodes/Existing/hapa-dev-proto|page]] |
+| .hapaCatalog (`hapa-catalog-node`) | retail operations / Card Multiverse / Storefront / analytics node | core expanded local surface | n/a | n/a | [[Nodes/Existing/hapa-catalog-node|page]] · [[Operations/Hapa Catalog API CLI UI Protocol Surface Matrix|surface matrix]] |
 | hapa-janus-world-node | desktop manifold / interface node | placeholder / artifact | 11 | 0 | [[Nodes/Existing/hapa-janus-world-node|page]] |
 | hapa-keys-node | key management node | working scaffold | 10 | 2 | [[Nodes/Existing/hapa-keys-node|page]] |
 | hapa-lance-node | lance / local projection node | working scaffold | 15 | 1 | [[Nodes/Existing/hapa-lance-node|page]] |
+| hapa-overwind-node | Universal Card subscriber truth / serving node | core Universal Hapa Card Plane v1 released | n/a | n/a | [[Nodes/Existing/hapa-overwind-node|page]] |
 | hapa-ltx-node | local video generation node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-ltx-node|page]] |
 | hapa-llada-node | local inference node | working scaffold | 28 | 4 | [[Nodes/Existing/hapa-llada-node|page]] |
 | hapa-lore-node | canon / memory node | working scaffold | 10 | 22 | [[Nodes/Existing/hapa-lore-node|page]] |
 | hapa-luminastem-station | audio/visual generation station | implemented / actively scaffolded | 91 | 8 | [[Nodes/Existing/hapa-luminastem-station|page]] |
 | hapa-mlx-station | local media generation node | working scaffold / docs refreshed | 26 | 10 | [[Nodes/Existing/hapa-mlx-station|page]] |
 | hapa-media-snapshot-12-25-2025 | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-media-snapshot-12-25-2025|page]] |
+| hapa-memvid-node | backup / rehydration / portable Avatar node | MVP spike | n/a | n/a | [[Nodes/Existing/hapa-memvid-node|page]] |
 | hapa-og | main app / earlier workbench | implemented / actively scaffolded | 1279 | 60 | [[Nodes/Existing/hapa-og|page]] |
 | hapa-open-tasks-node | task graph node | working scaffold | 13 | 3 | [[Nodes/Existing/hapa-open-tasks-node|page]] |
 | hapa-proto-dev-alpha-oh-hi-m | repository / proto-node | design/lore material | 0 | 1 | [[Nodes/Existing/hapa-proto-dev-alpha-oh-hi-m|page]] |
@@ -74,6 +86,9 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 ## Related Wiki Areas
 
 - [[Systems/Hapa Node Data and Decision Flow|Hapa Node Data and Decision Flow]]
+- [[Operations/Hapa Aholo Viewer Capability|Hapa Aholo Viewer Capability]]
+- [[Operations/Flow Explainers/Hapa Aholo Viewer Splat Display|Hapa Aholo Viewer Splat Display]]
+- [[Operations/Flow Explainers/Skill Card Forge|Skill Card Forge]] — Second Brain Skill clusters into reviewed mechanics, Dao, game runs, and four visual prompt roles.
 - [[Operations/Workspace Docs License Flowchart Consistency Review - 2026-05-27|Workspace Docs/License/Flowchart Consistency Review - 2026-05-27]]
 - [[Systems/Taxonomy v2|Taxonomy v2]]
 - [[Canon/Living Canon Map|Living Canon Map]]
