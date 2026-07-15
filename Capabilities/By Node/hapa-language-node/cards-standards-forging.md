@@ -1,0 +1,20 @@
+---
+title: hapa-language-node — Cards / Standards / Forging
+node: hapa-language-node
+capability: Cards / Standards / Forging
+capability_slug: cards-standards-forging
+status: verified prototype 0.1
+---
+
+# hapa-language-node — Cards / Standards / Forging
+
+Hapa Language authors source-scoped `hapa.language.meaning-card.v1` records and
+deterministically derives Universal Hapa Card envelopes/events without
+surrendering native custody. Its separate immutable outbox reports
+`local_unacknowledged`, `local_stale`, or `acknowledged`; Anvil is offline
+validation-only. Acknowledgement requires an exact imported receipt whose
+authenticity is `operator_attested_not_cryptographically_verified`; validation
+of its declared Postgres bindings does not cryptographically prove producer
+identity or independently prove live Postgres durability. Candidate linguistic
+content is not accepted teaching canon. See
+[[Nodes/Existing/hapa-language-node]].
