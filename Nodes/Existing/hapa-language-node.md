@@ -2,10 +2,11 @@
 title: Hapa Language · Meaning Cards
 node_id: hapa-language-node
 status: verified prototype 0.1
+updated: 2026-07-15
 node_type: multilingual meaning-card learning node
 local_root: $HAPA_DESKTOP_ROOT/hapa-language
 default_port: 8893
-auth: bearer or same-origin session
+auth: automatic bounded literal-loopback browser session; bearer for API/CLI
 kanban: hapa-app-hapa-language
 receipt_authenticity: operator_attested_not_cryptographically_verified
 ---
@@ -32,6 +33,10 @@ it does not promote a linguistic claim or lesson into Hapa canon.
 - The app has a standalone Git repository, shared UI/API/JSON-CLI feature
   spine, authenticated loopback service, deterministic storage and tests,
   desktop lifecycle, in-app documentation, and a Hapa Neoblade interface.
+- Its first-party literal-loopback UI automatically establishes or resumes a
+  bounded, non-browser-readable `HttpOnly; SameSite=Strict` session without
+  code lookup or paste; browser mutations retain CSRF and API/CLI clients
+  retain bearer auth.
 - Ten bundled source-scoped Cards exercise contrast, construction, gesture,
   pragmatics, sound/script, and regional variation.
 - Signed append-only origin events, private learner evidence, contribution
@@ -80,7 +85,9 @@ the outer truth state.
 
 ## Surfaces
 
-- UI: `http://127.0.0.1:8893/`
+- UI: `http://127.0.0.1:8893/`; its first-party browser session is established
+  or resumed automatically under the strict same-machine guards in
+  [[Operations/Hapa Protocol Standards]].
 - Public health: `GET http://127.0.0.1:8893/health`
 - Authenticated capabilities: `GET http://127.0.0.1:8893/capabilities`
 - Authenticated feature API: `/v1/*`
