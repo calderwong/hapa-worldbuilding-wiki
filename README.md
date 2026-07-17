@@ -8,6 +8,8 @@ source: NotebookLM synthesis
 
 # Hapa Worldbuilding Wiki Seed
 
+**Public ecosystem directory:** use [Hapa Awesome](https://github.com/calderwong/hapa-awesome), its [human catalog](https://github.com/calderwong/hapa-awesome/blob/main/docs/NODES.md), or its [machine-readable registry](https://github.com/calderwong/hapa-awesome/blob/main/data/nodes.json) to traverse every currently public Hapa repository. This wiki owns canon and protocol language; it is not the complete public app registry.
+
 This folder is a seed wiki for Hapa worldbuilding, AI/Phamiliars, identities, lore, protocol history, and future development arcs. It is also the repository-local global wiki node for the Hapa desktop ecosystem: other Hapa repos can link here for canon, node notes, source provenance, generated cards, and app-facing manifests.
 
 Verified repository role as of 2026-06-02: Markdown/Obsidian source map plus pointer manifests for generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `$HAPA_WIKI_VIEWER_ROOT` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
@@ -199,12 +201,12 @@ Canonical Markdown knowledge graph for Hapa lore, nodes, names, cards, systems, 
 
 ### Related Hapa nodes
 
-- [hapa-dev-proto](https://github.com/calderwong/hapa-dev-proto-private) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
+- [hapa-dev-proto](https://github.com/calderwong/hapa-dev-proto) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
 - [.Overwatch](https://github.com/calderwong/overwatch) — Operations map: inventory, source index, task inbox, protocols, and runbooks.
 - [hapa-telemetry-node](https://github.com/calderwong/hapa-telemetry-node) — Discovery/monitoring hub for node health, capabilities, launchers, and relationships.
 - [hapa-keys-node](https://github.com/calderwong/hapa-keys-node) — Local key vault used by authenticated nodes and tools.
 - [hapa-lore-node](https://github.com/calderwong/hapa-lore-node) — Chronicle/canon service for daily progress, lore, and searchable wisdom.
-- [hapa-anvil-node](https://github.com/calderwong/hapa-anvil-node) — Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.
+- `hapa-anvil-node` — local-only Card standardization/evaluation/forge node; discover it through the local front-door Node Map.
 - [hapa-janus-world-node](https://github.com/calderwong/hapa-janus-world-node) — World-state truth kernel and event tape for Janus/desktop simulation work.
 - [hapa-mlx-station](https://github.com/calderwong/hapa-mlx-station) — Apple Silicon media-generation station that produces visual/audio assets for cards, wiki, and production runs.
 - [hapa-lance-node](https://github.com/calderwong/hapa-lance-node) — Local indexing/projection layer for cards, wiki chunks, embeddings, and multimodal records.
