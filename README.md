@@ -42,6 +42,7 @@ All visible NotebookLM notebooks review: 15 notebooks reviewed; raw outputs unde
 Start here:
 
 - [[Protocols/Index]] — first-class protocol hub for operating methods, Protocol Cards, sequential passes, validation gates, and flow explainers.
+- [Upstream Attribution and Ownership](docs/UPSTREAM_ATTRIBUTION.md) — Owned / Adapted / Integrated / Upstream vocabulary, original-repository linking rule, benchmark attribution, and the MTPLX ownership boundary.
 - [[Canon/Introduction for Humans]] — Zero-knowledge onboarding guide for human operators, designers, and leaders.
 - [[Canon/Introduction for AIs]] — Zero-knowledge blueprint, microservice port matrix, and schema runtime guide for AI agents.
 - [[Notebook Reviews/Index]] — all visible NotebookLM notebooks reviewed into source-note pages.
@@ -154,7 +155,7 @@ PY
 
 Project-level license: MIT under `Hapa.ai / Calder Wong`; see `LICENSE`.
 
-Attribution and source-notice policy: preserve third-party/source notices where present. Imported raw artifacts, NotebookLM-derived source material, copied media, model outputs, or external excerpts may carry separate provenance or usage constraints; do not erase them when editing the wiki.
+Attribution and source-notice policy: preserve third-party/source notices where present. Imported raw artifacts, NotebookLM-derived source material, copied media, model outputs, or external excerpts may carry separate provenance or usage constraints; do not erase them when editing the wiki. Forks, wrappers, and integrations must also follow [Upstream Attribution and Ownership](docs/UPSTREAM_ATTRIBUTION.md) and link the original repository before repeating upstream feature or benchmark claims.
 
 Bananas option: contributors may opt into Bananas work-contribution tracking for attribution. Bananas is an optional Hapa contribution ledger signal for useful work and provenance; it does not replace the MIT License. See [[NOTICE|License Notice and Bananas Attribution]].
 
