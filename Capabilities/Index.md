@@ -9,6 +9,8 @@ Manual local-MVP addition (2026-07-13): [[Nodes/Existing/hapa-red-team-node|Hapa
 
 Manual verified-prototype addition (2026-07-14): [[Nodes/Existing/hapa-language-node|Hapa Language]] advertises [[Capabilities/By Node/hapa-language-node/cards-standards-forging|Cards / Standards / Forging]], [[Capabilities/By Node/hapa-language-node/governance-consul|Governance / Consul]], [[Capabilities/By Node/hapa-language-node/media-embodiment|Media / Embodiment]], [[Capabilities/By Node/hapa-language-node/memory-lore-provenance|Memory / Lore / Provenance]], and [[Capabilities/By Node/hapa-language-node/tasks-coordination|Tasks / Coordination]]. Its ten bundled linguistic Cards remain candidate/inference content and are not accepted teaching canon.
 
+Manual measured-prototype addition (2026-07-18): [[Nodes/Existing/hapa-krea2-identity-node|Hapa Krea 2 Identity Node]] advertises [[Capabilities/By Node/hapa-krea2-identity-node/local-inference-compute|Local Inference / Compute]]. It runs the specialized no-ComfyUI Apple MLX identity-edit path; synthetic evidence exists, while real human identity quality and release readiness remain gated. Generated manifest counts may lag until the next capability refresh.
+
 This section turns node capabilities into first-class wiki pages. A capability is a reusable Hapa power: something a node, Card cluster, Phamiliar, app, or process can do.
 
 The goal is to make the wiki navigable by problem-solution function, not just repository name.
@@ -24,7 +26,7 @@ The goal is to make the wiki navigable by problem-solution function, not just re
 - [[Capabilities/Capability Pages/tasks-coordination|Tasks / Coordination]] — 9 node profiles
 - [[Capabilities/Capability Pages/telemetry-registry|Telemetry / Registry]] — 4 node profiles
 - [[Capabilities/Capability Pages/trust-keys-crypto|Trust / Keys / Crypto]] — 4 node profiles
-- [[Capabilities/Capability Pages/local-inference-compute|Local Inference / Compute]] — 7 node profiles
+- [[Capabilities/Capability Pages/local-inference-compute|Local Inference / Compute]] — 8 node profiles
 - [[Capabilities/Capability Pages/media-embodiment|Media / Embodiment]] — 14 node profiles
 - [[Capabilities/Capability Pages/game-spatial-interface|Game / Spatial Interface]] — 15 node profiles
 - [[Capabilities/Capability Pages/notebook-corpus-synthesis|Notebook / Corpus Synthesis]] — 2 node profiles
@@ -33,6 +35,7 @@ The goal is to make the wiki navigable by problem-solution function, not just re
 
 ## By Node
 
+- [[Nodes/Existing/hapa-krea2-identity-node|Hapa Krea 2 Identity Node]]: [[Capabilities/By Node/hapa-krea2-identity-node/local-inference-compute|Local Inference / Compute]]
 - [[Nodes/Existing/hapa-language-node|Hapa Language]]: [[Capabilities/By Node/hapa-language-node/cards-standards-forging|Cards / Standards / Forging]], [[Capabilities/By Node/hapa-language-node/governance-consul|Governance / Consul]], [[Capabilities/By Node/hapa-language-node/media-embodiment|Media / Embodiment]], [[Capabilities/By Node/hapa-language-node/memory-lore-provenance|Memory / Lore / Provenance]], [[Capabilities/By Node/hapa-language-node/tasks-coordination|Tasks / Coordination]]
 - [[Nodes/Existing/hapa-wisdom-studio|Hapa Wisdom Studio]]: [[Capabilities/By Node/hapa-wisdom-studio/cards-standards-forging|Cards / Standards / Forging]], [[Capabilities/By Node/hapa-wisdom-studio/memory-lore-provenance|Memory / Lore / Provenance]], [[Capabilities/By Node/hapa-wisdom-studio/agents-phamiliars|Agents / Phamiliars]], [[Capabilities/By Node/hapa-wisdom-studio/notebook-corpus-synthesis|Notebook / Corpus Synthesis]], [[Capabilities/By Node/hapa-wisdom-studio/tasks-coordination|Tasks / Coordination]]
 - [[Nodes/Existing/hapa-catalog-node|.hapaCatalog]]: [[Capabilities/By Node/hapa-catalog-node/commerce-retail-operations|Commerce / Retail Operations]], [[Capabilities/Capability Pages/agents-phamiliars|Agents / Phamiliars]], [[Capabilities/Capability Pages/governance-consul|Governance / Consul]], [[Capabilities/Capability Pages/telemetry-registry|Telemetry / Registry]], [[Operations/Hapa Catalog API CLI UI Protocol Surface Matrix|API / CLI / UI / protocol matrix]]
