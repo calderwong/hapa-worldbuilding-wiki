@@ -86,3 +86,14 @@ Whenever an agent picks up, resumes, or receives a handoff for a new application
 2. Confirm the intended app root and repository boundary. Every new standalone app MUST be initialized as its own Git repository before implementation files are created. If the app intentionally belongs in a monorepo, verify that the app path is tracked by that repository before implementation; do not create an accidental nested repository.
 3. Inspect `git status --short --branch`, then establish or update the app README and `AGENTS.md` so Hapa standards remain visible inside the repository.
 4. Record the standards review and verified repository root in the task, handoff, session note, or append-only board evidence.
+
+## Process Boundary Safety Gate
+
+Before executing any new or changed process, worker, shell, or thread path, read `$HAPA_FRONT_DOOR_ROOT/docs/PROCESS_BOUNDARY_SAFETY.md` and statically review the spawn graph.
+
+- Make the executable/module, arguments, inherited environment, role, maximum fan-out/depth/retries, timeouts, and cleanup owner explicit.
+- Node `fork()` workers use `execArgv: []` or a documented allowlist and a worker-role recursion sentinel; do not blacklist a single parent flag and leave paired executable input behind.
+- Create children inside a cleanup boundary and use bounded cooperative shutdown, termination, and force-kill.
+- Do not invoke a forking/spawning module through `node -e`, `python -c`, or another inline evaluator.
+- If the command stalls, inspect its process tree and temporary footprint before retrying.
+- A pass includes return to the pre-run process/temp-path baseline with zero unowned descendants and a durable task/Card, postmortem, or Second Brain writeback.
