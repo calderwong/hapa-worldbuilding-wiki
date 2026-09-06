@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "hapa.curated-protocol-pointer.v1",
+  "id": "requirement-completion-batch-pilot",
+  "status": "active-pilot",
+  "sourceOwner": "Hapa Worldbuilding Wiki",
+  "created": "2026-09-06",
+  "canonicalPath": "Operations/Requirement Completion Batch Pilot.md",
+  "secondBrainArticle": "hapa-requirement-completion-batch-pilot",
+  "sourceTask": "01a072d3-d593-74f2-8c89-2470c2ee1a40",
+  "documents": [
+    {
+      "path": "Operations/Requirement Completion Batch Pilot.md",
+      "sha256": "efde7531f0ff5a935191ae4bc48ad5c21bd4e4990e072ea0a2d0e65088809b29"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "72ec8b7fcb642e386499b756d4d2f670878dd2240349ba377d2acdd780dcb552"
+    },
+    {
+      "path": "Operations/Hapa Protocol Standards.md",
+      "sha256": "a3556fb2bc1cb60884388dc7dff0aebf3e9315583ef3696bb4426a8d4e70276c"
+    },
+    {
+      "path": "Protocols/Index.md",
+      "sha256": "5c8f5e17cdc5e5057697c0d707612ec5c3564ebc4f4381a0c3a6ff34102bc1fc"
+    },
+    {
+      "path": "Operations/Index.md",
+      "sha256": "49fd22cefc32f8b35529e750b4382ebce5facb24f58281358afc0b627b8d94ef"
+    },
+    {
+      "path": "Skills/Second Brain Operating Stack.md",
+      "sha256": "14ec7a801a100ae4f6dacb4c2adbab23acbfb451bc1698f8f9d48730c2cec8e8"
+    }
+  ],
+  "retrieval": "Read the named local wiki page or Second Brain article; ignored curated Markdown remains local under the current publication boundary.",
+  "refresh": "Update affected local pages and source digests; refresh the named Second Brain article via the existing article writer/refresh-article command. No corpus rebuild is required.",
+  "fleetReplication": "not verified"
+}

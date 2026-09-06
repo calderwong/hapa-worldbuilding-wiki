@@ -97,3 +97,8 @@ Before executing any new or changed process, worker, shell, or thread path, read
 - Do not invoke a forking/spawning module through `node -e`, `python -c`, or another inline evaluator.
 - If the command stalls, inspect its process tree and temporary footprint before retrying.
 - A pass includes return to the pre-run process/temp-path baseline with zero unowned descendants and a durable task/Card, postmortem, or Second Brain writeback.
+
+<!-- HAPA_REQUIREMENT_BATCH_PILOT_V1 -->
+## Requirement completion workflow pilot — 2026-09-06
+
+For Echo Album continuation, read `$HAPA_FRONT_DOOR_ROOT/docs/REQUIREMENT_COMPLETION_BATCH_PILOT.md` and `$HAPA_AVATAR_BUILDER_ROOT/docs/ECHO_WORKFLOW_PILOT.md` before choosing work. Calder authorized coherent requirement batches with targeted checks during implementation and broad acceptance at the completed batch boundary. The method is **active-pilot**, not proven ecosystem-wide. Preserve required coverage, source integrity, process safety, human gates and existing mutation authority. Update the app's pilot state at meaningful batch events and append short postmortems; do not rerun broad suites merely because a checkpoint changed. Documentation-only methodology changes use document/link/schema/retrieval verification. See the canonical method for evidence reuse, failure escalation and adoption scope.
