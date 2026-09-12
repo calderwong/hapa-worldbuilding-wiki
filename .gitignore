@@ -156,3 +156,10 @@ Nodes/Proposed/
 !Nodes/Index.md
 !Nodes/Existing/Hapa Worldbuilding Wiki.md
 graphify-out/
+
+# Reviewed portable H3 workflow source; all other Operations content keeps its vault posture.
+!Operations/
+Operations/*
+!Operations/Flow Explainers/
+Operations/Flow Explainers/*
+!Operations/Flow Explainers/Hapa H3 Media Generation.md
