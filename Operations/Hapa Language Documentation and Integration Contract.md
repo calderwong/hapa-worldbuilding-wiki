@@ -183,6 +183,12 @@ stale derived projection.
 
 ## Known open work
 
+The initial content focus and ordered follow-through are specified in
+[[Operations/Hapa Language First Cards Discovery and Ranking Plan]]. It extends
+the bounded slice with false-friend and translation-residual detection,
+transparent ranking, persistent Card dossiers, language-specific assessment,
+evidence-based levels, and evaluated translation guidance.
+
 - Close the active Wiktionary/toolchain/capacity repairs and produce sealed,
   restorable lexical and usage cohorts.
 - Complete lexical senses, usage contexts, concept alignment, artifact

@@ -132,6 +132,12 @@ the outer truth state.
 
 ## Documentation maintenance
 
+The first content wave is planned in
+[[Operations/Hapa Language First Cards Discovery and Ranking Plan]]: written
+or spoken false friends, directed expression contrasts, multiple ranking
+profiles, per-Card custody, language-specific skills and translation guidance.
+It is proposed tasking, not an expansion of verified runtime capability.
+
 Capability, schema, source, activation, review, truth-label, privacy, board or
 integration changes must update the owning app documentation, this node and the
 affected flow/capability page; refresh Second Brain through its owned CLI/API;
