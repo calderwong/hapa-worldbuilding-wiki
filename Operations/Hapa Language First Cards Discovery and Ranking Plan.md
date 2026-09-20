@@ -15,6 +15,29 @@ Machine task packet: `docs/first-language-cards-tasking.json` in that repository
 Board: `hapa-app-hapa-language`. These are proposed implementation tasks;
 planning creates no teaching acceptance or implemented scoring/translation service.
 
+### First implementation checkpoint — 2026-09-20
+
+The owning app now contains an editorial review edition, documented in
+`hapa-language/docs/FIRST_LANGUAGE_CARDS_REVIEW.md`. Open `/review-edition`
+on the app origin. P01 explores casino in Italian/English; P02 explores
+恋の予感 in Japanese/English. Two manually researched source-linked drafts,
+seven reference records and authored practice scenes are reviewable through
+UI/API/CLI. They were not mined from the staged topic graph and are not the
+governed forge's output. Source-byte custody and independent human review
+remain missing; all twelve-Card release coverage gates remain open.
+
+Editorial vectors are estimates, with unknown values represented as intervals.
+They are not pair-calibrated confidence or measured learner value. Stable draft
+IDs, revision-file hashes and a C09 parent reference preserve proposal lineage;
+they do not substitute for per-Card Hypercore. Feedback download is explicit,
+private and unverified, not teaching acceptance. Do not put raw review notes
+in the Wiki or board. Preserve old revisions when implementing successors.
+
+Current next step: Calder's editorial review in parallel with bounded evidence
+and rights work, followed by independent bilingual/curator review and real
+Card custody. Do not lower the existing forge gates to turn these previews
+into accepted Cards. The source guide contains the ordered execution path.
+
 See [[Nodes/Existing/hapa-language-node]],
 [[Operations/Hapa Language Documentation and Integration Contract]], and
 [[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop]].

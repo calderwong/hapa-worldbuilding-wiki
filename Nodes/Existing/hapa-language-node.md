@@ -48,6 +48,18 @@ it does not promote a linguistic claim or lesson into Hapa canon.
 
 ### Candidate content
 
+A two-pilot **editorial review edition** is now implemented at
+`/review-edition`, authenticated `GET /v1/review-edition`, and the
+`review-edition` JSON CLI command. P01 is Italian/English casino context;
+P02 is Japanese/English 恋の予感 paraphrase comparison. These source-linked
+lesson drafts have stable draft IDs/revision digests, prompts/reveals,
+counterevidence and explicit missing review/custody. They are not forged Cards,
+do not replace C09, and award no XP. Feedback is page-memory-only with an
+explicit private download; no server feedback persistence is claimed.
+Source: `hapa-language/docs/FIRST_LANGUAGE_CARDS_REVIEW.md` and
+`docs/audits/2026-09-20-first-pilot-review.md`. See
+[[Operations/Hapa Language First Cards Discovery and Ranking Plan]].
+
 The ten linguistic Cards are candidate/inference content backed by cited
 sources and explicit validation facets. They are useful prototype material,
 but are **not accepted for teaching** and are not community validation.
