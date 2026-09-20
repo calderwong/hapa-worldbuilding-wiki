@@ -1,8 +1,8 @@
 ---
 title: Hapa Language · Meaning Cards
 node_id: hapa-language-node
-status: verified prototype 0.1
-updated: 2026-07-15
+status: verified prototype 0.1; real-language data program staged/incomplete
+updated: 2026-09-20
 node_type: multilingual meaning-card learning node
 local_root: $HAPA_DESKTOP_ROOT/hapa-language
 default_port: 8893
@@ -60,6 +60,18 @@ operator-carried delivery into Overwind, and production deployment evidence
 remain future work. Anvil use is currently reversible offline validation only;
 it does not forge or take custody of a Card.
 
+### Real-language data program
+
+The current staged WikiDict refresh is queryable in its audited builder and
+records 14,189,722 canonical pages, 16,621,336 redirect aliases, 14,742,118
+directed topic edges, 3,982,599 quarantined rows and all 30 directed language
+pairs. It is not the activated application corpus, lexical equivalence,
+accepted lesson content, or proof of pedagogy. Lexical senses, usage context,
+pair-specific calibration, authentic review and the first real-evidence Lesson
+Card remain open gates. See
+[[Operations/Hapa Language Documentation and Integration Contract]] and
+[[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop]].
+
 ## Source truth and custody
 
 - App and native Card truth: `$HAPA_DESKTOP_ROOT/hapa-language`.
@@ -69,8 +81,9 @@ it does not forge or take custody of a Card.
 - Acknowledged subscriber truth: the actual Overwind Postgres record. Hapa
   Language records a local `acknowledged` state only after an exact,
   operator-attested receipt passes the app's strict receipt import checks.
-- Explanatory truth: this Wiki page and
-  [[Operations/Flow Explainers/Hapa Language Meaning Card Learning Loop]].
+- Explanatory truth: this Wiki page,
+  [[Operations/Flow Explainers/Hapa Language Meaning Card Learning Loop]], and
+  [[Operations/Hapa Language Documentation and Integration Contract]].
 
 Hapa Language keeps native authoring custody under `hapa.language`. A local
 stage reports `local_unacknowledged`; a changed source reports `local_stale`.
@@ -116,3 +129,21 @@ the outer truth state.
   records.
 - The front door owns discoverability and probes health without auto-launching
   or claiming that an offline service is live.
+
+## Documentation maintenance
+
+Capability, schema, source, activation, review, truth-label, privacy, board or
+integration changes must update the owning app documentation, this node and the
+affected flow/capability page; refresh Second Brain through its owned CLI/API;
+verify stable retrieval handles; and append linked board evidence. A stale
+derived surface cannot override newer source truth. Private learner evidence,
+raw corpus bytes, credentials, recordings and unsupported teaching/canon claims
+never enter the Wiki or Second Brain.
+
+## Integration priority
+
+The first priority is one bounded real-language evidence slice ending in a
+reviewed Lesson Card or justified no-Card result. Anvil/Overwind custody follows
+authentic review. Lore/Consul, Media/OmniVoice, Lance, Catalog, Avatar/Agent
+routing, telemetry and spatial experiences are valuable downstream bridges but
+must not outrank or weaken that evidence path.

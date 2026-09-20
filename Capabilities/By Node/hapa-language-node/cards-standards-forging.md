@@ -17,4 +17,6 @@ authenticity is `operator_attested_not_cryptographically_verified`; validation
 of its declared Postgres bindings does not cryptographically prove producer
 identity or independently prove live Postgres durability. Candidate linguistic
 content is not accepted teaching canon. See
-[[Nodes/Existing/hapa-language-node]].
+[[Nodes/Existing/hapa-language-node]]. The incremental real-evidence route and
+its explicit no-Card outcome are defined in
+[[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop]].
