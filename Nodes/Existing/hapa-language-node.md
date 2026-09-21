@@ -158,6 +158,11 @@ or spoken false friends, directed expression contrasts, multiple ranking
 profiles, per-Card custody, language-specific skills and translation guidance.
 It is proposed tasking, not an expansion of verified runtime capability.
 
+The working semantic-distance vector, language/meaning breadth measures,
+relation and merge discipline, generative scene contract, Card collections and
+private evidence counters are summarized in
+[[Operations/Hapa Language Card Ranking and Visual Grammar]].
+
 Capability, schema, source, activation, review, truth-label, privacy, board or
 integration changes must update the owning app documentation, this node and the
 affected flow/capability page; refresh Second Brain through its owned CLI/API;

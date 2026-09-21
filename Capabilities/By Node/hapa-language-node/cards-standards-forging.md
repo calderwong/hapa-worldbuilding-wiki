@@ -25,3 +25,7 @@ The broad spelling/IPA discovery pool is explicitly **not a Card producer**.
 Lead IDs, source hashes and a local research database do not imply per-Card
 Hypercore custody. Only selected, reviewed leads enter forging; see
 [[Operations/Hapa Language Broad Target Discovery]].
+
+Ranking and generative presentation remain separate from forging authority.
+The working clustering, merge/relationship and visual grammar contract is
+[[Operations/Hapa Language Card Ranking and Visual Grammar]].
