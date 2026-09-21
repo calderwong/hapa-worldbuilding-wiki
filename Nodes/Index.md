@@ -50,6 +50,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | hapa-lore-node | canon / memory node | working scaffold | 10 | 22 | [[Nodes/Existing/hapa-lore-node|page]] |
 | hapa-luminastem-station | audio/visual generation station | implemented / actively scaffolded | 91 | 8 | [[Nodes/Existing/hapa-luminastem-station|page]] |
 | hapa-mlx-station | local media generation node | working scaffold / docs refreshed | 26 | 10 | [[Nodes/Existing/hapa-mlx-station|page]] |
+| Hapa YuE2 Music (`hapa-music-node`) | local music generation node | prototype / local-qualified | n/a | complete owning-repo suite | [[Nodes/Existing/hapa-music-node|page]] · [[Operations/Hapa YuE2 Music Registration and Operations|operations]] |
 | hapa-krea2-identity-node | specialized local identity image-edit node | measured prototype / human identity-quality gate open | n/a | complete owning-repo suite | [[Nodes/Existing/hapa-krea2-identity-node|page]] |
 | hapa-media-snapshot-12-25-2025 | repository / proto-node | placeholder / artifact | 0 | 0 | [[Nodes/Existing/hapa-media-snapshot-12-25-2025|page]] |
 | hapa-memvid-node | backup / rehydration / portable Avatar node | MVP spike | n/a | n/a | [[Nodes/Existing/hapa-memvid-node|page]] |
