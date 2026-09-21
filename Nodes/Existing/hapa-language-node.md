@@ -74,6 +74,14 @@ it does not forge or take custody of a Card.
 
 ### Real-language data program
 
+Calder's 2026-09-20 follow-up prioritizes a large target pool over further
+lesson engineering. The new broad lexical/IPA miner and `/discovery` browser
+are documented in [[Operations/Hapa Language Broad Target Discovery]]. They
+compare across source languages and keep spelling, accent-folded spelling,
+IPA equality and one-edit IPA leads separate. These source-linked research
+rows are not Cards, confirmed false friends, learner records or teaching
+approval, and do not complete the older corpus-repair tasks.
+
 The current staged WikiDict refresh is queryable in its audited builder and
 records 14,189,722 canonical pages, 16,621,336 redirect aliases, 14,742,118
 directed topic edges, 3,982,599 quarantined rows and all 30 directed language
@@ -159,6 +167,10 @@ raw corpus bytes, credentials, recordings and unsupported teaching/canon claims
 never enter the Wiki or Second Brain.
 
 ## Integration priority
+
+For the current 2026-09-20 pass, broad target discovery precedes additional
+lesson engineering per Calder's explicit request. The reviewed-Card priority
+below still governs conversion/publication, not the size of the research pool.
 
 The first priority is one bounded real-language evidence slice ending in a
 reviewed Lesson Card or justified no-Card result. Anvil/Overwind custody follows

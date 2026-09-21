@@ -20,3 +20,8 @@ content is not accepted teaching canon. See
 [[Nodes/Existing/hapa-language-node]]. The incremental real-evidence route and
 its explicit no-Card outcome are defined in
 [[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop]].
+
+The broad spelling/IPA discovery pool is explicitly **not a Card producer**.
+Lead IDs, source hashes and a local research database do not imply per-Card
+Hypercore custody. Only selected, reviewed leads enter forging; see
+[[Operations/Hapa Language Broad Target Discovery]].

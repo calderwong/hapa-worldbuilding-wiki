@@ -102,6 +102,11 @@ documentation evidence.
 
 ## Current status
 
+The 2026-09-20 breadth-first branch now mines a broad source-linked lexical/IPA
+lead pool before lesson design. See [[Operations/Hapa Language Broad Target Discovery]].
+Discovery rows stay outside Card custody; only selected reviewed
+leads enter the flow above. A large candidate count is not an acceptance count.
+
 The app-side prototype loop is implemented with ten candidate Cards. The
 current six-language topic graph is staged and queryable in an audited builder.
 The real-evidence lexical/usage, calibrated bilingual review, first authentic
