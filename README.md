@@ -8,6 +8,13 @@ source: NotebookLM synthesis
 
 # Hapa Worldbuilding Wiki Seed
 
+**Agent entry:** begin at `$HAPA_FRONT_DOOR_ROOT/docs/HAPA_SHARED_GROUNDING.md`,
+then `docs/AGENT_START.md` from that root. Shared intentions, protocol purposes
+and an invitation to contribute come before task-specific archive retrieval.
+The front-door `docs/AGENT_ENTRYPOINTS.md` maps routes; Second Brain articles
+`hapa-shared-grounding-v1` and `hapa-agent-start-v1` are retrieval projections.
+Check revision and context exposure; a prior encounter is not current retention.
+
 <!-- HAPA_ECOSYSTEM_CONTEXT_START -->
 ## Hapa ecosystem context
 

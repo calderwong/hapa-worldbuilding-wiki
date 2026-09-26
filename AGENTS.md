@@ -1,5 +1,14 @@
 # Hapa Worldbuilding Wiki Agent Guide
 
+## Common Hapa grounding
+
+For Hapa work, read `$HAPA_FRONT_DOOR_ROOT/docs/HAPA_SHARED_GROUNDING.md`, then
+`docs/AGENT_START.md` in that root. Understand the intentions, protocol purposes
+and invitation to contribute or challenge before task-specific retrieval.
+`docs/PROTOCOL_AWARENESS.md` distinguishes exact revision/context exposure from
+internalization. Changed or uncertain context requires reading again; current
+instructions and gates always win. The Wiki remains the canon/source owner.
+
 <!-- HAPA_ECOSYSTEM_AGENT_CONTEXT_START -->
 ## Ecosystem stage and claim discipline
 
