@@ -5,32 +5,42 @@ status: generated capability scaffold
 
 # Hapa Capabilities Index
 
+## Evidence boundary — 2026-10-01
+
+This generated scaffold classifies declared or proposed node roles and associated
+Cards. It is navigation, not a demonstration that each capability is implemented,
+running, safe, or currently available. Proposed nodes remain proposals; lore remains
+lore. Card associations and source presence do not establish empirical truth.
+Check the owning node source and dated runtime/test receipts before operational use.
+See [[Operations/Empirical Grounding Audit 2026-10-01]] for this bounded audit.
+
+
 Manual local-MVP addition (2026-07-13): [[Nodes/Existing/hapa-red-team-node|Hapa Red Team]] advertises [[Capabilities/By Node/hapa-red-team-node/trust-keys-crypto|Trust / Keys / Crypto]], [[Capabilities/By Node/hapa-red-team-node/telemetry-registry|Telemetry / Registry]], [[Capabilities/By Node/hapa-red-team-node/tasks-coordination|Tasks / Coordination]], [[Capabilities/By Node/hapa-red-team-node/cards-standards-forging|Cards / Standards / Forging]], [[Capabilities/By Node/hapa-red-team-node/memory-lore-provenance|Memory / Lore / Provenance]], and [[Capabilities/By Node/hapa-red-team-node/agents-phamiliars|Agents / Phamiliars]]. Generated counts below may lag until the capability manifest refresh.
 
 Manual verified-prototype addition (updated 2026-09-20): [[Nodes/Existing/hapa-language-node|Hapa Language]] advertises [[Capabilities/By Node/hapa-language-node/cards-standards-forging|Cards / Standards / Forging]], [[Capabilities/By Node/hapa-language-node/governance-consul|Governance / Consul]], [[Capabilities/By Node/hapa-language-node/media-embodiment|Media / Embodiment]], [[Capabilities/By Node/hapa-language-node/memory-lore-provenance|Memory / Lore / Provenance]], and [[Capabilities/By Node/hapa-language-node/tasks-coordination|Tasks / Coordination]]. Its ten bundled linguistic Cards remain candidate/inference content and are not accepted teaching canon. The staged real-language data path, integration map, and documentation continuity protocol are documented in [[Operations/Hapa Language Documentation and Integration Contract]] and [[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop]].
 
 Manual measured-prototype addition (2026-07-18): [[Nodes/Existing/hapa-krea2-identity-node|Hapa Krea 2 Identity Node]] advertises [[Capabilities/By Node/hapa-krea2-identity-node/local-inference-compute|Local Inference / Compute]]. It runs the specialized no-ComfyUI Apple MLX identity-edit path; synthetic evidence exists, while real human identity quality and release readiness remain gated. Generated manifest counts may lag until the next capability refresh.
 
-This section turns node capabilities into first-class wiki pages. A capability is a reusable Hapa power: something a node, Card cluster, Phamiliar, app, or process can do.
+This section turns node capabilities into first-class wiki pages. A capability here is a classification of intended or declared utility for a node, Card cluster, Phamiliar, app, or process; availability requires separate evidence.
 
 The goal is to make the wiki navigable by problem-solution function, not just repository name.
 
 ## Capability Pages
 
 - [[Capabilities/Capability Pages/developer-workbench-agent-comms|Developer Workbench / Agent Comms]] — 11 node profiles
-- [[Capabilities/Capability Pages/memory-lore-provenance|Memory / Lore / Provenance]] — 8 node profiles
+- [[Capabilities/Capability Pages/memory-lore-provenance|Memory / Lore / Provenance]] — 9 node profiles
 - [[Capabilities/Capability Pages/wormhole-ingestion|Wormhole / Ingestion]] — 4 node profiles
-- [[Capabilities/Capability Pages/cards-standards-forging|Cards / Standards / Forging]] — 10 node profiles
+- [[Capabilities/Capability Pages/cards-standards-forging|Cards / Standards / Forging]] — 11 node profiles
 - [[Capabilities/Capability Pages/name-identity|Name / Identity]] — 6 node profiles
-- [[Capabilities/Capability Pages/agents-phamiliars|Agents / Phamiliars]] — 12 node profiles
-- [[Capabilities/Capability Pages/tasks-coordination|Tasks / Coordination]] — 9 node profiles
-- [[Capabilities/Capability Pages/telemetry-registry|Telemetry / Registry]] — 4 node profiles
-- [[Capabilities/Capability Pages/trust-keys-crypto|Trust / Keys / Crypto]] — 4 node profiles
-- [[Capabilities/Capability Pages/local-inference-compute|Local Inference / Compute]] — 8 node profiles
-- [[Capabilities/Capability Pages/media-embodiment|Media / Embodiment]] — 14 node profiles
+- [[Capabilities/Capability Pages/agents-phamiliars|Agents / Phamiliars]] — 14 node profiles
+- [[Capabilities/Capability Pages/tasks-coordination|Tasks / Coordination]] — 10 node profiles
+- [[Capabilities/Capability Pages/telemetry-registry|Telemetry / Registry]] — 5 node profiles
+- [[Capabilities/Capability Pages/trust-keys-crypto|Trust / Keys / Crypto]] — 5 node profiles
+- [[Capabilities/Capability Pages/local-inference-compute|Local Inference / Compute]] — 7 node profiles
+- [[Capabilities/Capability Pages/media-embodiment|Media / Embodiment]] — 13 node profiles
 - [[Capabilities/Capability Pages/game-spatial-interface|Game / Spatial Interface]] — 15 node profiles
-- [[Capabilities/Capability Pages/notebook-corpus-synthesis|Notebook / Corpus Synthesis]] — 2 node profiles
-- [[Capabilities/Capability Pages/governance-consul|Governance / Consul]] — 7 node profiles
+- [[Capabilities/Capability Pages/notebook-corpus-synthesis|Notebook / Corpus Synthesis]] — 3 node profiles
+- [[Capabilities/Capability Pages/governance-consul|Governance / Consul]] — 6 node profiles
 - [[Capabilities/Capability Pages/commerce-retail-operations|Commerce / Retail Operations]] — 1 node profile
 
 ## By Node
