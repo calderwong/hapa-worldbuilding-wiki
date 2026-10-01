@@ -6,6 +6,21 @@ created: 2026-05-18
 source: NotebookLM synthesis
 ---
 
+
+## Current operational navigation — checked 2026-10-01
+
+For current operational decisions, use the front-door Agent Start and the current
+owning repository, then dated checks. May/June scan counts and generated node
+classifications below are historical snapshots. They do not measure today's
+implementation, availability, or understanding. See [the bounded grounding
+ledger](docs/EMPIRICAL_GROUNDING_AUDIT_2026-10-01.md).
+
+The inspected Second Brain checkout has a configured source remote
+`https://github.com/calderwong/hapa-second-brain-node.git`; its current source/API
+default is loopback port 8767. Overwind owns port 8788. These are source defaults,
+not a current HTTP availability receipt. A separate repository named
+`hapa-second-brain` must not be assumed identical solely from its name.
+
 # Hapa Worldbuilding Wiki Seed
 
 **Agent entry:** begin at `$HAPA_FRONT_DOOR_ROOT/docs/HAPA_SHARED_GROUNDING.md`,

@@ -1,4 +1,15 @@
 <!-- HAPA-CONNECTIVITY-DOC:BEGIN -->
+
+## Superseding local observation — 2026-10-01
+
+The inspected Wiki checkout now has configured GitHub and GitLab remotes
+(`calderwong/hapa-worldbuilding-wiki` and
+`paramation-group1/hapa-worldbuilding-wiki`). The generated June 3 link mode,
+79 dirty entries, and remote-creation gate below describe that historical scan;
+they are not current worktree or remote-existence facts. Configured remotes do
+not establish published branch contents, visibility, transfer integrity, or
+approval for a future push. Re-check local Git state before an operation.
+
 # Hapa Connectivity
 
 Generated: 2026-06-03T23:17:21.541Z
