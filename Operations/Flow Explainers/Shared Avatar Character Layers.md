@@ -11,8 +11,11 @@ owners: [hapa-avatar-builder, hapa-second-brain, hapa-writers-room]
 One authoritative character-layer history appears in two editable local views.
 Builder owns native Avatar identity, existing Mind and visual references. Second
 Brain owns the new Canon, Memory, Development and Lore text revisions. Writer’s
-Room owns story drafts and explicit portrayal bindings. The source contracts
-are `hapa.writer-characters/v1` and `hapa.character-memory/v1`.
+Room owns working story drafts and explicit portrayal bindings. The initial
+integration used `hapa.writer-characters/v1` and `hapa.character-memory/v1`.
+The v0.4 extension uses both contracts at v2, adding sourced historical reads,
+restores and explicit project checkpoints. Live acceptance is recorded
+separately from the original installation proof.
 
 ## Route
 
@@ -26,12 +29,24 @@ are `hapa.writer-characters/v1` and `hapa.character-memory/v1`.
    project/branch/scene scope. An unavailable owner stays unavailable; it does
    not become an empty or successfully synced record.
 4. Save carries the current Builder revision, expected memory revision/digest,
-   actor/instance, sources and operation ID. Second Brain atomically appends
+   derived actor/instance, structured sources, reason and operation ID. Second
+   Brain atomically appends
    and reads back one revision. A stale head refuses while the UI retains the
    unsaved draft. Exact retries reconcile the existing operation receipt.
 5. Refresh in either view reads the same Second Brain head and current Builder
    context. A direct authorized owner edit appears on the next refresh. No
    second writable copy of the four layers is kept in Builder’s Avatar JSON.
+6. History returns a metadata page. Reading an exact revision or UTC timestamp
+   retrieves saved layer text; exact restore validates its hash and content,
+   then appends against the current head. Old records remain unchanged. Native
+   Mind and visuals remain current owner context, not historical asset copies.
+7. Writer’s Room explicitly checkpoints exact story JSON and pinned scoped
+   character/song commitments in Second Brain. A checkpoint has its own
+   project/branch key and revision checks. Restoring the plot into a working
+   draft does not silently restore every character head.
+8. Builder’s authenticated Echo extension supplies read-only songs, lyrics,
+   references and recognized local audio. Pinned lyric excerpts preserve the
+   selected text and digest without mutating the album.
 
 ```mermaid
 flowchart LR
@@ -39,7 +54,8 @@ flowchart LR
   V[Builder selected Mind view] --> B
   N[Native Avatar IDs, Mind and visuals] --> B
   B --> S[Second Brain character owner CLI]
-  S --> H[One scoped head and immutable revisions]
+  S --> H[Scoped character revisions and explicit plot checkpoints]
+  E[Builder Echo album sources] --> B
   H --> S
   S --> B
   B --> W
@@ -58,7 +74,8 @@ must not automatically enter restricted performer or audience context.
 All 75 native Avatar IDs at installation received empty global revision-1
 layers, with exact owner readback. Empty provisioning does not copy private
 Mind or claim learning. New native IDs require an explicit access update.
-The finite owner CLI has 27 focused checks; live integration evidence belongs
+The original owner CLI receipt had 27 focused checks; that historical count
+is not the v0.4 total. Initial live integration evidence belongs
 in `$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/CHARACTER_SYNC_VERIFICATION.md`.
 
 ## Runtime and recovery
@@ -73,7 +90,9 @@ of this flow.
 Original story drafts remain in browser storage and explicit JSON files.
 Offline file origin and connected HTTP origin are separate. Export from the
 old origin and Open JSON in the new one to migrate deliberately. Shared layers
-do not turn the fixture model into a synchronized manuscript database.
+do not turn the fixture model into a continuously synchronized manuscript
+service. V0.4 checkpoints add explicit history for selected working drafts;
+unsaved browser changes are not implied to exist there.
 
 ## Source owners and learning
 
@@ -87,3 +106,30 @@ independently writable text copies as a sync design. The reusable lesson is
 one field-family owner, exact identities, separate source context and explicit
 revision conflicts. This operational record does not ratify new canon or
 establish an autonomous agent or durable Hapa Card.
+
+## V0.4 record and verification rule
+
+New character revisions and project checkpoints preserve structured sources,
+caller/instance, UTC timestamp, operation ID, change reason/type, parent hash,
+record version and canonicalization. Restore is appended, never a history
+update or deletion. Older v1 records retain their original hashes. Metadata
+listing differs from verifying selected payloads and parent links; the owner
+provides explicit reads and page verification.
+
+There is no fixed authoring-layer length cap. Transfers use configurable
+resource budgets; exceeding one refuses without truncating text. Owner output
+validation occurs before transaction commit. An ambiguous disconnect requires
+refreshing the head rather than automatic save replay.
+
+A historical Builder source digest does not reconstruct the old Mind or visual
+body. Exact history here covers stored layers, checkpoint JSON and pinned
+references. Echo material stays attributed to its source owner, and reference
+use does not become accepted character canon through repetition.
+
+Current extension sources: Writer’s Room `docs/HISTORY_AND_ECHO.md`, Builder
+`docs/WRITER_ECHO.md` and `docs/WRITER_CHARACTERS.md`, and Second Brain
+`docs/CHARACTER_MEMORY.md`. This registration reflects implemented source and
+focused tests. Use `$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/HISTORY_ECHO_VERIFICATION.md`
+for current live acceptance and limits; the original v1 receipt is preserved
+above and is not that evidence. The Node Space sidecar is a teaching/discovery
+projection, not a published Hapa Card or runtime authority.

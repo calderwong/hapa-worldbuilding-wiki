@@ -51,7 +51,7 @@ does not constitute Calder's canon approval.
 | Hapa Node Space | Discovers the exact app root through `docs/NODE_MAP.md`; inventory presence is not service health. |
 | Overwatch Kanban | Owns append-only installation and integration tasks on `hapa-app-hapa-writers-room`. |
 | Wiki | Owns this operational node description and reviewed canon elsewhere; no automatic canon write occurs. |
-| Second Brain | Owns the new scoped character-layer head/history, independent specialist memories and source-linked discovery; browser story drafts remain separate. |
+| Second Brain | Owns scoped character-layer history, explicit project checkpoints with pinned character/song revisions, independent specialist memories, and source-linked discovery. Browser drafts remain separate working copies. |
 | Avatar Builder | Owns native Avatar IDs, existing Mind and visuals, plus the protected character adapter; it does not duplicate the new layer head. |
 | Wisdom Studio | Owns the pinned 160 craft Cards and their governance; Writer’s Room derives 12 specialist profiles without changing that owner or its manuscript state. |
 
@@ -141,3 +141,47 @@ API/CLI bearer access is separate. Source contract, limits and actual proof:
 and Second Brain `docs/CHARACTER_MEMORY.md`.
 
 Flow: [[Operations/Flow Explainers/Shared Avatar Character Layers]].
+
+## History, checkpoints and Echo extension — v0.4, 2026-10-04
+
+Status at registration: implemented local prototype with focused source and
+finite-owner fixture checks; live v0.4 runtime/UI acceptance is recorded in
+`$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/HISTORY_ECHO_VERIFICATION.md`.
+Earlier installation and shared-layer receipts remain historical evidence,
+not proof of every later extension.
+
+Every new character edit requires structured source references and a change
+reason. Second Brain appends UTC-timestamped records containing caller/instance,
+operation, sources, parent digest, record version, and SHA-256 commitment.
+History pages contain metadata; exact revision and as-of reads recover saved
+four-layer text. An exact restore appends a new revision using the current
+revision/digest check and a validated historical hash and content. Existing
+records are not rewritten. The former 16 KiB layer limit is removed; configured
+transfer budgets refuse oversized transfers without truncation or a false
+saved state.
+
+Time travel covers saved Canon, Memory, Development and Lore text, and explicit
+Writer project checkpoints. Builder Mind and visual references remain labeled
+current owner context. Their historical source digest is not a captured old
+image or complete Mind snapshot. Character belief, local Canon text, and restore
+actions do not confer Wiki approval or transfer an agent’s private memory.
+
+A project checkpoint preserves exact story JSON and its digest, with pinned
+scoped character revision/hash references and song/lyric references. It has
+separate project/branch access and revision checks. Restoring an older plot into
+a working draft does not rewrite checkpoint history or silently move every
+character head. Browser autosave and exported JSON remain working copies;
+checkpoints are explicit, not continuous multi-user synchronization.
+
+Echo context comes through Builder’s read-only owner adapter: source-labeled
+songs, lyrics, references and recognized local audio retain native IDs and
+revision/digest commitments. Pinned lyric excerpts include exact text and a
+SHA-256 digest. Writing with these references does not edit the album, generate
+media, or authenticate every narrative claim in its source records.
+
+Current guides: Writer’s Room `docs/HISTORY_AND_ECHO.md`, Builder
+`docs/WRITER_CHARACTERS.md` and `docs/WRITER_ECHO.md`, and Second Brain
+`docs/CHARACTER_MEMORY.md`. Contracts are `hapa.writer-characters/v2` and
+`hapa.character-memory/v2`; the protected route prefix remains
+`/v1/writer-characters`, with Echo beneath `/echo`. The focused loopback service
+remains Builder-owned; this extension creates no fleet node or worker.
