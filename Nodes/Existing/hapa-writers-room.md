@@ -9,7 +9,7 @@ owner_id: hapa-writers-room
 
 # Hapa Writers’ Room
 
-Hapa Writers’ Room is a local, offline story-organization prototype recovered
+Hapa Writers’ Room is a local story-organization prototype recovered
 from the Nameless-seed workshop. It presents a causal graph through synchronized
 Continuum, Cast & world, Knowledge, Story weave, Sources & gaps, and Changes
 views. Editorial revisions remain distinct from fictional world branches;
@@ -23,10 +23,11 @@ the sample staging or local edits into accepted canon.
 
 ## Open and exchange work
 
-Open `index.html` from the owning repository in a normal browser,
-or double-click `Launch Writers Room.command` (Desktop shortcut:
-`Hapa Writers Room.command`). A static file has no service port, bearer token,
-background daemon, health endpoint, or live model dependency.
+Double-click `Launch Writers Room.command` (Desktop shortcut:
+`Hapa Writers Room.command`) for the connected room on literal loopback port
+8795. Builder owns the narrow foreground service. Open `index.html` directly
+or use `--offline` for the self-contained room. Export/Open JSON explicitly
+when moving story drafts between the separate file and HTTP browser origins.
 
 Use **Export project** to save portable JSON. A local agent can use the owning
 CLI and the same `src/model.js` rules against an explicitly selected JSON export.
@@ -50,7 +51,8 @@ does not constitute Calder's canon approval.
 | Hapa Node Space | Discovers the exact app root through `docs/NODE_MAP.md`; inventory presence is not service health. |
 | Overwatch Kanban | Owns append-only installation and integration tasks on `hapa-app-hapa-writers-room`. |
 | Wiki | Owns this operational node description and reviewed canon elsewhere; no automatic canon write occurs. |
-| Second Brain | Owns independent logical specialist memories and source-linked discovery projections; browser draft persistence remains separate. |
+| Second Brain | Owns the new scoped character-layer head/history, independent specialist memories and source-linked discovery; browser story drafts remain separate. |
+| Avatar Builder | Owns native Avatar IDs, existing Mind and visuals, plus the protected character adapter; it does not duplicate the new layer head. |
 | Wisdom Studio | Owns the pinned 160 craft Cards and their governance; Writer’s Room derives 12 specialist profiles without changing that owner or its manuscript state. |
 
 [Task board](http://127.0.0.1:5181/?project=hapa-app-hapa-writers-room)
@@ -66,11 +68,11 @@ launcher and explicit file-based agent exchange. The owning `upstream/` record
 preserves the original attribution and package checksums. No repository-wide
 license, publication, endorsement, or canon authority is inferred from recovery.
 
-Multi-user synchronization, live agents, full ontology authoring, media calls,
-secure spoiler filtering, Card-plane custody/replication and shared canon writes
-remain outside this installation. No Telemetry launch definition is invented
-for the static app. Paid generation, external sync and background schedules are
-not activated.
+Shared character-layer Save/Refresh is installed; full manuscript/multi-user
+synchronization, autonomous agents, full ontology authoring, media generation,
+secured spoiler filtering, Card-plane replication and Wiki canon promotion
+remain outside it. Paid generation, external sync and background schedules are
+not activated. The dedicated runtime belongs to Builder, not a second fleet node.
 
 The original design is preserved. Design Guild task
 `writers-room-neonblade-token-adoption` records the P2 canonical token/component
@@ -110,7 +112,32 @@ audience or character packets from a role's unrestricted history.
 Source contracts: `$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/SPECIALISTS.md`,
 `docs/SPECIALIST_MEMORY.md`, `data/writer-specialists.json`; Second Brain
 `docs/AGENT_MEMORY.md` and retrieval article `hapa-agent-memory-owner-v1`.
-The Writer’s Room remains offline with explicit file/packet handoff. No autonomous
+The specialist workflow retains explicit file/packet handoff. No autonomous
 agent transport, new database, Avatar registration, model call or canon sync is
-claimed. The new specialist panel has its own scoped design audit; earlier
+claimed by that extension. The new specialist panel has its own scoped design audit; earlier
 whole-app design gaps remain separate.
+
+## Shared character extension — 2026-10-04
+
+The connected Shared characters view and Builder’s selected Mind panel edit one
+Second Brain-owned history for Canon, Memory, Development and Lore. Identity is
+exact Builder owner/Avatar ID plus project/branch/scene scope. Native Mind and
+visual references are separately displayed source context; names and images
+never equate a character with a Soul, Self, consciousness copy or actual agent.
+
+Save uses source revision and expected memory revision/digest, then an atomic
+owner append/readback. Refresh sees the same head from either view or after a
+direct authorized Second Brain edit. Conflicts retain drafts; failed reads are
+unavailable rather than empty. All 75 native IDs received empty global records
+at installation. Character belief and local Canon text do not establish Wiki
+approval, and personal specialist memory is not imported.
+
+The default launcher serves the connected room through Builder’s narrow
+`server/writer-room-server.mjs` on `127.0.0.1:8795`; it is foreground and
+on-demand. Same-origin HttpOnly sessions avoid browser credential handling.
+API/CLI bearer access is separate. Source contract, limits and actual proof:
+`$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/CHARACTERS.md`,
+`docs/CHARACTER_SYNC_VERIFICATION.md`, Builder `docs/WRITER_CHARACTERS.md`,
+and Second Brain `docs/CHARACTER_MEMORY.md`.
+
+Flow: [[Operations/Flow Explainers/Shared Avatar Character Layers]].
