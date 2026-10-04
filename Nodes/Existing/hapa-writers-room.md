@@ -2,7 +2,7 @@
 title: Hapa Writers’ Room
 type: node-note
 status: installed-local-prototype
-updated: 2026-10-03
+updated: 2026-10-04
 source: $HAPA_DESKTOP_ROOT/hapa-writers-room
 owner_id: hapa-writers-room
 ---
@@ -50,8 +50,8 @@ does not constitute Calder's canon approval.
 | Hapa Node Space | Discovers the exact app root through `docs/NODE_MAP.md`; inventory presence is not service health. |
 | Overwatch Kanban | Owns append-only installation and integration tasks on `hapa-app-hapa-writers-room`. |
 | Wiki | Owns this operational node description and reviewed canon elsewhere; no automatic canon write occurs. |
-| Second Brain | Provides a scoped, attributed retrieval projection of this page; indexing is separate from app persistence. |
-| Wisdom Studio | Related writing workbench with its own source and state; no shared database or runtime adapter is installed here. |
+| Second Brain | Owns independent logical specialist memories and source-linked discovery projections; browser draft persistence remains separate. |
+| Wisdom Studio | Owns the pinned 160 craft Cards and their governance; Writer’s Room derives 12 specialist profiles without changing that owner or its manuscript state. |
 
 [Task board](http://127.0.0.1:5181/?project=hapa-app-hapa-writers-room)
 is available when its separate Kanban service is running. Runbook:
@@ -90,3 +90,27 @@ file locations or browser storage; import a reviewed export to recover work.
 
 Related: [[Nodes/Index|Node Registry]],
 [[Nodes/Existing/hapa-wisdom-studio|Wisdom Studio]].
+
+## Specialist extension — verified local memory, 2026-10-04
+
+The Agent Writers view and `agents`, `agent`, and `agent-job` CLI commands expose
+12 proposed specialist roles grouped from 160 source-owned Wisdom Studio craft
+Cards. Role membership is a retrieval aid, not automatic activation or a creative
+prescription. Each job receives an explicit story/exposure scope, selected craft
+Cards and a new packet/invocation reference. Preparing a packet does not deliver
+it to a model or prove participation.
+
+Second Brain's finite `agent_memory.py` owner CLI provisioned 12 exact
+`agent:writer-<role-id>` namespaces in its existing notes store. Fresh-process
+readback verified 24 seed records, two per role, and disjoint namespace contexts.
+The installer is attributed separately from future specialist invocations.
+General memory retrieval is author-only: never automatically hydrate Grey,
+audience or character packets from a role's unrestricted history.
+
+Source contracts: `$HAPA_DESKTOP_ROOT/hapa-writers-room/docs/SPECIALISTS.md`,
+`docs/SPECIALIST_MEMORY.md`, `data/writer-specialists.json`; Second Brain
+`docs/AGENT_MEMORY.md` and retrieval article `hapa-agent-memory-owner-v1`.
+The Writer’s Room remains offline with explicit file/packet handoff. No autonomous
+agent transport, new database, Avatar registration, model call or canon sync is
+claimed. The new specialist panel has its own scoped design audit; earlier
+whole-app design gaps remain separate.
