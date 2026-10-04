@@ -1,0 +1,9 @@
+{
+  "contract": "hapa.protocol-index/v1",
+  "owner": "hapa-worldbuilding-wiki",
+  "documents": [
+    {"slug": "hapa-emoji-keyboard-local-prototype", "title": "Hapa Emoji Keyboard local prototype and app ownership", "path": "Nodes/Existing/hapa-emoji-keyboard.md"},
+    {"slug": "hapa-emoji-keyboard-operating-guide", "title": "Hapa Emoji Keyboard UI API CLI operating guide", "path": "Operations/Hapa Emoji Keyboard Operating Guide.md"},
+    {"slug": "hapa-emoji-keyboard-protocol-audit-2026-10-04", "title": "Hapa Emoji Keyboard protocol audit 2026-10-04", "path": "Operations/Hapa Emoji Keyboard Protocol Audit 2026-10-04.md"}
+  ]
+}

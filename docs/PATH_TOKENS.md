@@ -59,3 +59,10 @@ The wiki has many provenance links to local Hapa nodes, raw exports, and compani
 - Keep raw media paths, DB paths, generated app-index paths, and personal export paths behind `$HAPA_VAULT_ROOT` or the collection token that will move into it.
 - Historical provenance can keep enough detail to recover source lineage, but the Git-facing form should avoid private absolute checkout paths.
 - Add a token here before repeating a new stable local root across pages.
+
+
+## Hapa Emoji Keyboard local prototype — 2026-10-04
+
+| Token | Meaning |
+| --- | --- |
+| `$HAPA_EMOJI_KEYBOARD_ROOT` | Standalone Hapa Emoji Keyboard source. Initial local mapping: `$HAPA_CODEX_ROOT/2026-10-04/task-5/hapa-emoji-keyboard`. Verify the owning manifest if relocated. |

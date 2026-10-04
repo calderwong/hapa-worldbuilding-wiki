@@ -166,3 +166,8 @@ Operations/Flow Explainers/*
 
 # Reviewed portable Writers’ Room operational node record; no fixture/chat payloads.
 !Nodes/Existing/hapa-writers-room.md
+
+# Reviewed portable Emoji Keyboard operational docs; no profile, clipboard or DB payloads.
+!Nodes/Existing/hapa-emoji-keyboard.md
+!Operations/Hapa Emoji Keyboard Operating Guide.md
+!Operations/Hapa Emoji Keyboard Protocol Audit 2026-10-04.md

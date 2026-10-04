@@ -125,3 +125,12 @@ Icon card: [Hapa Node Registry Icon Card](../Cards/Node Icon Cards/Cards/hapa-no
 
 Icon slug: `hapa-node-registry`
 <!-- HAPA-NODE-ICON:END -->
+
+
+## Hapa Emoji Keyboard — additive registration, 2026-10-04
+
+[[Nodes/Existing/hapa-emoji-keyboard|Hapa Emoji Keyboard]] is an installed local
+prototype palette with a shared reference catalog/codec, optional HTTP companion
+and CLI. See [[Operations/Hapa Emoji Keyboard Operating Guide|usage and owners]]
+and [[Operations/Hapa Emoji Keyboard Protocol Audit 2026-10-04|dated evidence and gaps]].
+This addition is not a refresh or rewrite of the earlier scan.

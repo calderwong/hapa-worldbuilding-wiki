@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "owner": "hapa-worldbuilding-wiki",
+  "scope": "hapa-emoji-keyboard-additive-documentation",
+  "created": "2026-10-04",
+  "source_pages": [
+    "Nodes/Existing/hapa-emoji-keyboard.md",
+    "Operations/Hapa Emoji Keyboard Operating Guide.md",
+    "Operations/Hapa Emoji Keyboard Protocol Audit 2026-10-04.md"
+  ],
+  "article_manifest": "docs/hapa-emoji-keyboard-index.json",
+  "index_command": "python3 -B \"$HAPA_SECOND_BRAIN_ROOT/protocol_catalog.py\" --source-root \"$HAPA_WIKI_ROOT\" --manifest \"$HAPA_WIKI_ROOT/docs/hapa-emoji-keyboard-index.json\"",
+  "local_companion_additions": [
+    {
+      "path": "Nodes/Node Capability Matrix.md",
+      "action": "append",
+      "before_sha256": "ea54c5ee2d31acfc3db3eb287415ad59d7b693227a4a96708f2c42077299ab69",
+      "before_bytes": 2765,
+      "append_sha256": "b8c563d9f9f403759fdb8fe4062fa4e51ab264d21a554df2fd58eddb8767d8a4",
+      "after_sha256": "0baacabf22e54610dccd172ca17889d76c3371dd6e4a1e984eb8e99c64e64dc1",
+      "source_owner": "hapa-worldbuilding-wiki",
+      "local_root": "$HAPA_WIKI_ROOT",
+      "custody": "existing local Wiki companion; not moved",
+      "rebuild": "Retain original page; append the dated keyboard route/index note from the operational source pages. Never replace older corpus."
+    },
+    {
+      "path": "Nodes/Node Graph v2.md",
+      "action": "append",
+      "before_sha256": "ef7bff479d74a159beba4b68fd572616736e5e28d314fa46d76e86d40dc3a6bb",
+      "before_bytes": 5861,
+      "append_sha256": "c76ce4718e8c33464bd45ac0a83f96595037ed751eb7d9067ef59457853dfaf8",
+      "after_sha256": "b9c5628f3484d4effdc4766bfe8ee994d47edd730b3356ac518a3b753cbc206b",
+      "source_owner": "hapa-worldbuilding-wiki",
+      "local_root": "$HAPA_WIKI_ROOT",
+      "custody": "existing local Wiki companion; not moved",
+      "rebuild": "Retain original page; append the dated keyboard route/index note from the operational source pages. Never replace older corpus."
+    },
+    {
+      "path": "Operations/Index.md",
+      "action": "append",
+      "before_sha256": "49fd22cefc32f8b35529e750b4382ebce5facb24f58281358afc0b627b8d94ef",
+      "before_bytes": 4474,
+      "append_sha256": "f9e16f94aadbb1257435115e8f53c62b3fa9f14608d309bee07de5f0322f32b3",
+      "after_sha256": "6a12a304c77345981b63804b6b4b43d5c4ae6c930785e29a6c576d7ff647e791",
+      "source_owner": "hapa-worldbuilding-wiki",
+      "local_root": "$HAPA_WIKI_ROOT",
+      "custody": "existing local Wiki companion; not moved",
+      "rebuild": "Retain original page; append the dated keyboard route/index note from the operational source pages. Never replace older corpus."
+    }
+  ],
+  "boundary": "Only the new portable pages are narrowly allowed in Git; existing ignored index corpus remains local. Local append prefixes were hash-verified. No private profile, clipboard, database or generated media is included."
+}
