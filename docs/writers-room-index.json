@@ -1,0 +1,11 @@
+{
+  "contract": "hapa.protocol-index/v1",
+  "owner": "hapa-worldbuilding-wiki",
+  "documents": [
+    {
+      "slug": "hapa-writers-room-local-prototype",
+      "title": "Hapa Writers\u2019 Room local prototype and operating boundaries",
+      "path": "Nodes/Existing/hapa-writers-room.md"
+    }
+  ]
+}

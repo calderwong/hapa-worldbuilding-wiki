@@ -33,6 +33,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | hapa-overcard | shared capability / local host | implemented / package verified | n/a | n/a | [[Nodes/Existing/hapa-overcard|page]] |
 | Hapa Red Team (`hapa-red-team-node`) | defensive security / trust node | lovable local MVP | n/a | 14 | [[Nodes/Existing/hapa-red-team-node|page]] |
 | hapa-wisdom-studio | writer studio / Wisdom Card origin node | working MVP / source-reviewed | n/a | 7 | [[Nodes/Existing/hapa-wisdom-studio|page]] |
+| hapa-writers-room | offline story CMS prototype | installed locally / no service | n/a | owner docs | [[Nodes/Existing/hapa-writers-room|page]] |
 | Hapa Language (`hapa-language-node`) | multilingual Meaning Card learning node | verified prototype 0.1 / candidate content; staged real-data program incomplete | n/a | complete in-app suite | [[Nodes/Existing/hapa-language-node|page]] · [[Operations/Hapa Language Documentation and Integration Contract|contract]] · [[Operations/Flow Explainers/Hapa Language Meaning Card Learning Loop|learning flow]] · [[Operations/Flow Explainers/Hapa Language Evidence to Lesson Card Loop|evidence flow]] |
 | hapa-skills-app | skill card workbench | implemented / locally verified | n/a | n/a | [[Nodes/Existing/hapa-skills-app|page]] |
 | hapa-sprite | sprite generation / SpriteSage wrapper node | MVP installed | 5 | 9 | [[Nodes/Existing/hapa-sprite|page]] |
