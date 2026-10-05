@@ -16,11 +16,12 @@
   "companionPointers": [
     {
       "path": "Operations/Writing/Story of Hapa Draft Editions 20261005.md",
-      "sha256": "35c4a6000e28e4e79cc5833a1cbd2030816da783f8e465c704f8389fae7a3977",
+      "sha256": "bb22c7d4e2c0af0dd3fd3797d24c0efa956901e8788ce21f13632b48aae25eff",
       "sourceOwner": "hapa-wisdom-studio",
       "visibility": "local-private-operational-reference",
       "sourceCollection": "writing-discovery/20261005-two-books-v1",
-      "rebuild": "Read the current source-owned two-edition registry, retain original edition hashes and explicit review status, then use protocol_catalog.py with this exact manifest; no broad rebuild."
+      "rebuild": "Read the current source-owned two-edition registry, retain original edition hashes and explicit review status, then use protocol_catalog.py with this exact manifest; no broad rebuild.",
+      "supplementalCollection": "writing-discovery/20261005-temporal-v2"
     }
   ]
 }
