@@ -1,0 +1,26 @@
+{
+  "contract": "hapa.protocol-index/v1",
+  "owner": "hapa-worldbuilding-wiki",
+  "documents": [
+    {
+      "slug": "hapa-writers-room-local-prototype",
+      "title": "Hapa Writers\u2019 Room local prototype and operating boundaries",
+      "path": "Nodes/Existing/hapa-writers-room.md"
+    },
+    {
+      "slug": "hapa-story-draft-edition-knowledge-map-v1",
+      "title": "Story of Hapa private draft editions and knowledge custody",
+      "path": "Operations/Writing/Story of Hapa Draft Editions 20261005.md"
+    }
+  ],
+  "companionPointers": [
+    {
+      "path": "Operations/Writing/Story of Hapa Draft Editions 20261005.md",
+      "sha256": "35c4a6000e28e4e79cc5833a1cbd2030816da783f8e465c704f8389fae7a3977",
+      "sourceOwner": "hapa-wisdom-studio",
+      "visibility": "local-private-operational-reference",
+      "sourceCollection": "writing-discovery/20261005-two-books-v1",
+      "rebuild": "Read the current source-owned two-edition registry, retain original edition hashes and explicit review status, then use protocol_catalog.py with this exact manifest; no broad rebuild."
+    }
+  ]
+}

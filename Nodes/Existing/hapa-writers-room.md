@@ -185,3 +185,26 @@ Current guides: Writer’s Room `docs/HISTORY_AND_ECHO.md`, Builder
 `hapa.character-memory/v2`; the protected route prefix remains
 `/v1/writer-characters`, with Echo beneath `/echo`. The focused loopback service
 remains Builder-owned; this extension creates no fleet node or worker.
+
+
+## Two-book knowledge custody — 2026-10-05
+
+The completed first drafts of The Story of Hapa Books 1 and 2 are owned by
+Wisdom Studio Story Foundry. The protected Writer project checkpoint remains a
+separate saved working view. Neither completed prose nor this discovery
+registration promotes shared Wiki canon or merges fictional people with native
+Avatars. The original fictional character sheets explicitly disallow a runtime
+identity join.
+
+Read [[Operations/Writing/Story of Hapa Draft Editions 20261005]] for the exact
+projects, private edition registry, semantic review queue and retrieval trace.
+Before new tracked prose, read Wisdom Studio `docs/WRITE_TIME_KNOWLEDGE.md`,
+retrieve the current joined author packet, update relied-on knowledge at scene
+checkpoints, verify the owner append, and retrieve the updated basis before
+continuing. Changes requiring semantic judgment stay proposed until review.
+
+The source owner enforces prospective chapter transactions for the two editions.
+Writer browser packet consumption, automatic cross-owner delivery and shared
+character layer bindings remain pending. No browser draft was imported or
+replaced by this repair. Search snapshots carry owner revisions and must be
+checked against current owner state before writing.
