@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "hapa.curated-protocol-pointer.v1",
+  "id": "task-authorization-continuity-2026-10-05",
+  "status": "documentation-revision; enforcement-and-adoption-unverified",
+  "sourceOwner": "Hapa Worldbuilding Wiki",
+  "created": "2026-10-05",
+  "canonicalPath": "Operations/Hapa Protocol Standards.md",
+  "procedureOwner": "hapa-front-door",
+  "procedurePath": "$HAPA_FRONT_DOOR_ROOT/docs/AGENT_ONBOARDING.md",
+  "procedureSection": "Task scope and authorization continuity — 2026-10-05",
+  "secondBrainArticle": "hapa-agent-onboarding-v1",
+  "indexState": "pending; database writes outside this documentation-only task",
+  "documents": [
+    {
+      "path": "Operations/Hapa Protocol Standards.md",
+      "sha256": "467f71c24dfb43834c3974e5d7a71c4b649a6f9d3ba484b4de339216762c7d62",
+      "action": "append",
+      "previousBytes": 27505,
+      "previousSha256": "a3556fb2bc1cb60884388dc7dff0aebf3e9315583ef3696bb4426a8d4e70276c",
+      "appendSha256": "83efe770910ed797527f6a87c4c77c4ae6c37b4c1278d3c2729190eeb0e85202",
+      "appendText": "\n## Task authorization continuity — 2026-10-05 amendment\n\nThe existing onboarding owner maintains the procedure at\n`$HAPA_FRONT_DOOR_ROOT/docs/AGENT_ONBOARDING.md`, section **Task scope and\nauthorization continuity — 2026-10-05**; `docs/AGENT_START.md` routes agents to\nit before scope-changing handoffs and write batches. This adds a workflow\nrequirement to the earlier standards without changing their historical text.\n\nCarry the current `inspect` / `prepare` / `write` scope and original user\nmessage references with exact targets/data. Preserve later amendments,\nrevocations, tool-confirmed boundaries, pending approval, denials and consumed\nretries as distinct evidence. Current authorization does not expire merely\nbecause work is handed off; a tool denial still blocks execution. Resolve\nconflicts before batch work, preserve prepared artifacts, distinguish the\nrejecting layer, and do not route around a denial or repeatedly ask for the\nsame generic approval. The owning procedure includes acceptance examples and\nthe bounded review/escalation path.\n\nRevision history: 2026-10-05, additive workflow clarification requested after\na Wiki append-repair approval conflict. Documentation does not modify Codex\nreviewer behavior, security grants or settings, authorize blocked Wiki writes,\nor establish ecosystem-wide adoption. See also\n[[Operations/Overwatch Agent Identity and Task Protocol]]. No fiction/canon\nsemantics are changed.\n",
+      "preservation": "The first previousBytes bytes of the current page retain the original body verbatim.",
+      "rebuild": "With the exact previous body verified by previousSha256, append appendText once and verify sha256. Refuse drift or duplicate application; preserve prior content."
+    },
+    {
+      "path": "Operations/Overwatch Agent Identity and Task Protocol.md",
+      "sha256": "7b51a00a0c59583180c47e7d75e5b4b0619aa0c98fcb6ddb811cbe5eae5f4477",
+      "action": "append",
+      "previousBytes": 3097,
+      "previousSha256": "0d5d75e83349482c66368846b3774dd23a5fc8f9149eb8b8ecab15bf0df3c0bc",
+      "appendSha256": "e4e994829dd30e08b51a1ee08745c34dda2d3e470e0f0f29e09428603f446ca1",
+      "appendText": "\n## Scope and authority at handoff — 2026-10-05 amendment\n\nFor the Task Inbox and Kanban handoffs above, use the current-scope contract\nowned by `$HAPA_FRONT_DOOR_ROOT/docs/AGENT_ONBOARDING.md`, section **Task scope\nand authorization continuity — 2026-10-05**, reached through\n`$HAPA_FRONT_DOOR_ROOT/docs/AGENT_START.md`. This is a route to the existing\nprotocol, not an additional authorization policy or a new task registry.\n\nAppend meaningful scope transitions to the existing task evidence. Preserve\nthe original restriction, any later user amendment and its original message\nreferences, the exact action/target/data, tool receipt, unresolved conflict,\nrevocation and consumed retry count. An old read-only task label does not\nerase a valid later same-level user amendment; an observed user approval does\nnot erase a tool denial. Profile/overlay inheritance does not transfer grants.\n\nHandoffs must name what is prepared, applied, blocked or outcome-unknown, and\nthe next independently permitted step. Do not reset a denial by changing task,\nagent, tool or command. Preserve drafts and prior events; seek supported\nplatform resolution instead of repeatedly asking for the same approval.\n\nRevision history: 2026-10-05, append-only continuity clarification after the\nWiki approval incident; prior draft sections remain as historical guidance.\n[[Operations/Hapa Protocol Standards]] carries the standard's discovery route.\nNo runtime enforcement, product-reviewer fix or expanded security grant is\nclaimed by this documentation revision.\n",
+      "preservation": "The first previousBytes bytes of the current page retain the original body verbatim.",
+      "rebuild": "With the exact previous body verified by previousSha256, append appendText once and verify sha256. Refuse drift or duplicate application; preserve prior content."
+    }
+  ],
+  "retrieval": "Read the existing local Wiki protocol pages, then the named front-door procedure. This is a source revision pointer, not an authorization registry.",
+  "boundary": "Existing ignored Wiki pages remain local. Only this portable pointer and its append deltas are tracked; no permission settings, grants, blocked article batches, semantic fiction changes, public push or runtime writes.",
+  "revisionHistory": [
+    {
+      "date": "2026-10-05",
+      "change": "Append current scope, evidence continuity, layered troubleshooting, bounded retry/stop behavior and review examples to existing workflow protocols; retain original bodies."
+    }
+  ]
+}
