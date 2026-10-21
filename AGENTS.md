@@ -33,6 +33,14 @@
 
 ## Verification
 
+This source-pointer checkout omits the `Raw/` payloads and generated files in
+the historical full-vault example below. For source-only documentation work,
+validate `manifests/wiki-vault-collections.json` with `python3 -m json.tool`,
+check changed local link targets and run `git diff --check`. The commands below
+remain a reference for the original complete vault, not a reason to copy private
+material into this checkout or claim that an omitted helper was tested.
+
+
 ```bash
 python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py
 python3 - <<'PY'

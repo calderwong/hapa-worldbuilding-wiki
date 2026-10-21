@@ -113,6 +113,30 @@ The viewer now includes section/kind/status filters, quick browse chips, Random/
 
 
 
+## Local setup for this source package
+
+Open this checkout in a Markdown editor. An Obsidian-compatible vault reader
+can follow the retained `[[wikilinks]]`; a plain editor can read the source.
+This pointer package has no local service or application dependencies to install.
+For a graphical runtime, follow the separately owned Wiki Viewer documentation.
+No private vault copy or raw export is needed just to browse this source map.
+
+The [path-token guide](docs/PATH_TOKENS.md), [publication boundary](docs/PUBLICATION_BOUNDARY.md)
+and [collection manifest](manifests/wiki-vault-collections.json) explain optional
+companion content. This checkout does not include the historical `Raw/` helper
+and generated JSON paths named in the retained verification examples below.
+Do not reconstruct or import private payloads just to run those old commands.
+For this source-only checkout, Python 3 can validate the tracked manifest:
+
+```sh
+python3 -m json.tool manifests/wiki-vault-collections.json > /dev/null
+git diff --check
+```
+
+This proves JSON syntax and diff hygiene, not vault availability, original
+notebook counts, viewer health or canon acceptance. Dated evidence below remains
+historical.
+
 ## Local Repository Operations
 
 Verified from this repository on 2026-05-21:

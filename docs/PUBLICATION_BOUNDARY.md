@@ -40,7 +40,12 @@ Do not create real remotes, push code, rewrite history, purge local assets, copy
 
 ## Verification
 
-Fast checks before commit:
+For this source-pointer checkout, validate the tracked collection manifest with
+`python3 -m json.tool manifests/wiki-vault-collections.json` and check the diff.
+The historical full-vault helper below is absent here; do not restore raw/private
+payloads just to run it.
+
+Historical full-vault checks before commit:
 
 ```bash
 python3 -m py_compile Raw/hapa-dev-proto-card-snapshot/build_card_wiki_vector.py
