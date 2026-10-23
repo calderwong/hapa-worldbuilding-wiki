@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "hapa.curated-protocol-pointer.v1",
+  "id": "durable-work-2026-10-23",
+  "status": "user-authorized-protocol; runtime-adoption-unverified; Raw-Library-copy-repair-open",
+  "sourceOwner": "Hapa Worldbuilding Wiki",
+  "created": "2026-10-23",
+  "canonicalPath": "Operations/Durable and Resumable Work.md",
+  "canonicalSha256": "c5136d6660b7fa22c003ca8d3f6007507acfdaf22daad80d28746245ddefbafd",
+  "secondBrainArticle": "hapa-durable-work-v1",
+  "indexState": "source/hash/history/FTS exact readback verified through scoped owner CLI",
+  "documents": [
+    {
+      "path": "Operations/Hapa Protocol Standards.md",
+      "action": "append",
+      "previousBytes": 28947,
+      "previousSha256": "467f71c24dfb43834c3974e5d7a71c4b649a6f9d3ba484b4de339216762c7d62",
+      "appendText": "\n## Durable and resumable work \u2014 2026-10-23 amendment\n\n[[Operations/Durable and Resumable Work]] is the canonical requirement for every\nHapa process/pipeline. Calder explicitly requires interruption to be assumed\nfrom the design phase, whole-task timing and input-growth estimates before\nexecution, durable accepted results with repeated safe resumption, one logical\ncorpus with incremental reuse and intentional redundancy, and action on known\nnon-advancing failures. The app-facing gate is\n$HAPA_FRONT_DOOR_ROOT/docs/DURABLE_WORK.md; Agent Start, AGENTS, process safety\nand the development lifecycle route designers to it before launch.\n\nA deadline must fit admitted work plus commit/cleanup reserve. Estimates do not\nreplace crash-safe progress: no timeout, restart or retry may intentionally\ndiscard the completed corpus. Keep user deadlines, consumed allocations,\npauses, provenance, access controls and last good recovery points intact.\nHealth must expose committed and protected coverage, protection lag and the\nunresolved incident even when a child is active. Responsible agents take\nalready-authorized corrective precautions or immediately surface the exact\nmutation/access conflict and owner handoff; monitoring-only restrictions are\nnot permission to edit live code or quietly declare healthy recovery.\n\nThis additive revision follows the Raw Library checkpoint incident. Earlier\nhistory remains preserved. Protocol adoption is required for new/changed work;\nexisting owner implementations require explicit migration and proof. Updating\nthese documents does not repair the Raw Library copier, validate a restore,\ncreate Card custody, reset retries, authorize deletion or establish fleet-wide\nruntime enforcement.\n",
+      "appendSha256": "ec05ed16a44de0143d62c06abd90d8bf8533f767ead072b9c09023352d511501",
+      "sha256": "a4f19a68d3fc13dbb7f43fe12d56bb17d9f2845b9fef6cae06577b5eb0f0db5e",
+      "rebuild": "Verify exact predecessor digest, append once, verify final digest; refuse drift. Preserve old body."
+    }
+  ],
+  "boundary": "Only new portable protocol is narrowly allowlisted. Existing broad ignored Wiki areas remain unchanged; this pointer retains the standards append. No raw corpus, runtime snapshot, remote publication or service change.",
+  "appGate": "$HAPA_FRONT_DOOR_ROOT/docs/DURABLE_WORK.md"
+}

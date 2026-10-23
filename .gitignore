@@ -171,3 +171,6 @@ Operations/Flow Explainers/*
 !Nodes/Existing/hapa-emoji-keyboard.md
 !Operations/Hapa Emoji Keyboard Operating Guide.md
 !Operations/Hapa Emoji Keyboard Protocol Audit 2026-10-04.md
+
+# Reviewed portable durability protocol only; other Operations pages retain their boundary.
+!Operations/Durable and Resumable Work.md
