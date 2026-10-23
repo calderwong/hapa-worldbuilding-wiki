@@ -174,3 +174,13 @@ Operations/Flow Explainers/*
 
 # Reviewed portable durability protocol only; other Operations pages retain their boundary.
 !Operations/Durable and Resumable Work.md
+
+# Reviewed portable Durable Work teaching cards; keep all other Cards and media excluded.
+!Cards/
+Cards/*
+!Cards/Protocol Cards/
+Cards/Protocol Cards/*
+!Cards/Protocol Cards/Index.md
+!Cards/Protocol Cards/Durable Work/
+Cards/Protocol Cards/Durable Work/*
+!Cards/Protocol Cards/Durable Work/*.md
