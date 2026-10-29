@@ -205,3 +205,13 @@ App-facing gate: $HAPA_FRONT_DOOR_ROOT/docs/DURABLE_WORK.md.
 Source authority: Calder's direct request in the current Codex conversation;
 message ID not exposed. Authored by Codex /root; no alternate identity adopted.
 Protocol publication is not evidence of fleet enforcement or copier repair.
+
+## Storage placement and bounded working sets — 2026-10-29
+
+Additive clarification: [[Operations/Storage Placement and Bounded Working Sets]]
+defines where durable bytes belong and how local working sets stay bounded.
+Preserve analysis lineage without repeated input copies. For Silicon Nexus,
+retain full media externally, compact index/provenance locally, use shared
+reservations and selective recovery, and distinguish replicas on one device
+from independent protection. The original durability requirements remain;
+neither document grants cleanup or proves existing runtime migration.

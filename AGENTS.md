@@ -1,5 +1,13 @@
 # Hapa Worldbuilding Wiki Agent Guide
 
+## Storage placement and bounded working sets — 2026-10-29
+
+Before storage-affecting designs, read
+[Storage Placement and Bounded Working Sets](Operations/Storage%20Placement%20and%20Bounded%20Working%20Sets.md).
+Lineage is not repeated payload copying. Full Silicon Nexus media belongs
+externally; local previews/cache/scratch require shared byte caps. Wiki pages
+hold provenance and pointers, not duplicate media. Runtime adoption is separate.
+
 ## Common Hapa grounding
 
 For Hapa work, read `$HAPA_FRONT_DOOR_ROOT/docs/HAPA_SHARED_GROUNDING.md`, then
