@@ -3,7 +3,7 @@ title: Storage Placement and Bounded Working Sets
 type: operations-protocol
 status: adopted-requirement-runtime-adoption-pending
 created: 2026-10-29
-updated: 2026-10-29
+updated: 2026-11-01
 protocol_id: hapa-storage-placement-v1
 source: Calder's direct October 29 correction of Raw Library local image duplication
 tags: [storage, provenance, pipelines, indexing, deduplication, recovery]
@@ -103,7 +103,7 @@ jobs, cut over consumers first, then evict approved cohorts with race checks.
 No bulk re-inference or whole-corpus local rollback. Do not move 762 GB into a
 local quarantine and call it space recovery.
 
-Reference-safe GC includes historical results, both retained recovery points,
+Reference-safe GC includes historical results, the retained recovery point and pending candidate,
 unfinished intents and reader/migration pins. Never delete an archive because
 one member is redundant. Compaction needs its own bounded workspace and durable
 swap. These requirements do not authorize deleting existing media or snapshots.
@@ -132,3 +132,40 @@ Project implementation design: Raw Library Intelligence,
 `docs/STORAGE_CONTRACT.md`. Canonical related protocol:
 [[Operations/Durable and Resumable Work]]. No runtime deployment, media deletion,
 worker resumption or independent-backup purchase is implied by this publication.
+
+
+## One full rollback generation — 2026-11-01 amendment
+
+Calder explicitly requires a complete reversible pre-change backup, then only
+one full retained backup after the change is confirmed. This supersedes indefinite
+timestamped snapshots and the earlier default wording about retaining both
+recovery points for this change-rollback purpose. Independently required disaster
+recovery replicas are a separately declared failure-domain requirement.
+
+Declare one coherent project/owner recovery scope, including all related stores
+and referenced payloads needed for restoration. Do not manufacture a separate
+scope per file, job or retry. A complete manifest can share immutable objects by
+hash: full recoverability does not require another physical copy of unchanged
+media. Keep full-size media on the registered external store.
+
+Before mutation, verify the candidate pre-change point and its restoration path.
+Retain the previous point during the pending change. After exact owner validation
+and durable readback confirm the change, atomically retain the candidate as the
+single rollback generation (the state before the latest confirmed change), then
+retire superseded backup payloads under the same owner lock. Keep compact history,
+acceptance and retirement receipts, not full copies embedded in history.
+
+Pending, failed or uncertain changes preserve required recovery evidence. Bound
+that transient overlap and stop admitting further backup-producing changes if
+cleanup/reconciliation cannot finish. A crash after promotion must resume cleanup
+from its durable receipt rather than create another snapshot. Recheck current
+references, the retained manifest, unresolved intents and reader pins before any
+object retirement; shared objects remain once. Never remove the last valid point
+before verifying its replacement. No new scheduled snapshot task is authorized.
+
+Existing backups require a scope/reference audit and verified retained recovery
+point before consolidation. Exact duplicate content alone is not a safe deletion
+plan. Policy adoption is not installed fleet enforcement or proof of reclaimed
+space. Existing live queues, pauses and protected incident history remain intact
+until their owners qualify any migration. Avatar Builder's owner procedure is
+`$HAPA_AVATAR_BUILDER_ROOT/docs/BACKUP_RETENTION.md`.
