@@ -1,0 +1,37 @@
+{
+  "contract": "hapa.protocol-index/v1",
+  "owner": "hapa-worldbuilding-wiki",
+  "documents": [
+    {
+      "slug": "hapa-protocol-standards-canonical-v1",
+      "title": "Hapa Protocol Standards",
+      "path": "Operations/Hapa Protocol Standards.md",
+      "source_sha256": "bcbba264e96951e5a501dd6989f7606dcd35ae2919ae77adf12bab8f553dd6a6"
+    },
+    {
+      "slug": "hapa-worldbuilding-wiki-agents-v1",
+      "title": "Hapa Worldbuilding Wiki Agent Guide",
+      "path": "AGENTS.md",
+      "source_sha256": "f39c289eeb6de23ac7678b4cc9280c8e34808fc89a2b46aeda1575d65ae0276e"
+    },
+    {
+      "slug": "hapa-worldbuilding-wiki-readme-v1",
+      "title": "Current operational navigation \u2014 checked 2026-10-01",
+      "path": "README.md",
+      "source_sha256": "1477d83b26273517264e499925adbe5e732a3991102014d176e3592340bfeeb4"
+    },
+    {
+      "slug": "hapa-worldbuilding-wiki-operations-requirement-completion-batch-pilot-v1",
+      "title": "Requirement Completion Batch Pilot",
+      "path": "Operations/Requirement Completion Batch Pilot.md",
+      "source_sha256": "9c8f6db53cf4b4f78ffd3f34a3955e50c9272f12b3a18149a23b2913536ef0b9"
+    },
+    {
+      "slug": "hapa-worldbuilding-wiki-operations-flow-explainers-hapa-protocol-standards-consolidation-v1",
+      "title": "Hapa Protocol Standards Consolidation",
+      "path": "Operations/Flow Explainers/Hapa Protocol Standards Consolidation.md",
+      "source_sha256": "2016edbc27e6faddb58461c4c2dc27ef484c06d35066e65ef9a52531c1665406"
+    }
+  ],
+  "scope": "Local canonical sources and startup routes; no publication or fleet-adoption claim."
+}

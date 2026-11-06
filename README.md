@@ -245,3 +245,18 @@ Canonical Markdown knowledge graph for Hapa lore, nodes, names, cards, systems, 
 - Prefer loopback/local operation first; expose network services only with explicit auth and operator intent.
 - When this node produces artifacts for another node, record enough provenance for the receiving node or wiki page to recover the source path, command, prompt, or API request.
 - Keep `README.md`, `LICENSE`, `NOTICE.md` where applicable, and repo-local screenshots current as the node evolves.
+
+## Every-cycle delivery efficiency — 2026-11-05
+
+Every work cycle, reassess build order against the full requested outcome,
+missing behavior and actual dependencies. Change priorities when evidence warrants.
+Explicitly challenge acceptance-testing perfectionism on unfinished workflows,
+repeated tests of locked requirements, and telemetry/documentation detours.
+Build the missing end-to-end behavior; use targeted checks while building and
+broad acceptance at the completed boundary. Reuse valid evidence. Before an
+expensive rerun, name the relevant change, failure, freshness requirement or
+uncovered final gate that invalidated it. Unrelated edits and context changes
+alone do not invalidate a passed requirement. Keep the decision brief in the
+existing handoff; no new audit, tracker or mandatory report per cycle.
+
+Canonical rule: [[Operations/Hapa Protocol Standards#Every-cycle delivery efficiency — 2026-11-05]].

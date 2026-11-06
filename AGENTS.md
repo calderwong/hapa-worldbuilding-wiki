@@ -119,3 +119,18 @@ Before executing any new or changed process, worker, shell, or thread path, read
 ## Requirement completion workflow pilot — 2026-09-06
 
 For Echo Album continuation, read `$HAPA_FRONT_DOOR_ROOT/docs/REQUIREMENT_COMPLETION_BATCH_PILOT.md` and `$HAPA_AVATAR_BUILDER_ROOT/docs/ECHO_WORKFLOW_PILOT.md` before choosing work. Calder authorized coherent requirement batches with targeted checks during implementation and broad acceptance at the completed batch boundary. The method is **active-pilot**, not proven ecosystem-wide. Preserve required coverage, source integrity, process safety, human gates and existing mutation authority. Update the app's pilot state at meaningful batch events and append short postmortems; do not rerun broad suites merely because a checkpoint changed. Documentation-only methodology changes use document/link/schema/retrieval verification. See the canonical method for evidence reuse, failure escalation and adoption scope.
+
+## Every-cycle delivery efficiency — 2026-11-05
+
+Every work cycle, reassess build order against the full requested outcome,
+missing behavior and actual dependencies. Change priorities when evidence warrants.
+Explicitly challenge acceptance-testing perfectionism on unfinished workflows,
+repeated tests of locked requirements, and telemetry/documentation detours.
+Build the missing end-to-end behavior; use targeted checks while building and
+broad acceptance at the completed boundary. Reuse valid evidence. Before an
+expensive rerun, name the relevant change, failure, freshness requirement or
+uncovered final gate that invalidated it. Unrelated edits and context changes
+alone do not invalidate a passed requirement. Keep the decision brief in the
+existing handoff; no new audit, tracker or mandatory report per cycle.
+
+Canonical rule: [[Operations/Hapa Protocol Standards#Every-cycle delivery efficiency — 2026-11-05]].
