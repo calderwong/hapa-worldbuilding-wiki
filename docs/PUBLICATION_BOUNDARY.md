@@ -27,6 +27,12 @@ Keep these out of public Git:
 
 Represent companion material with a pointer manifest, source citation, content hash, or rebuild instruction instead of checking the payload into this repo.
 
+### Current curated-page ignore posture
+
+The current `.gitignore` also excludes broad curated areas such as `Operations/`, `Capabilities/`, `Skills/`, and most `Nodes/Existing/` pages. Those Markdown pages are useful local Wiki/Second Brain/viewer inputs, but they are not automatically Git publication candidates under the present rules. For example, `.hapaCatalog` is locally documented by `Nodes/Existing/hapa-catalog-node.md`, its capability pages, and `Operations/Hapa Catalog API CLI UI Protocol Surface Matrix.md`; the tracked `Nodes/Index.md` is their source-facing navigation anchor.
+
+Do not force-add an ignored curated page merely to make it appear in a push. A publication pass must first choose one of two explicit routes: narrowly allow and review the portable Markdown page, or add a small tracked pointer manifest containing its vault-relative identity, source owner, content hash, and rebuild/index command. This decision must preserve the same source/runtime/privacy boundary as the owning node.
+
 ## Assembly Position
 
 Current intended route:
