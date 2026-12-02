@@ -184,3 +184,6 @@ Cards/Protocol Cards/*
 !Cards/Protocol Cards/Durable Work/
 Cards/Protocol Cards/Durable Work/*
 !Cards/Protocol Cards/Durable Work/*.md
+
+# Reviewed portable repository-board policy only.
+!Operations/Hapa Repository Board State.md
