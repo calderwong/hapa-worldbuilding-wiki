@@ -1,0 +1,43 @@
+{
+  "schema": "hapa.node.manifest.v1",
+  "id": "hapa-worldbuilding-wiki",
+  "name": "Hapa Worldbuilding Wiki",
+  "owner_id": "hapa-worldbuilding-wiki",
+  "kind": "tool",
+  "stage": "source-map",
+  "intention": "Connect Hapa node profiles, canon, Cards and operations notes to their source evidence.",
+  "use_cases": [
+    "Start with the node index, follow the relevant profile and verify claims at its named source."
+  ],
+  "non_goals": [
+    "A Wiki reference does not establish canon acceptance, live health or permission to publish the underlying material."
+  ],
+  "source_ref": ".",
+  "source_revision": "ce0d627d29c8542459b3561b8bb66060b56ba3ee",
+  "docs": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "index": "Nodes/Index.md",
+    "custody": "docs/PUBLICATION_BOUNDARY.md"
+  },
+  "interfaces": {
+    "docs": "Nodes/Index.md"
+  },
+  "activation": "Only as described in the owner guide. Registration starts nothing.",
+  "dependencies": [
+    "Markdown reader with Wiki link support"
+  ],
+  "write_owner": "hapa-worldbuilding-wiki",
+  "privacy": "Source metadata only. Runtime and private evidence stay with their owners.",
+  "launch_eligibility": "No service. Source discovery only.",
+  "verification": {
+    "date": "2026-12-11",
+    "scope": "Verified the node index and publication guide and compiled the snapshot builder source without running it",
+    "result": "Passed the stated source checks. Runtime and human acceptance unassessed."
+  },
+  "limitations": [
+    "A Wiki reference does not establish canon acceptance, live health or permission to publish the underlying material."
+  ],
+  "supersedes": null,
+  "board_ref": "hapa-app-hapa-worldbuilding-wiki"
+}

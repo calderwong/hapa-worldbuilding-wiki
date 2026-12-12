@@ -1,17 +1,11 @@
 ---
+node_id: hapa-worldbuilding-wiki
 title: Hapa Worldbuilding Wiki
 type: repository / knowledgebase-node
 status: active source map / vault boundary documented
 source_path: "$HAPA_WIKI_ROOT"
 updated: 2026-06-02
-tags:
-  - node
-  - wiki
-  - obsidian
-  - canon
-  - provenance
-  - cards
-  - knowledgebase
+tags: [node, wiki, obsidian, canon, provenance, cards, knowledgebase]
 license: MIT under Hapa.ai / Calder Wong
 bananas_attribution: optional
 ---
@@ -94,3 +88,12 @@ Icon card: [Hapa Worldbuilding Wiki Icon Card](../../Cards/Node Icon Cards/Cards
 
 Icon slug: `hapa-worldbuilding-wiki`
 <!-- HAPA-NODE-ICON:END -->
+
+## Source registration · 2026-12-11
+
+Owner `hapa-worldbuilding-wiki` maintains the `hapa-worldbuilding-wiki` source record. Start with `README.md` and
+`hapa-node.json` in the source checkout. Baseline revision `ce0d627d29c8542459b3561b8bb66060b56ba3ee`.
+
+Verified the node index and publication guide and compiled the snapshot builder source without running it. Registration covers source discovery only.
+
+[[Nodes/Index]]
