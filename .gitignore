@@ -187,3 +187,5 @@ Cards/Protocol Cards/Durable Work/*
 
 # Reviewed portable repository-board policy only.
 !Operations/Hapa Repository Board State.md
+
+!Nodes/Existing/hapa-character-sheet.md
