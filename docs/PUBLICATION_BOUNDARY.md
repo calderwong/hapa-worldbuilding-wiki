@@ -37,12 +37,12 @@ Do not force-add an ignored curated page merely to make it appear in a push. A p
 
 Current intended route:
 
-- Source package: clean import or private remote after final preflight.
+- Source package: this repository on GitHub, always current.
 - Companion content: `$HAPA_VAULT_ROOT/wiki/...` with stable collection manifests and hashes.
 - App consumer: `$HAPA_WIKI_VIEWER_ROOT` reads the source package plus vault manifests; it should not require raw payloads to boot.
 - Heavy transfer: Hypercore should transfer vault collections, not Git history.
 
-Do not create real remotes, push code, rewrite history, purge local assets, copy the full vault, or start Hypercore transfers from this repo without the matching operator gate.
+Code and documentation sync to GitHub with every commit, without a gate. What is listed as excluded above is data and stays. The rule: [Code, documentation and data](https://github.com/calderwong/hapa/blob/main/docs/CODE_DOCS_AND_DATA.md). Rewriting history, purging files, copying the vault and Hypercore transfers still need a word.
 
 ## Verification
 
