@@ -260,3 +260,16 @@ alone do not invalidate a passed requirement. Keep the decision brief in the
 existing handoff; no new audit, tracker or mandatory report per cycle.
 
 Canonical rule: [[Operations/Hapa Protocol Standards#Every-cycle delivery efficiency — 2026-11-05]].
+
+## Durable task authorization — 2026-11-08
+
+Reuse the existing authorization for the same task. When permission is
+actually needed, request a durable session/project grant or narrow reusable
+command prefix, bundle related access, and keep executable/helper paths stable.
+Do not ask again for each poll, batch, restart or context continuation. Preserve
+the grant's confirmed scope/duration and original authorization in the existing
+handoff without secrets. New scope, revocation, actual expiry and mandatory
+action-time controls remain distinct reasons to ask; explain the exact reason.
+Do not claim persistence that the platform has not confirmed or weaken controls
+to suppress prompts. See Hapa Protocol Standards, **Durable task authorization —
+2026-11-08**. This adds no new approval gate or recurring audit.

@@ -1,4 +1,5 @@
 ---
+node_id: hapa-writers-room
 title: Hapa Writers’ Room
 type: node-note
 status: installed-local-prototype

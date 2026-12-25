@@ -1,18 +1,13 @@
 ---
 title: Hapa YuE2 Music
+node_id: music-node
 canonical_id: hapa-music-node
 type: local music generation node
 status: prototype / local-qualified
 source_path: "$HAPA_MUSIC_NODE_ROOT"
 updated: 2026-09-20
 upstream_model: m-a-p/YuE2-3B
-tags:
-  - node
-  - music
-  - yue2
-  - mlx
-  - local-first
-  - desktop-launcher
+tags: [node, music, yue2, mlx, local-first, desktop-launcher]
 ---
 
 # Hapa YuE2 Music
