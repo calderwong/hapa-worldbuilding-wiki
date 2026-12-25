@@ -49,6 +49,8 @@ Universal Hapa Card Plane v1 is released. Canonical ownership and serving langua
 - `$HAPA_DESKTOP_ROOT/hapa/README.md` (start here + NODE_MAP)
 - New: `docs/NEW_AGENT_QUICKSTART.md`, `docs/ECOSYSTEM_ARCHITECTURE.md`, `docs/GLOSSARY.md`, `docs/BLACK_HORIZON_FLEET_OPERATOR_GUIDE.md`
 
+**Public ecosystem directory:** use [Hapa Awesome](https://github.com/calderwong/hapa-awesome), its [human catalog](https://github.com/calderwong/hapa-awesome/blob/main/docs/NODES.md), or its [machine-readable registry](https://github.com/calderwong/hapa-awesome/blob/main/data/nodes.json) to traverse every currently public Hapa repository. This wiki owns canon and protocol language; it is not the complete public app registry.
+
 This folder is a seed wiki for Hapa worldbuilding, AI/Phamiliars, identities, lore, protocol history, and future development arcs. It is also the repository-local global wiki node for the Hapa desktop ecosystem: other Hapa repos can link here for canon, node notes, source provenance, generated cards, and app-facing manifests.
 
 Verified repository role as of 2026-06-02: Markdown/Obsidian source map plus pointer manifests for generated JSON/SQLite/media artifacts. This repository does not define a packaged app runtime of its own; the local viewer/runtime is the sibling Electron repo `$HAPA_WIKI_VIEWER_ROOT` documented in [[Development/Hapa Wiki Viewer App]] and [[Nodes/Existing/hapa-wiki-viewer]].
@@ -106,7 +108,6 @@ Working principle:
 
 Treat Hapa as both a real technical ecosystem and a mythopoetic development world. Pages should clearly label what is technical architecture, personal/profile context, metaphor, lore, or speculative future fiction.
 
-
 ## Second Pass Development Distillation
 
 New second-pass outputs added from massivehistory chunks plus Desktop repository inventory:
@@ -153,7 +154,29 @@ The viewer now includes section/kind/status filters, quick browse chips, Random/
 - [[Nodes/Node Graph v2]] — layer-based map of existing/proposed nodes with related card evidence and reading order.
 - [[Names/Expanded Name Graph]] — expanded identity graph with aliases, evidence snippets, mention counts, and card links.
 
+## Local setup for this source package
 
+Open this checkout in a Markdown editor. An Obsidian-compatible vault reader
+can follow the retained `[[wikilinks]]`; a plain editor can read the source.
+This pointer package has no local service or application dependencies to install.
+For a graphical runtime, follow the separately owned Wiki Viewer documentation.
+No private vault copy or raw export is needed just to browse this source map.
+
+The [path-token guide](docs/PATH_TOKENS.md), [publication boundary](docs/PUBLICATION_BOUNDARY.md)
+and [collection manifest](manifests/wiki-vault-collections.json) explain optional
+companion content. This checkout does not include the historical `Raw/` helper
+and generated JSON paths named in the retained verification examples below.
+Do not reconstruct or import private payloads just to run those old commands.
+For this source-only checkout, Python 3 can validate the tracked manifest:
+
+```sh
+python3 -m json.tool manifests/wiki-vault-collections.json > /dev/null
+git diff --check
+```
+
+This proves JSON syntax and diff hygiene, not vault availability, original
+notebook counts, viewer health or canon acceptance. Dated evidence below remains
+historical.
 
 ## Local Repository Operations
 
@@ -202,6 +225,20 @@ Bananas option: contributors may opt into Bananas work-contribution tracking for
 <!-- HAPA-README-QUALITY-PASS-2026-05-22 -->
 
 ## Hapa ecosystem context
+
+<p>
+  <img src="docs/assets/hapa-ecosystem-context/overview.jpg" alt="Hapa ecosystem context visual showing modular nodes, human and AI-agent interfaces, Hapa Cards, avatar-agents, Second Brain, and wiki enrichment loop" width="100%">
+</p>
+
+### Shared ecosystem pattern
+
+Hapa is built as a constellation of modular nodes. Each node owns a focused capability, but participates in a shared protocol for provenance, handoff, cards, memory, and operations.
+
+Every node is designed for both human operators and AI agents. The target contract is three surfaces: a UI for direct human review/control, an API for node-to-node and agent calls, and a CLI for scripted runs, audits, and handoffs. Individual repos may be at different maturity levels, but the public contract is that humans and agents can inspect, operate, and verify the node.
+
+Hapa nodes power AI agents and avatar-agents that build new nodes and enhance existing ones. As work moves through the ecosystem, it is mined for utility, wisdom, and repeatable logic, then distilled into Hapa Cards: portable packets of skills, context, memories, and operational patterns.
+
+Humans and AIs use Hapa Cards to discuss, ideate, prototype, and deploy increasingly complex workflows through a playable, card-collecting mechanic. Collaboration history, skills, work artifacts, and canonical decisions are stored in [hapa-second-brain](https://github.com/calderwong/hapa-second-brain), enriched into [Hapa Worldbuilding Wiki](https://github.com/calderwong/hapa-worldbuilding-wiki) entries, and converted back into cards. Avatar-agents can also be combined or specialized into purpose-built identities with their own storage, lore, canon, card decks, skills, and protocols.
 
 ### Purpose
 
@@ -260,3 +297,13 @@ alone do not invalidate a passed requirement. Keep the decision brief in the
 existing handoff; no new audit, tracker or mandatory report per cycle.
 
 Canonical rule: [[Operations/Hapa Protocol Standards#Every-cycle delivery efficiency — 2026-11-05]].
+
+<!-- HAPA_NODE_ATLAS_DEMO:START -->
+## See It In Action
+
+<a href="https://calderwong.github.io/hapa-node-atlas/">
+  <img src="https://calderwong.github.io/hapa-node-atlas/assets/atalas-hero-loop-poster.jpg" alt="Hapa Node Atlas live demo" width="360">
+</a>
+
+[Open the Hapa Node Atlas demo](https://calderwong.github.io/hapa-node-atlas/)
+<!-- HAPA_NODE_ATLAS_DEMO:END -->

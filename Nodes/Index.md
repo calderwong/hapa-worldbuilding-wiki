@@ -29,6 +29,7 @@ Demo coverage audit: [[Nodes/Desktop-Repository-Demo-Coverage|Desktop Repository
 | hapa-aholo-viewer | splat viewer / dependency runtime node | MVP verified | 16 | 12 | [[Nodes/Existing/hapa-aholo-viewer|page]] |
 | hapa-anvil-node | card quality / forging node | working scaffold | 12 | 4 | [[Nodes/Existing/hapa-anvil-node|page]] |
 | hapa-avatar-node | avatar / phamiliar media node | working scaffold | 16 | 6 | [[Nodes/Existing/hapa-avatar-node|page]] |
+| hapa-character-sheet | character sheet / portfolio surface | runtime-ready private app | n/a | n/a | [[Nodes/Existing/hapa-character-sheet|page]] |
 | hapa-chat-app | chat / Hermes room node | working scaffold | n/a | n/a | [[Nodes/Existing/hapa-chat-app|page]] |
 | hapa-overcard | shared capability / local host | implemented / package verified | n/a | n/a | [[Nodes/Existing/hapa-overcard|page]] |
 | Hapa Red Team (`hapa-red-team-node`) | defensive security / trust node | lovable local MVP | n/a | 14 | [[Nodes/Existing/hapa-red-team-node|page]] |
