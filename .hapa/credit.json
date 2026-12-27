@@ -1,0 +1,43 @@
+{
+  "schema": "hapa.credit/1",
+  "name": "Hapa Worldbuilding Wiki",
+  "what": "The world of Hapa in writing: nodes, Cards, capabilities, stories and how work is done",
+  "shelf": "words",
+  "license": "CC-BY-4.0",
+  "elsewhere": [],
+  "reserved": [
+    "The name Hapa and its signs",
+    "Music, pictures and Avatars as characters, unless their own Card says otherwise",
+    "Source material, media and excerpts taken in from others: they keep their own terms, as NOTICE.md says"
+  ],
+  "link": "https://github.com/calderwong/hapa-worldbuilding-wiki",
+  "holds": [
+    {
+      "name": "Hapa.ai / Calder Wong"
+    }
+  ],
+  "made": [
+    {
+      "who": "Calder Wong",
+      "did": "the idea, the direction and the decisions",
+      "shows": "59 commits by December 27, 2026"
+    },
+    {
+      "who": "Codex",
+      "did": "worked on it",
+      "shows": "1 commit by December 27, 2026"
+    },
+    {
+      "who": "Claude Opus 5.6",
+      "did": "wrote along",
+      "shows": "4 commits by December 27, 2026"
+    }
+  ],
+  "contains": [],
+  "learned_from": [],
+  "parents": [],
+  "gaps": [
+    "Which agent wrote which part before December 2026: most commits carry only the name of Calder Wong",
+    "Who taught the ideas in it: nobody has linked that here yet"
+  ]
+}

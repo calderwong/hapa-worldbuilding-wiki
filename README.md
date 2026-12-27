@@ -208,11 +208,11 @@ PY
 
 ## Licensing and Attribution
 
-Project-level license: MIT under `Hapa.ai / Calder Wong`; see `LICENSE`.
+[CC BY 4.0](LICENSE): free to use, change and sell. One link back to Hapa is enough. What was taken from here under MIT before December 27, 2026 stays MIT. Who made it, what is in it from others and what is not given: [NOTICE.md](NOTICE.md). Why this license: [Licenses and credit](https://github.com/calderwong/hapa/blob/main/docs/LICENSING.md).
 
 Attribution and source-notice policy: preserve third-party/source notices where present. Imported raw artifacts, NotebookLM-derived source material, copied media, model outputs, or external excerpts may carry separate provenance or usage constraints; do not erase them when editing the wiki. Forks, wrappers, and integrations must also follow [Upstream Attribution and Ownership](docs/UPSTREAM_ATTRIBUTION.md) and link the original repository before repeating upstream feature or benchmark claims.
 
-Bananas option: contributors may opt into Bananas work-contribution tracking for attribution. Bananas is an optional Hapa contribution ledger signal for useful work and provenance; it does not replace the MIT License. See [[NOTICE|License Notice and Bananas Attribution]].
+Bananas option: contributors may opt into Bananas work-contribution tracking for attribution. Bananas is an optional Hapa contribution ledger signal for useful work and provenance; it does not replace the license. See [[NOTICE|License Notice and Bananas Attribution]].
 
 <!-- CAPABILITIES_SECTION_LINK -->
 

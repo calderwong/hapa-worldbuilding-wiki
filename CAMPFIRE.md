@@ -100,7 +100,7 @@ Outputs:
 
 ## License / attribution
 
-Project-level license: MIT under `Hapa.ai / Calder Wong`; see `LICENSE`.
+Project-level license: CC BY 4.0 under `Hapa.ai / Calder Wong`; see `LICENSE`. Until December 27, 2026 it was MIT.
 
 Preserve third-party notices and source provenance. Contributors may opt into optional Bananas work-contribution tracking for attribution; see [[NOTICE|License Notice and Bananas Attribution]].
 
