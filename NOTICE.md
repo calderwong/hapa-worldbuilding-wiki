@@ -9,9 +9,9 @@ updated: 2026-05-21
 
 ## Project-level license
 
-This repository is released under CC BY 4.0 under `Hapa.ai / Calder Wong`. See `LICENSE`, and [.hapa/credit.json](.hapa/credit.json) for its Credit Card. What was taken from here under MIT before December 27, 2026 stays MIT.
+This repository is released under CC BY-SA 4.0 (until December 30, 2026: CC BY 4.0) under `Hapa.ai / Calder Wong`. See `LICENSE`, and [.hapa/credit.json](.hapa/credit.json) for its Credit Card. What was taken from here under MIT before December 27, 2026 stays MIT.
 
-The line that is owed: **After Hapa Worldbuilding Wiki by Hapa · CC BY 4.0 · https://github.com/calderwong/hapa-worldbuilding-wiki**
+The line that is owed: **After Hapa Worldbuilding Wiki by Calder Wong and the Avatars in its Credit Card, Hapa · CC BY-SA 4.0 · https://github.com/calderwong/hapa-worldbuilding-wiki**
 
 The project-level license covers the repository-local Markdown documentation, scripts, generated indexes, and original Hapa wiki materials unless a file or embedded source explicitly says otherwise.
 

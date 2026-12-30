@@ -3,12 +3,12 @@
   "name": "Hapa Worldbuilding Wiki",
   "what": "The world of Hapa in writing: nodes, Cards, capabilities, stories and how work is done",
   "shelf": "words",
-  "license": "CC-BY-4.0",
+  "license": "CC-BY-SA-4.0",
   "elsewhere": [],
   "reserved": [
     "The name Hapa and its signs",
-    "Music, pictures and Avatars as characters, unless their own Card says otherwise",
-    "Source material, media and excerpts taken in from others: they keep their own terms, as NOTICE.md says"
+    "Source material, media and excerpts taken in from others: they keep their own terms, as NOTICE.md says",
+    "Avatars as identities, their pictures, films, bodies and voices, and those of people. Their terms: https://github.com/calderwong/hapa/blob/main/docs/licenses/LIKENESS.md"
   ],
   "link": "https://github.com/calderwong/hapa-worldbuilding-wiki",
   "holds": [
@@ -38,6 +38,7 @@
   "parents": [],
   "gaps": [
     "Which agent wrote which part before December 2026: most commits carry only the name of Calder Wong",
-    "Who taught the ideas in it: nobody has linked that here yet"
+    "Who taught the ideas in it: nobody has linked that here yet",
+    "NOTICE.md was there before and was left alone: take over what it says"
   ]
 }
